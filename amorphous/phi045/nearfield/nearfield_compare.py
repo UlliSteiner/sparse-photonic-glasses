@@ -3,7 +3,7 @@
 Tidy3D field monitor E3d, x polarisation, light from air at the top (-z), air backing. Run in the tidy3d env.
 |E|^2 is normalised to the incident |E0|^2 from the specular (zero-order) transmitted field below the film.
 Outputs: nearfield_compare.json, nearfield_slices.npz (the two field sections per structure shown in the figure),
-FigS_nearfield.png/pdf.   Usage: python nearfield_compare.py [case ...]
+../../paper_figs_v2/FigS_nearfield.png/pdf.   Usage: python nearfield_compare.py [case ...]
 Without the monitor files (Zenodo, nearfield_monitors.zip) the figure is redrawn from nearfield_compare.json and
 nearfield_slices.npz; this needs neither tidy3d nor the monitors."""
 import json, sys
@@ -115,5 +115,7 @@ for k in keys:
 ax1.axvline(0, ymax=0.68, color='0.5', lw=0.5, ls=':'); ax1.set_xlabel('distance to nearest sphere surface (nm; < 0 inside PS)'); ax1.set_ylabel('mean $|E|^2/|E_\\mathrm{0}|^2$'); ax1.set_ylim(1.0, 4.6); ax1.set_yticks([1.5, 2.0, 2.5, 3.0, 3.5]); ax1.legend(fontsize=5.5, frameon=False, loc='upper left')
 ax2.axvline(0, color='0.5', lw=0.5, ls=':'); ax2.set_xlabel('depth below film top (µm)'); ax2.set_ylabel('laterally averaged $|E|^2/|E_\\mathrm{0}|^2$'); ax2.legend(fontsize=5.5, frameon=False)
 ax1.text(-0.17, 1.02, 'D', transform=ax1.transAxes, fontweight='bold', fontsize=9); ax2.text(-0.17, 1.02, 'E', transform=ax2.transAxes, fontweight='bold', fontsize=9)
-fig.savefig(H / 'FigS_nearfield.png', dpi=300, bbox_inches='tight'); fig.savefig(H / 'FigS_nearfield.pdf', bbox_inches='tight')
+F = H.parents[1] / 'paper_figs_v2'                                      # with all other figures of the paper
+fig.savefig(F / 'FigS_nearfield.png', dpi=300, bbox_inches='tight'); fig.savefig(F / 'FigS_nearfield.pdf', bbox_inches='tight')
+print('wrote', F / 'FigS_nearfield.pdf')
 print('saved', keys)
