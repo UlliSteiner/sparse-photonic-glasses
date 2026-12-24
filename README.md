@@ -16,7 +16,7 @@ The repository contains all code used in the paper and the data needed to redraw
 
 This code is archived on Zenodo: [10.5281/zenodo.25585127](https://doi.org/10.5281/zenodo.25585127).
 The structures of all simulations, the full FDTD run definitions, the near-field monitors of Fig. S3 and the PACSim
-run records are in a separate Zenodo dataset (DOI: TODO), together with Dataset S1.
+run records are in a separate Zenodo dataset ([10.5281/zenodo.25585184](https://doi.org/10.5281/zenodo.25585184)), together with Dataset S1.
 
 ## Figures
 
