@@ -11,13 +11,14 @@ H = Path(__file__).parent; W = H.parents[2]
 sys.path.insert(0, str(W / 'tools')); import tidy3d_film_RT as TF
 import tidy3d as td
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
-plt.rcParams.update({'font.family': 'Arial', 'font.size': 7, 'pdf.fonttype': 42})
+plt.rcParams.update({'font.family': 'Arial', 'font.size': 7, 'pdf.fonttype': 42, 'mathtext.fontset': 'custom', 'mathtext.rm': 'Arial',
+                     'mathtext.it': 'Arial:italic', 'mathtext.bf': 'Arial:bold', 'mathtext.default': 'it'})
 O = W / 'amorphous/optics/tidy3d'
 IDX = ['--index', 'L98=PS', '--index', 'L105=PS', '--index', 'L112=PS']
 CASES = {
- 'liquid': dict(label='frozen liquid, $\\phi = 0.30$', slab=W / 'amorphous/phi_scan/slab_0.30.gsd', extra=[], run='phiscan0.30_field_194air_s20_x'),
- 'lock':   dict(label='Coulomb-arrested liquid, $\\phi = 0.45$', slab=W / 'amorphous/phi045/slabs/slab_lock045_s1.gsd', extra=['--index', 'P30=PS'], run='p45_lock_s1_field_x'),
- 'mrj':    dict(label='MRJ, $\\phi = 0.63$', slab=W / 'amorphous/phi045/slabs/slab_mrj_hue.gsd', extra=[], run='p45_mrj_field_x'),
+ 'liquid': dict(label='frozen liquid, $\\phi$ = 0.30', slab=W / 'amorphous/phi_scan/slab_0.30.gsd', extra=[], run='phiscan0.30_field_194air_s20_x'),
+ 'lock':   dict(label='Coulomb-arrested liquid, $\\phi$ = 0.45', slab=W / 'amorphous/phi045/slabs/slab_lock045_s1.gsd', extra=['--index', 'P30=PS'], run='p45_lock_s1_field_x'),
+ 'mrj':    dict(label='MRJ, $\\phi$ = 0.63', slab=W / 'amorphous/phi045/slabs/slab_mrj_hue.gsd', extra=[], run='p45_mrj_field_x'),
 }
 nPS = lambda lam: np.sqrt(1 + 1.4435 * lam ** 2 / (lam ** 2 - 0.020216))
 def analyse(key):
@@ -81,16 +82,16 @@ for j, k in enumerate(keys):
         if abs(c[1] - Y[iy]) < rr and abs(c[0]) < w + rr:
             ax.add_patch(plt.Circle((c[0], c[2]), np.sqrt(rr ** 2 - (c[1] - Y[iy]) ** 2), fill=False, ec='c', lw=0.25))
     ax.set_xlim(-w, w); ax.set_ylim(-0.1, ztop + 0.25); ax.axhline(ztop, color='w', lw=0.4, ls=':')
-    ax.set_title(f"{res[k]['label']}\n{lam * 1000:.0f} nm (peak), x–z", fontsize=7); ax.set_xlabel('x (µm)'); ax.set_ylabel('z (µm)' if j == 0 else None)
+    ax.set_title(f"{res[k]['label']}\n{lam * 1000:.0f} nm (peak), $x$–$z$", fontsize=7); ax.set_xlabel('$x$ (µm)'); ax.set_ylabel('$z$ (µm)' if j == 0 else None)
     ax.text(0.02, 1.02, 'ABC'[j], transform=ax.transAxes, fontweight='bold', fontsize=9, va='bottom')
     ax = fig.add_subplot(gs[1, j])
     im = ax.imshow(I3[np.ix_(sx, sy, [iz])][:, :, 0].T, origin='lower', extent=(X[sx][0], X[sx][-1], Y[sy][0], Y[sy][-1]), cmap='magma', vmin=0, vmax=vmax)
     for c, rr in zip(xyz, r):
         if abs(c[2] - Z[iz]) < rr and abs(c[0]) < w + rr and abs(c[1]) < w + rr:
             ax.add_patch(plt.Circle((c[0], c[1]), np.sqrt(rr ** 2 - (c[2] - Z[iz]) ** 2), fill=False, ec='c', lw=0.25))
-    ax.set_xlim(-w, w); ax.set_ylim(-w, w); ax.set_title(f'x–y, {ztop - Z[iz]:.1f} µm below the top', fontsize=7)
-    ax.set_xlabel('x (µm), E along x'); ax.set_ylabel('y (µm)' if j == 0 else None)
-cax = fig.add_axes([0.92, 0.42, 0.012, 0.45]); fig.colorbar(im, cax=cax, label='$|E|^2/|E_0|^2$', extend='max')
+    ax.set_xlim(-w, w); ax.set_ylim(-w, w); ax.set_title(f'$x$–$y$, {ztop - Z[iz]:.1f} µm below the top', fontsize=7)
+    ax.set_xlabel('$x$ (µm), $E$ along $x$'); ax.set_ylabel('$y$ (µm)' if j == 0 else None)
+cax = fig.add_axes([0.92, 0.42, 0.012, 0.45]); fig.colorbar(im, cax=cax, label='$|E|^2/|E_\\mathrm{0}|^2$', extend='max')
 cols = {'liquid': '#3b4cc0', 'lock': '#2ca02c', 'mrj': '#7f7f7f'}
 sub = gs[2, :].subgridspec(1, 2, wspace=0.3); ax1 = fig.add_subplot(sub[0]); ax2 = fig.add_subplot(sub[1])
 LAB = {'liquid': 'frozen liquid, 0.30', 'lock': 'arrested liquid, 0.45', 'mrj': 'MRJ, 0.63'}
@@ -98,8 +99,8 @@ for k in keys:
     o = min(res[k]['wl'].values(), key=lambda o: abs(o['lam_nm'] - 1000 * res[k]['lam_peak_um']))
     ax1.plot(o['I_vs_dist']['d_nm'], o['I_vs_dist']['I'], color=cols[k], label=f"{LAB[k]} ({o['lam_nm']:.0f} nm)")
     ax2.plot(o['depth']['depth_um'], o['depth']['I'], color=cols[k], label=f"{LAB[k]} ({o['lam_nm']:.0f} nm)")
-ax1.axvline(0, ymax=0.68, color='0.5', lw=0.5, ls=':'); ax1.set_xlabel('distance to nearest sphere surface (nm; < 0 inside PS)'); ax1.set_ylabel('mean $|E|^2/|E_0|^2$'); ax1.set_ylim(1.0, 4.6); ax1.set_yticks([1.5, 2.0, 2.5, 3.0, 3.5]); ax1.legend(fontsize=5.5, frameon=False, loc='upper left')
-ax2.axvline(0, color='0.5', lw=0.5, ls=':'); ax2.set_xlabel('depth below film top (µm)'); ax2.set_ylabel('laterally averaged $|E|^2/|E_0|^2$'); ax2.legend(fontsize=5.5, frameon=False)
+ax1.axvline(0, ymax=0.68, color='0.5', lw=0.5, ls=':'); ax1.set_xlabel('distance to nearest sphere surface (nm; < 0 inside PS)'); ax1.set_ylabel('mean $|E|^2/|E_\\mathrm{0}|^2$'); ax1.set_ylim(1.0, 4.6); ax1.set_yticks([1.5, 2.0, 2.5, 3.0, 3.5]); ax1.legend(fontsize=5.5, frameon=False, loc='upper left')
+ax2.axvline(0, color='0.5', lw=0.5, ls=':'); ax2.set_xlabel('depth below film top (µm)'); ax2.set_ylabel('laterally averaged $|E|^2/|E_\\mathrm{0}|^2$'); ax2.legend(fontsize=5.5, frameon=False)
 ax1.text(-0.17, 1.02, 'D', transform=ax1.transAxes, fontweight='bold', fontsize=9); ax2.text(-0.17, 1.02, 'E', transform=ax2.transAxes, fontweight='bold', fontsize=9)
 fig.savefig(H / 'FigS_nearfield.png', dpi=300, bbox_inches='tight'); fig.savefig(H / 'FigS_nearfield.pdf', bbox_inches='tight')
 print('saved', keys)

@@ -17,7 +17,7 @@ w, R = t3d(B0); cp = colour(w, R)
 wg, Rg = t3d('p45_dry_cap0'); cg = colour(wg, Rg)
 wu, Ru = t3d('p45_uvdry'); cu = colour(wu, Ru)
 ax.plot(wb, Rb, color=C['beetle'], lw=1.1, label='$A.\\ graafi$ (measured)')
-ax.plot(w, R, color=C['pacs'], lw=1.1, label='arrested liquid φ 0.45, wet')
+ax.plot(w, R, color=C['pacs'], lw=1.1, label='arrested liquid $\\phi$ 0.45, wet')
 ax.plot(wg, Rg, color='#0f4a96', lw=0.9, ls='--', label='arrested, dried (supercrit.)')
 ax.plot(wu, Ru, color=C['uv'], lw=0.9, label='UV-arrested, dried (SI)')
 ax.set_xlim(400, 780); ax.set_ylim(0, 0.6); ax.set_xlabel('Wavelength (nm)'); ax.set_ylabel('Reflectance')
@@ -28,7 +28,7 @@ for i, (c, lab) in enumerate(((cbt, 'beetle'), (cp, 'wet'), (cg, 'dried'), (cu, 
 # B: angle dependence
 ax = fig.add_subplot(gs[0, 1]); panel(ax, 'B', x=-0.27, y=1.12)
 for pre, lab, ls in ((B0, '0°', '-'), ('p45_lock_s1_a45', '45°', ':')):
-    w_, R_ = t3d(pre); c_ = colour(w_, R_); ax.plot(w_, R_, color=C['pacs'], ls=ls, lw=1.0, label=f'{lab}: C* {c_["C"]:.1f}')
+    w_, R_ = t3d(pre); c_ = colour(w_, R_); ax.plot(w_, R_, color=C['pacs'], ls=ls, lw=1.0, label=f'{lab}: $C$* {c_["C"]:.1f}')
 ax.set_xlim(400, 780); ax.set_ylim(0, 0.5); ax.set_xlabel('Wavelength (nm)'); ax.set_ylabel('Reflectance')
 ax.legend(loc='upper right', fontsize=5.5, title='incidence (s/p avg.)', title_fontsize=5.5)
 
@@ -38,7 +38,7 @@ Cs = []
 for i, pre in enumerate(LOCKS):
     w_, R_ = t3d(pre); c_ = colour(w_, R_); Cs.append(c_['C']); ax.plot(w_, R_, color=C['pacs'], lw=0.8, alpha=0.75)
 ax.set_xlim(400, 780); ax.set_ylim(0, 0.5); ax.set_xlabel('Wavelength (nm)'); ax.set_ylabel('Reflectance')
-ax.text(0.97, 0.95, f'4 independent\nrealisations\nC* {np.mean(Cs):.1f} ± {np.std(Cs, ddof=1):.1f}', transform=ax.transAxes, ha='right', va='top', fontsize=6)
+ax.text(0.97, 0.95, f'4 independent\nrealisations\n$C$* {np.mean(Cs):.1f} ± {np.std(Cs, ddof=1):.1f}', transform=ax.transAxes, ha='right', va='top', fontsize=6)
 
 # D: size dispersity
 ax = fig.add_subplot(gs[1, 0]); panel(ax, 'D', x=-0.27, y=1.06)
@@ -47,11 +47,11 @@ ax.plot(sd, cd, '-o', color=C['pacs'], ms=3.5, lw=1.0)
 ax.errorbar([4.9], [np.mean(Cs)], yerr=[np.std(Cs, ddof=1)], fmt='none', ecolor=C['pacs'], elinewidth=0.7, capsize=1.5)
 beetle_line(ax); ax.text(4.3, cbt['C'] - 1.0, '$A.\\ graafi$ (best scale)', fontsize=5.5, va='top')
 ax.axvspan(11, 13, color='#ececec', lw=0, zorder=0); ax.text(12, 55, 'beetle\n(SAXS)', ha='center', fontsize=5.5, va='top')
-ax.set_xlim(4, 13); ax.set_ylim(25, 56); ax.set_xlabel('Size dispersity, s.d. (%)'); ax.set_ylabel('Chroma C*')
+ax.set_xlim(4, 13); ax.set_ylim(25, 56); ax.set_xlabel('Size dispersity, s.d. (%)'); ax.set_ylabel('Chroma $C$*')
 
 # E: backing and drying
 ax = fig.add_subplot(gs[1, 1]); panel(ax, 'E', x=-0.27, y=1.06)
-items = [('wet,\nideal black', B0, C['pacs']), ('wet, black\nglass n 1.5', 'p45_lock_s1_sub1.5', C['pacs']),
+items = [('wet,\nideal black', B0, C['pacs']), ('wet, black\nglass $n$ 1.5', 'p45_lock_s1_sub1.5', C['pacs']),
          ('dried,\nsupercrit.', 'p45_dry_cap0', '#0f4a96'), ('dried,\ncapillary', 'p45_dry_cap20', '#9a9a9a'), ('UV-arrested,\ndried', 'p45_uvdry', C['uv'])]
 for i, (lab, pre, col) in enumerate(items):
     w_, R_ = t3d(pre); _, D_ = t3d(pre, 'R_diff'); c_ = colour(w_, R_); cdf = colour(w_, D_)
@@ -60,14 +60,14 @@ for i, (lab, pre, col) in enumerate(items):
     ax.scatter([i], [cdf['C']], s=16, facecolors='none', edgecolors=col, lw=0.8, zorder=3)
 ax.scatter([], [], s=22, c='#606060', label='total'); ax.scatter([], [], s=16, facecolors='none', edgecolors='#606060', label='diffuse only')
 beetle_line(ax); ax.set_xticks(range(len(items))); ax.set_xticklabels([q[0] for q in items], fontsize=4.6)
-ax.set_xlim(-0.5, len(items) - 0.5); ax.set_ylim(24, 62); ax.set_ylabel('Chroma C*'); ax.legend(loc='lower right', fontsize=5.5, borderaxespad=0.1, ncol=2, columnspacing=1.0, handletextpad=0.2)
+ax.set_xlim(-0.5, len(items) - 0.5); ax.set_ylim(24, 62); ax.set_ylabel('Chroma $C$*'); ax.legend(loc='lower right', fontsize=5.5, borderaxespad=0.1, ncol=2, columnspacing=1.0, handletextpad=0.2)
 ax.text(-0.4, cbt['C'] + 0.5, '$A.\\ graafi$', fontsize=5.5, va='bottom')
 
 # F: beetle structure vs PACS lock in identical optics
 ax = fig.add_subplot(gs[1, 2]); panel(ax, 'F', x=-0.27, y=1.06)
 for pre, lab, col in (('Agraafi_voxel_n156_air_s20', '$A.\\ graafi$ tomogram', C['beetle']), ('p45_block_n156', 'arrested liquid, same block', C['pacs'])):
-    w_, R_ = t3d(pre, pols=('x',)); c_ = colour(w_, R_); ax.plot(w_, R_, color=col, lw=1.0, label=f'{lab}: C* {c_["C"]:.1f}')
+    w_, R_ = t3d(pre, pols=('x',)); c_ = colour(w_, R_); ax.plot(w_, R_, color=col, lw=1.0, label=f'{lab}: $C$* {c_["C"]:.1f}')
 ax.set_xlim(400, 780); ax.set_ylim(0, 0.8); ax.set_yticks([0, 0.2, 0.4, 0.6]); ax.set_xlabel('Wavelength (nm)'); ax.set_ylabel('Reflectance')
-ax.legend(loc='upper right', fontsize=5.3, borderaxespad=0.1, title='n = 1.56, tomogram-sized block, x pol.', title_fontsize=5.3)
+ax.legend(loc='upper right', fontsize=5.3, borderaxespad=0.1, title='$n$ = 1.56, tomogram-sized block, $x$ pol.', title_fontsize=5.3)
 print('beetle', cbt['C'], 'PACS', cp['C'], 'UV', cu['C'], 'glass', cg['C'], 'ens', np.mean(Cs), np.std(Cs, ddof=1), 'disp', cd)
 save(fig, 'Fig4_beetle_hue')

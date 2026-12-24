@@ -21,7 +21,7 @@ for k in ('green_lutein', 'green_CdS', 'red_PR254', 'red_CdSSe'):
     hd.append(plt.Line2D([], [], color=col[k], marker='o', ms=2, lw=0.9, label=lab[k]))
     ax.plot(d0 * S, fdtd[k], '*', color=col[k], ms=8, mec='k', mew=0.4, zorder=5)
     print(f'{k}: offset {off:+.1f}, FDTD at d {d0 * S:.0f} nm, curve max in window {Cs[ok].max():.1f} at {d[ok][np.argmax(Cs[ok])]:.0f} nm')
-ax.set_xlabel('mean film diameter d (nm)', fontsize=7); ax.set_ylabel('C*', fontsize=7); ax.tick_params(labelsize=6)
+ax.set_xlabel('mean film diameter $d$ (nm)', fontsize=7); ax.set_ylabel('$C$*', fontsize=7); ax.tick_params(labelsize=6)
 ax.set_xlim(195, 300); ax.set_ylim(0, 75); ax.legend(handles=hd, fontsize=6, loc='lower right', frameon=False)
 fig.tight_layout(); fig.savefig(OUT + 'FigS_size_scan.pdf'); fig.savefig(OUT + 'FigS_size_scan.png', dpi=200)
 print('wrote FigS_size_scan')

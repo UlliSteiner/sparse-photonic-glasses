@@ -37,7 +37,7 @@ for f in ('scale_Reflection_05 (2).txt', 'scale_Reflection_02 (2).txt'):
     w, R = spec(f); ax.plot(w, R, color='#b0b0b0', lw=0.8)
 w, R = spec('scale_Reflection_04 (2).txt'); cb = colour(w, R)
 ax.plot(w, R, color=C['beetle'], lw=1.3)
-ax.text(545, 0.24, f'best scale\nC* {cb["C"]:.1f}, h {cb["h"]:.0f}°', fontsize=6)
+ax.text(545, 0.24, f'best scale\n$C$* {cb["C"]:.1f}, $h$ {cb["h"]:.0f}°', fontsize=6)
 ax.text(655, 0.125, 'other blue scales', fontsize=6, color='#808080')
 swatch(ax, cb['rgb'], (0.74, 0.74, 0.2, 0.2))
 ax.set_xlim(400, 780); ax.set_ylim(0, 0.4); ax.set_xlabel('Wavelength (nm)'); ax.set_ylabel('Reflectance')
@@ -58,7 +58,7 @@ def pick(r):
     if k == 'yang2018' and 'PEO' in n: return 'gl'
     return None
 gl = [r for r in rows if pick(r) == 'gl']; od = [r for r in rows if pick(r) == 'ord']
-ax.scatter([r['h'] for r in gl], [r['C'] for r in gl], s=9, c=C['lit'], lw=0, alpha=0.8, label=f'photonic glasses, measured (n = {len(gl)})')
+ax.scatter([r['h'] for r in gl], [r['C'] for r in gl], s=9, c=C['lit'], lw=0, alpha=0.8, label=f'photonic glasses, measured ($n$ = {len(gl)})')
 ax.scatter([r['h'] for r in od], [r['C'] for r in od], s=12, facecolors='none', edgecolors='#606060', lw=0.7, label='opals (iridescent)')
 ax.scatter([cb['h']], [cb['C']], marker='*', s=60, c=C['beetle'], edgecolors='w', lw=0.5, zorder=4)
 ax.annotate('$A.\\ graafi$', (cb['h'], cb['C']), xytext=(-6, -2), textcoords='offset points', ha='right', va='center', fontsize=6)
@@ -84,7 +84,7 @@ ax.annotate('red', (pts[4][0]['h'], pts[3][0]['C']), xytext=(5, -3), textcoords=
 print('this work', [(round(p[0]['h']), round(p[0]['C'], 1)) for p in pts])
 ax.axhline(24, color='#c0c0c0', lw=0.6, ls='--', zorder=0); ax.text(5, 25, 'best measured glass', fontsize=5.5, color='#808080')
 ax.set_xlim(0, 360); ax.set_xticks(range(0, 361, 90)); ax.set_ylim(0, 88); ax.set_yticks(range(0, 81, 20))
-ax.set_xlabel('Hue angle $h_{ab}$ (°)'); ax.set_ylabel('Chroma C*')
+ax.set_xlabel('Hue angle $h_{ab}$ (°)'); ax.set_ylabel('Chroma $C$*')
 ax.legend(loc='upper left', fontsize=5.5, handletextpad=0.3, borderaxespad=0.1, ncol=1)
 ax.set_title('Chroma vs hue (CIELAB, D65)', fontsize=6.5)
 save(fig, 'Fig1_benchmark')

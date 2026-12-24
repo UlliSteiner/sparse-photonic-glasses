@@ -10,10 +10,10 @@ from matplotlib.patches import Circle
 
 S = np.load(OUT + 'sv_cache_v2.npz')
 A_ = _ROOT + '/amorphous/'; SUM = json.load(open(A_ + 'phi_scan/summary.json')); MRJ = json.load(open(A_ + 'phi045/mrj_scale.json'))
-structs = [('ideal30', '', 'charged liquid, frozen', r'$\varphi$ 0.30 (optimum)'),
-           ('lock45', '', 'Coulomb-arrested liquid', r'$\varphi$ 0.45, +40 mV partners'),
-           ('mrj', '', 'MRJ jammed', r'$\varphi$ 0.63'),
-           ('stealthy30', '', 'stealthy hyperuniform', r'from $\varphi$ 0.30, $\chi$ 0.40')]
+structs = [('ideal30', '', 'charged liquid, frozen', r'$\phi$ 0.30 (optimum)'),
+           ('lock45', '', 'Coulomb-arrested liquid', r'$\phi$ 0.45, +40 mV partners'),
+           ('mrj', '', 'MRJ jammed', r'$\phi$ 0.63'),
+           ('stealthy30', '', 'stealthy hyperuniform', r'from $\phi$ 0.30, $\chi$ 0.40')]
 svkey = dict(ideal30='ideal30', lock45='lock45', mrj='mrj', stealthy30='stealthy30')
 kred = dict(ideal30=('0.30', None), lock45=('0.45', None), stealthy30=('0.30', None), mrj=(None, MRJ))
 def qred(k):   # 4 pi n_eff d_film / 700 nm, d_film = 210 nm x hue scale x 0.9246

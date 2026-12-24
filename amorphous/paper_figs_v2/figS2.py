@@ -55,14 +55,14 @@ dp, gap = 0.5, 0.5
 zT = -gap; zsrc = TH + gap + 0.2; zR = zsrc - 0.1
 ax = fig.add_subplot(gs[0]); panel(ax, 'A', x=0.0, y=1.0)
 cell(ax, [(zT - 0.1 - dp, zT - 0.1, PML), (zT - 0.1, TH, 'white'), (TH, zsrc + 0.1, GLASS), (zsrc + 0.1, zsrc + 0.1 + dp, PML)],
-     [(zR, 'R', -0.13), (zT, 'T', 0)], (zsrc, 0.13), 0, 'Meep (Fig. S2, films on glass)',
+     [(zR, '$R$', -0.13), (zT, '$T$', 0)], (zsrc, 0.13), 0, 'Meep (Fig. S2, films on glass)',
      [(zsrc + 0.1 + dp / 2, 'PML'), (TH + 0.35, 'glass, $n$ = 1.5'), (-0.3, 'air'), (zT - 0.1 - dp / 2, 'PML')], TH / 2, '≈ 2.9 µm', '3.7–4.0')
 
 # B: Tidy3D. Light from air at normal or oblique incidence; backing half-space n_b through the PML
 lm = 0.8; g2 = 0.5 * lm; zt = -g2; zs2 = TH + g2; zr = zs2 + 0.25 * lm; dp2 = 0.45
 ax = fig.add_subplot(gs[1]); panel(ax, 'B', x=0.0, y=1.0)
 cell(ax, [(zt - g2 - dp2, zt - g2, PML), (zt - g2, 0.0, BACK), (0.0, zr + g2, 'white'), (zr + g2, zr + g2 + dp2, PML)],
-     [(zr, 'R, R$_0$', 0.1), (zt, 'T, T$_0$', 0)], (zs2, -0.12), 20, 'Tidy3D (main text, Fig. S2)',
+     [(zr, '$R$, $R_\\mathrm{0}$', 0.1), (zt, '$T$, $T_\\mathrm{0}$', 0)], (zs2, -0.12), 20, 'Tidy3D (main text, Fig. S2)',
      [(zr + g2 + dp2 / 2, 'PML'), (zs2 + 0.1, 'air'), (-g2 / 2 - 0.05, 'backing $n_b$'), (zt - g2 - dp2 / 2, 'PML')], TH / 2, '2.7–3.9 µm', '3.7–5.1')
 ax.plot([Lx / 3, Lx / 3], [zs2, zs2 - 0.5], color=RED, lw=0.5, ls=':', zorder=5)
 ax.text(Lx / 3 + 0.25, zs2 - 0.12, r'$\theta$', fontsize=6.5, color=RED, ha='center', va='center', zorder=6)
@@ -78,8 +78,8 @@ for a_ in (-75, -55, -35, -12, 8, 50, 70):
 arrow(ax, (0, -0.12), (0, -1.0), 'k', 1.2, 7); ax.text(0.06, -0.95, 'order 0', fontsize=FS, ha='left', va='center')
 for a_ in (-65, -40, -18, 22, 45, 68):
     t = np.radians(a_); arrow(ax, (0, -0.12), (0.75 * np.sin(t), -0.12 - 0.75 * np.cos(t)), '0.55', 0.6, 5)
-ax.text(-1.05, 0.75, 'diffuse:\nall orders\n$m \\neq 0$', fontsize=FS, color='0.4', ha='left', va='center')
-ax.text(0, -1.25, '$\\sin\\theta_m = \\sin\\theta_0 + m\\lambda/(nL)$\n$L$ = 3.7–5.1 µm: ≈ 70–500 open orders in air\n'
+ax.text(-1.05, 0.75, 'diffuse:\nall orders\n$m \\neq \\mathrm{0}$', fontsize=FS, color='0.4', ha='left', va='center')
+ax.text(0, -1.25, '$\\sin\\theta_m = \\sin\\theta_\\mathrm{0} + m\\lambda/(nL)$\n$L$ = 3.7–5.1 µm: ≈ 70–500 open orders in air\n'
         'specular = order 0, diffuse = total $-$ specular', fontsize=FS, ha='center', va='top')
 ax.set_xlim(-1.15, 1.15); ax.set_ylim(-2.05, 1.6); ax.set_aspect('equal'); ax.axis('off')
 ax.set_title('specular and diffuse', fontsize=6.5, pad=3)
@@ -95,14 +95,14 @@ for x0, x1, y, lab, col in ((400, 590, 0.4, 'run 1: absorbing pole medium (400�
     ax.text(x0 + 3 if x0 == 400 else x1 - 3, y * 1.9 if x0 == 400 else y / 1.9, lab, fontsize=FS, ha='left' if x0 == 400 else 'right',
             va='bottom' if x0 == 400 else 'top')
 ax.text(541, 1.5e-6, 'fit $L_p$: 545–585 nm\njoin: 560 nm (dashed)', fontsize=FS, ha='right', va='bottom', color=C['cdsse'])
-ax.text(795, 1e-4, 'above the join:\n$R = R_\\mathrm{run\\,2}\\,\\exp(-\\sqrt{4\\pi k L_p/\\lambda})$', fontsize=FS, ha='right',
+ax.text(795, 1e-4, 'above the join:\n$R = R_\\mathrm{run\\,2}\\,\\exp(-\\sqrt{\\mathrm{4}\\pi k L_p/\\lambda})$', fontsize=FS, ha='right',
         va='center')
-ax.set_xlim(400, 800); ax.set_ylim(1e-6, 3); ax.set_xlabel('Wavelength (nm)'); ax.set_ylabel('$k$ (CdS$_{0.7}$Se$_{0.3}$, 15 vol%)')
+ax.set_xlim(400, 800); ax.set_ylim(1e-6, 3); ax.set_xlabel('Wavelength (nm)'); ax.set_ylabel('$k$ (CdS$_\\mathrm{0.7}$Se$_\\mathrm{0.3}$, 15 vol%)')
 ax.set_title('split runs for a sharp absorption edge', fontsize=6.5, pad=3)
 # E: parameter table
 rows = [('', 'Meep', 'Tidy3D'), ('incidence', 'glass side, 0°', 'air side, 0°, 45°'),
-        ('grid', '25 nm, uniform', '≥ 20 cells per λ in PS'), ('λ range (nm)', '400–1000', '400–800'), ('frequencies', '120', '101–151'),
-        ('pulse', 'Gaussian', 'Gaussian'), ('PS index', '1.59', 'Sellmeier'), ('stop', 'fields 10$^{-6}$', 'fields 10$^{-5}$'),
+        ('grid', '25 nm, uniform', '≥ 20 cells per $\\lambda$ in PS'), ('$\\lambda$ range (nm)', '400–1000', '400–800'), ('frequencies', '120', '101–151'),
+        ('pulse', 'Gaussian', 'Gaussian'), ('PS index', '1.59', 'Sellmeier'), ('stop', 'fields 10$^{-\\mathrm{6}}$', 'fields 10$^{-\\mathrm{5}}$'),
         ('polarisation', '$x$, $y$ averaged', '$x$, $y$ averaged'), ('normalisation', 'empty glass cell', 'source power')]
 ax = fig.add_axes([0.715, 0.085, 0.27, 0.29]); ax.axis('off'); panel(ax, 'E', x=-0.04, y=1.03)
 for i, (a_, b_, c_) in enumerate(rows):

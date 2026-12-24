@@ -1,6 +1,6 @@
 {
  "liquid": {
-  "label": "frozen liquid, $\\phi = 0.30$",
+  "label": "frozen liquid, $\\phi$ = 0.30",
   "ztop_um": 2.699345645388794,
   "lam_peak_um": 0.427807,
   "R_peak": 0.517127,
@@ -651,7 +651,7 @@
   }
  },
  "lock": {
-  "label": "Coulomb-arrested liquid, $\\phi = 0.45$",
+  "label": "Coulomb-arrested liquid, $\\phi$ = 0.45",
   "ztop_um": 2.695865359341431,
   "lam_peak_um": 0.430108,
   "R_peak": 0.43636,
@@ -1302,7 +1302,7 @@
   }
  },
  "mrj": {
-  "label": "MRJ, $\\phi = 0.63$",
+  "label": "MRJ, $\\phi$ = 0.63",
   "ztop_um": 2.698828901550293,
   "lam_peak_um": 0.437158,
   "R_peak": 0.405494,
