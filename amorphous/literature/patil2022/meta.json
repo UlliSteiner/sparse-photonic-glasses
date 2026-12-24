@@ -1,0 +1,41 @@
+{
+ "common": {
+  "figure": "Fig. 1",
+  "source": "Patil et al., Adv. Opt. Mater. 2022, 10, 2102162 (arXiv:2111.10687); digitised from arXiv version (high-res raster, 600 dpi render)",
+  "measurement": "CRAIC AX10 microspectrophotometer, 50x objective (NA not stated), 75 W Xe lamp, ~3x3 um probe area at supraball centre; silver mirror as reflectance standard; mean of 15 supraballs (SD band not digitised)",
+  "absolute": "relative to silver mirror (specular, near-normal, objective NA cone); plotted in %; not hemispherical",
+  "structure": "single-component supraballs by reverse-emulsion assembly in 1-octanol, dried at 60 C, on Piranha-cleaned Si wafer; disordered (amorphous) packing, phi ~0.6 assumed; particle size from SANS (SI Fig. S1, not in arXiv file); model uses 220 nm mean diameter",
+  "digitisation": "axes calibrated from major ticks (residuals <0.4 px at 4.2 px/nm, ~51 px/% top, ~118 px/% bottom); curve traced by colour centroid; gaps where simulated curves (green/red, drawn on top) occlude the experimental line interpolated linearly (silica: up to 25 nm gap at ~475 nm; melanin line under translucent red band handled). Accuracy ~ +/-0.1 % R, +/-1 nm."
+ },
+ "wavelength_grid": "400-700 nm, 1 nm",
+ "units": "fraction (plotted % / 100)",
+ "curves": [
+  {
+   "name": "silica_supraball_exp",
+   "panel": "Fig. 1 (top: silica, bottom: melanin)",
+   "sample": {
+    "material": "Stoeber silica",
+    "diameter_nm": "~220 (model value; SANS value in SI)",
+    "core_shell": null,
+    "absorber": "none"
+   },
+   "peak_nm": 460.0,
+   "R_peak": 0.346,
+   "quality": "whitish/pale green-cyan; very weak hump ~0.346 at ~465 nm on 0.25-0.37 background; max at 400 nm edge (0.367); left axis 22-40 %"
+  },
+  {
+   "name": "melanin_supraball_exp",
+   "panel": "Fig. 1 (top: silica, bottom: melanin)",
+   "sample": {
+    "material": "synthetic melanin (polydopamine)",
+    "diameter_nm": "~220 (model value; SANS value in SI)",
+    "core_shell": null,
+    "absorber": "melanin (whole particle)"
+   },
+   "peak_nm": 577.0,
+   "R_peak": 0.089,
+   "quality": "dark; peak 0.089 at ~577 nm, min 0.039 at 470 nm; low absolute R (dark olive/brown)"
+  }
+ ],
+ "skipped": "simulated curves in Fig. 1 (green, red) and all of Figs. 2-6 (CG-MD + FDTD simulations only). Supplementary Information not contained in either PDF."
+}

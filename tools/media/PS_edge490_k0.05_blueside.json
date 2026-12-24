@@ -1,0 +1,24 @@
+{
+    "attrs": {},
+    "name": "PS_edge490_k0.05_blueside",
+    "frequency_range": null,
+    "allow_gain": false,
+    "nonlinear_spec": null,
+    "modulation_spec": null,
+    "viz_spec": null,
+    "heat_spec": null,
+    "type": "Lorentz",
+    "eps_inf": 1.0,
+    "coeffs": [
+        [
+            1.4435,
+            2108497490554166.2,
+            0.0
+        ],
+        [
+            0.04338874706170975,
+            699286034872553.0,
+            84113285172827.44
+        ]
+    ]
+}

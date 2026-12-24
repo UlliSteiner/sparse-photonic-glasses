@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive 3D packings (Figs. 1A and 2A)</title>
+<style>
+  :root { --ink: #1a1a1a; --muted: #5f6368; --line: #d9d9d9; --bg: #ffffff; --accent: #e8eaed; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink);
+               font: 14px/1.4 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  body { display: flex; flex-direction: column; }
+  header { padding: 12px 16px 6px; }
+  h1 { font-size: 16px; margin: 0 0 4px; font-weight: 600; }
+  .help { color: var(--muted); font-size: 12.5px; margin: 0; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; padding: 6px 16px 8px; border-bottom: 1px solid var(--line); }
+  nav button { font: inherit; font-size: 13px; padding: 5px 10px 5px 8px; border: 1px solid var(--line); border-radius: 6px;
+               background: #fff; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+  nav button .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+  nav button[aria-pressed="true"] { background: var(--accent); border-color: #9aa0a6; }
+  nav button.tool { margin-left: auto; }
+  nav button.tool + button.tool { margin-left: 0; }
+  main { position: relative; flex: 1; min-height: 300px; }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+  canvas:active { cursor: grabbing; }
+  .info { position: absolute; left: 16px; top: 12px; pointer-events: none; }
+  .info .name { font-size: 15px; font-weight: 600; }
+  .info .name i { font-weight: 600; }
+  .info .sub { color: var(--muted); font-size: 12.5px; }
+  .toggle { display: none; pointer-events: auto; margin-top: 6px; font-size: 13px; cursor: pointer; }
+  .size { display: none; pointer-events: auto; margin-top: 6px; font-size: 13px; align-items: center; gap: 8px; }
+  .size input { width: 160px; } .size output { min-width: 3.2em; font-variant-numeric: tabular-nums; }
+  .scale { position: absolute; left: 16px; bottom: 16px; pointer-events: none; font-size: 12.5px; }
+  .scale .bar { height: 3px; background: var(--ink); margin-bottom: 4px; }
+  .err { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; padding: 24px;
+         color: var(--muted); text-align: center; }
+  footer { color: var(--muted); font-size: 11.5px; padding: 6px 16px 10px; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Interactive 3D packings of Figs. 1A and 2A</h1>
+  <p class="help">Drag to rotate · Shift-drag or right-drag to pan · Wheel or pinch to zoom · Double-click to reset the view.
+    Orthographic view; the start view matches the figures. The slider shrinks the PS spheres about their centres, to look into the assembly.</p>
+</header>
+<nav id="nav" aria-label="Structure"></nav>
+<main>
+  <canvas id="c" aria-label="3D rendering of the selected packing"></canvas>
+  <div class="info"><div class="name" id="name"></div><div class="sub" id="sub"></div>
+    <label class="toggle" id="tog"><input type="checkbox" id="showps" checked> show PS spheres</label>
+    <label class="size" id="sizebox">sphere size <input type="range" id="rf" min="10" max="100" step="1" value="100"
+      aria-label="PS sphere radius, percent of true size"> <output id="rfout">100 %</output></label></div>
+  <div class="scale"><div class="bar" id="bar"></div><span id="barlabel"></span></div>
+  <div class="err" id="err">This viewer needs WebGL 2 and DecompressionStream (current Chrome, Edge, Firefox or Safari).</div>
+</main>
+<footer id="foot">Simulated structures (Fig. 2A): 2 × 2 × 2 µm blocks cut from the periodic boxes (PS spheres, periodic images included);
+  spheres are ray-cast exactly and cut by the block faces (cut faces darker). Also: 0.9 × 0.9 × 0.9 µm block of the
+  Coulomb-arrested liquid (φ 0.45), PS spheres (blue) and partner particles (red, diameter 60 nm; not shown in the main text). The size slider scales the
+  PS spheres only (partners keep their size). <i>A. graafi</i>: segmented FIB-SEM mask
+  (15 nm voxels, Gaussian-smoothed by one voxel), surface mesh at 30 nm; block faces closed (cut faces darker).</footer>
+<script>
+"use strict";
+const DATA = /*DATA*/null;
+
+const canvas = document.getElementById("c");
+const gl = canvas.getContext("webgl2", { antialias: true });
+if (!gl || typeof DecompressionStream === "undefined") { document.getElementById("err").style.display = "flex"; throw new Error("no WebGL2"); }
+
+function raw(b64) { const s = atob(b64), u = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i); return u; }
+async function unzip(b64) {     // gzip-compressed binary blocks
+  const st = new Blob([raw(b64)]).stream().pipeThrough(new DecompressionStream("gzip"));
+  return new Uint8Array(await new Response(st).arrayBuffer());
+}
+async function decode(d) {
+  if (d.kind === "mesh") {
+    const q = new Uint16Array((await unzip(d.v)).buffer), P = new Float32Array(q.length);
+    for (let i = 0; i < q.length; i++) { const k = i % 3; P[i] = (q[i] / 65535 - 0.5) * d.box[k]; }
+    d.V = P; d.N = new Int8Array((await unzip(d.n)).buffer); d.C = await unzip(d.c); d.T = new Uint32Array((await unzip(d.t)).buffer);
+  } else { d.Sph = new Float32Array((await unzip(d.s)).buffer); if (d.types) d.Typ = await unzip(d.types); }
+}
+
+// ---------- shaders ----------
+const COMMON = `#version 300 es
+precision highp float;
+uniform mat3 uR; uniform float uS; uniform float uRf; uniform vec2 uPan; uniform float uAspect; uniform float uZr;
+`;
+const SHADE = `
+uniform vec3 uBase; uniform vec3 uCut;
+vec3 shade(vec3 n, vec3 col) {
+  vec3 L = normalize(vec3(-0.35, 0.55, 0.75)); vec3 V = vec3(0.0, 0.0, 1.0);
+  if (dot(n, V) < 0.0) n = -n;
+  float d = max(dot(n, L), 0.0);
+  float s = pow(max(dot(n, normalize(L + V)), 0.0), 40.0);
+  return col * (0.38 + 0.62 * d) + 0.18 * s;
+}
+vec3 shadeCut(vec3 n, vec3 col) {   // cut faces: nearly flat, as in Figs. 1A and 2A
+  vec3 L = normalize(vec3(-0.35, 0.55, 0.75));
+  return col * (0.82 + 0.18 * abs(dot(n, L)));
+}
+`;
+const MESH_VS = COMMON + `
+in vec3 aP; in vec3 aN; in float aC;
+out vec3 vN; out float vC;
+void main() {
+  vec3 v = uS * (uR * aP) + vec3(uPan, 0.0);
+  gl_Position = vec4(v.x / uAspect, v.y, -v.z / uZr, 1.0);
+  vN = uR * aN; vC = aC;
+}`;
+const MESH_FS = COMMON + SHADE + `
+in vec3 vN; in float vC; out vec4 o;
+void main() { vec3 n = normalize(vN); o = vec4(vC > 0.5 ? shadeCut(n, uCut) : shade(n, uBase), 1.0); }`;
+const SPH_VS = COMMON + `
+in vec2 aQ; in vec4 aS; in float aT;
+out vec2 vXY; flat out vec4 vSph; flat out float vT;
+void main() {
+  vec3 c = uS * (uR * aS.xyz) + vec3(uPan, 0.0);
+  float rr = aS.w * (aT < 0.5 ? uRf : 1.0);
+  float r = uS * rr * 1.03;
+  vec2 xy = c.xy + aQ * r;
+  vXY = xy; vSph = vec4(aS.xyz, rr); vT = aT;
+  gl_Position = vec4(xy.x / uAspect, xy.y, 0.0, 1.0);
+}`;
+const SPH_FS = COMMON + SHADE + `
+uniform vec3 uBox; uniform vec3 uBase2; uniform vec3 uCut2; uniform float uHide0;
+in vec2 vXY; flat in vec4 vSph; flat in float vT; out vec4 o;
+void main() {
+  if (vT < 0.5 && uHide0 > 0.5) discard;
+  mat3 Rt = transpose(uR);
+  vec3 ro = Rt * vec3((vXY - uPan) / uS, 20.0);
+  vec3 rd = Rt * vec3(0.0, 0.0, -1.0);
+  vec3 oc = ro - vSph.xyz; float b = dot(oc, rd); float cc = dot(oc, oc) - vSph.w * vSph.w;
+  float disc = b * b - cc; if (disc < 0.0) discard;
+  float sq = sqrt(disc); float ts0 = -b - sq, ts1 = -b + sq;
+  vec3 h = 0.5 * uBox;
+  vec3 inv = 1.0 / (rd + sign(rd) * 1e-9 + vec3(equal(rd, vec3(0.0))) * 1e-9);
+  vec3 t0 = (-h - ro) * inv, t1 = (h - ro) * inv;
+  vec3 tmin = min(t0, t1), tmax = max(t0, t1);
+  float tb0 = max(max(tmin.x, tmin.y), tmin.z), tb1 = min(min(tmax.x, tmax.y), tmax.z);
+  float tn = max(ts0, tb0), tf = min(ts1, tb1);
+  if (tn > tf) discard;
+  vec3 p = ro + tn * rd; vec3 n; bool cut = false;
+  if (ts0 >= tb0) { n = (p - vSph.xyz) / vSph.w; }
+  else {
+    n = (tmin.x == tb0) ? vec3(-sign(rd.x), 0.0, 0.0) : (tmin.y == tb0) ? vec3(0.0, -sign(rd.y), 0.0) : vec3(0.0, 0.0, -sign(rd.z));
+    cut = true;
+  }
+  float vz = uS * (uR * p).z;
+  gl_FragDepth = 0.5 - 0.5 * vz / uZr;
+  vec3 nv = normalize(uR * n); bool isP = vT > 0.5;
+  o = vec4(cut ? shadeCut(nv, isP ? uCut2 : uCut) : shade(nv, isP ? uBase2 : uBase), 1.0);
+}`;
+
+function program(vs, fs) {
+  const p = gl.createProgram();
+  for (const [type, src] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) {
+    const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
+    gl.attachShader(p, s);
+  }
+  gl.linkProgram(p);
+  if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
+  const u = {}; const n = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS);
+  for (let i = 0; i < n; i++) { const name = gl.getActiveUniform(p, i).name; u[name] = gl.getUniformLocation(p, name); }
+  return { p, u };
+}
+const LINE_FS = COMMON + `
+out vec4 o; void main() { o = vec4(0.80, 0.82, 0.86, 1.0); }`;
+const LINE_VS = COMMON + `
+in vec3 aP; uniform vec3 uBox;
+void main() { vec3 v = uS * (uR * (aP * 0.5 * uBox)) + vec3(uPan, 0.0); gl_Position = vec4(v.x / uAspect, v.y, -v.z / uZr, 1.0); }`;
+const PM = program(MESH_VS, MESH_FS), PS = program(SPH_VS, SPH_FS), PL = program(LINE_VS, LINE_FS);
+const boxVao = gl.createVertexArray(); gl.bindVertexArray(boxVao);
+{ const e = []; const c = [-1, 1];   // the 12 block edges, in units of the half box
+  for (const a of c) for (const b of c) { e.push(-1, a, b, 1, a, b, a, -1, b, a, 1, b, a, b, -1, a, b, 1); }
+  const lb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, lb); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(e), gl.STATIC_DRAW);
+  const loc = gl.getAttribLocation(PL.p, "aP"); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 3, gl.FLOAT, false, 0, 0); }
+gl.bindVertexArray(null);
+
+function attrib(prog, name, data, size, type, norm, divisor) {
+  const loc = gl.getAttribLocation(prog.p, name); if (loc < 0) return;
+  const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, size, type, norm, 0, 0);
+  if (divisor) gl.vertexAttribDivisor(loc, divisor);
+}
+
+// ---------- geometry (built lazily, once per structure) ----------
+function build(d) {
+  if (d.vao) return;
+  d.vao = gl.createVertexArray(); gl.bindVertexArray(d.vao);
+  if (d.kind === "mesh") {
+    attrib(PM, "aP", d.V, 3, gl.FLOAT, false);
+    attrib(PM, "aN", d.N, 3, gl.BYTE, true);
+    attrib(PM, "aC", d.C, 1, gl.UNSIGNED_BYTE, false);
+    const t = d.T;
+    const ib = gl.createBuffer(); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, ib); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, t, gl.STATIC_DRAW);
+    d.count = t.length; d.detail = (t.length / 3).toLocaleString("en-US") + " triangles";
+  } else {
+    attrib(PS, "aQ", new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), 2, gl.FLOAT, false);
+    const s = d.Sph;
+    attrib(PS, "aS", s, 4, gl.FLOAT, false, 1);
+    attrib(PS, "aT", d.Typ || new Uint8Array(s.length / 4), 1, gl.UNSIGNED_BYTE, false, 1);
+    d.count = s.length / 4; d.detail = d.count.toLocaleString("en-US") + " spheres in view";
+    if (d.Typ) { const np = d.Typ.reduce((a, x) => a + x, 0); d.detail = `${d.count - np} PS spheres and ${np} partners in view`; }
+  }
+  gl.bindVertexArray(null);
+}
+
+// ---------- camera ----------
+function startRotation() {      // azimuth 38 deg, elevation 24 deg, z up (as render_voxels.py)
+  const az = 38 * Math.PI / 180, el = 24 * Math.PI / 180;
+  const view = [-Math.cos(el) * Math.cos(az), -Math.cos(el) * Math.sin(az), -Math.sin(el)];
+  let right = [view[1], -view[0], 0]; const nr = Math.hypot(...right); right = right.map(x => x / nr);
+  const up = [right[1] * view[2] - right[2] * view[1], right[2] * view[0] - right[0] * view[2], right[0] * view[1] - right[1] * view[0]];
+  return [right, up, view.map(x => -x)];       // rows: model -> view
+}
+const mul = (A, B) => A.map(r => [0, 1, 2].map(j => r[0] * B[0][j] + r[1] * B[1][j] + r[2] * B[2][j]));
+function rotX(a) { const c = Math.cos(a), s = Math.sin(a); return [[1, 0, 0], [0, c, -s], [0, s, c]]; }
+function rotY(a) { const c = Math.cos(a), s = Math.sin(a); return [[c, 0, s], [0, 1, 0], [-s, 0, c]]; }
+function orthonormalise(R) {
+  const n = v => { const l = Math.hypot(...v); return v.map(x => x / l); };
+  const a = n(R[0]); let b = R[1]; const d = a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+  b = n(b.map((x, i) => x - d * a[i]));
+  return [a, b, [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]]];
+}
+
+const cam = { R: startRotation(), S: 1, pan: [0, 0] };
+let rf = 1;                                   // PS sphere radius factor (slider)
+let cur = null;
+function fit() {
+  const h = cur.box.map(x => x / 2); let mx = 0, my = 0; const aspect = canvas.clientWidth / canvas.clientHeight;
+  for (const sx of [-1, 1]) for (const sy of [-1, 1]) for (const sz of [-1, 1]) {
+    const p = [sx * h[0], sy * h[1], sz * h[2]];
+    mx = Math.max(mx, Math.abs(cam.R[0][0] * p[0] + cam.R[0][1] * p[1] + cam.R[0][2] * p[2]));
+    my = Math.max(my, Math.abs(cam.R[1][0] * p[0] + cam.R[1][1] * p[1] + cam.R[1][2] * p[2]));
+  }
+  cam.S = 0.86 / Math.max(my, mx / aspect); cam.pan = [0, 0];
+}
+function reset() { cam.R = startRotation(); fit(); draw(); }
+
+// ---------- drawing ----------
+function resize() {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const w = Math.round(canvas.clientWidth * dpr), h = Math.round(canvas.clientHeight * dpr);
+  if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
+}
+let pending = false;
+function draw() { if (!pending) { pending = true; requestAnimationFrame(render); } }
+function render() {
+  pending = false; resize();
+  gl.viewport(0, 0, canvas.width, canvas.height);
+  gl.clearColor(1, 1, 1, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT); gl.enable(gl.DEPTH_TEST);
+  const prog = cur.kind === "mesh" ? PM : PS; gl.useProgram(prog.p);
+  const u = prog.u, aspect = canvas.clientWidth / canvas.clientHeight;
+  gl.uniformMatrix3fv(u.uR, true, cam.R.flat());
+  gl.uniform1f(u.uS, cam.S); gl.uniform2f(u.uPan, cam.pan[0], cam.pan[1]);
+  gl.uniform1f(u.uAspect, aspect); gl.uniform1f(u.uZr, cam.S * 8.0);
+  if (u.uRf) gl.uniform1f(u.uRf, rf);
+  gl.uniform3fv(u.uBase, cur.base); gl.uniform3fv(u.uCut, cur.cutc);
+  if (u.uBox) gl.uniform3fv(u.uBox, cur.box);
+  if (u.uBase2) { gl.uniform3fv(u.uBase2, cur.base2 || cur.base); gl.uniform3fv(u.uCut2, cur.cut2 || cur.cutc);
+    gl.uniform1f(u.uHide0, cur.types && !document.getElementById("showps").checked ? 1 : 0); }
+  gl.bindVertexArray(cur.vao);
+  if (cur.kind === "mesh") gl.drawElements(gl.TRIANGLES, cur.count, gl.UNSIGNED_INT, 0);
+  else gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, cur.count);
+  gl.bindVertexArray(null);
+  gl.useProgram(PL.p);                       // faint block outline (as in Fig. 1A)
+  gl.uniformMatrix3fv(PL.u.uR, true, cam.R.flat()); gl.uniform1f(PL.u.uS, cam.S); gl.uniform2f(PL.u.uPan, cam.pan[0], cam.pan[1]);
+  gl.uniform1f(PL.u.uAspect, aspect); gl.uniform1f(PL.u.uZr, cam.S * 8.0); gl.uniform3fv(PL.u.uBox, cur.box);
+  gl.bindVertexArray(boxVao); gl.drawArrays(gl.LINES, 0, 24); gl.bindVertexArray(null);
+  // scale bar: 1 um spans cam.S * height/2 CSS pixels
+  const pxPerUm = cam.S * canvas.clientHeight / 2;
+  const L = [0.1, 0.2, 0.5, 1, 2, 5, 10].find(l => l * pxPerUm >= 60) || 10;
+  document.getElementById("bar").style.width = (L * pxPerUm) + "px";
+  document.getElementById("barlabel").textContent = (L >= 1 ? L + " µm" : (L * 1000) + " nm");
+}
+
+// ---------- selection ----------
+const nav = document.getElementById("nav");
+async function select(i) {
+  const d = DATA[i]; if (!d.vao) { await decode(d); build(d); }
+  cur = d; fit();
+  document.getElementById("name").innerHTML = cur.name.replace("A. graafi", "<i>A. graafi</i>");
+  const b = cur.box.map(x => x.toFixed(2)).join(" × ");
+  document.getElementById("sub").textContent = `${cur.sub} · block ${b} µm · ${cur.detail}`;
+  document.getElementById("tog").style.display = d.types ? "block" : "none";
+  document.getElementById("sizebox").style.display = d.kind === "spheres" ? "flex" : "none";
+  [...nav.querySelectorAll("button[data-i]")].forEach(btn => btn.setAttribute("aria-pressed", btn.dataset.i == i));
+  draw();
+}
+DATA.forEach((d, i) => {
+  const btn = document.createElement("button"); btn.dataset.i = i;
+  const rgb = d.cutc.map(x => Math.round(255 * x)).join(",");
+  btn.innerHTML = `<span class="dot" style="background:rgb(${rgb})"></span>` + d.name.replace("A. graafi", "<i>A. graafi</i>");
+  btn.onclick = () => select(i); nav.appendChild(btn);
+});
+const rb = document.createElement("button"); rb.className = "tool"; rb.textContent = "Reset view"; rb.onclick = reset; nav.appendChild(rb);
+
+// ---------- interaction ----------
+const pts = new Map(); let pinch0 = null;
+const ndc = (x, y) => { const r = canvas.getBoundingClientRect(); const a = r.width / r.height;
+  return [((x - r.left) / r.width * 2 - 1) * a, 1 - (y - r.top) / r.height * 2]; };
+canvas.addEventListener("contextmenu", e => e.preventDefault());
+canvas.addEventListener("pointerdown", e => {
+  canvas.setPointerCapture(e.pointerId);
+  pts.set(e.pointerId, { x: e.clientX, y: e.clientY, pan: e.shiftKey || e.button === 2 || e.button === 1 });
+  if (pts.size === 2) { const [a, b] = [...pts.values()]; pinch0 = { d: Math.hypot(a.x - b.x, a.y - b.y), S: cam.S }; }
+});
+canvas.addEventListener("pointermove", e => {
+  const p = pts.get(e.pointerId); if (!p) return;
+  const dx = e.clientX - p.x, dy = e.clientY - p.y;
+  if (pts.size === 2 && pinch0) {
+    p.x = e.clientX; p.y = e.clientY; const [a, b] = [...pts.values()];
+    cam.S = pinch0.S * Math.hypot(a.x - b.x, a.y - b.y) / pinch0.d; draw(); return;
+  }
+  p.x = e.clientX; p.y = e.clientY;
+  if (p.pan) { const h = canvas.clientHeight; cam.pan[0] += 2 * dx / h; cam.pan[1] -= 2 * dy / h; }
+  else { const k = 0.008; cam.R = orthonormalise(mul(mul(rotY(dx * k), rotX(dy * k)), cam.R)); }
+  draw();
+});
+const up = e => { pts.delete(e.pointerId); if (pts.size < 2) pinch0 = null; };
+canvas.addEventListener("pointerup", up); canvas.addEventListener("pointercancel", up);
+canvas.addEventListener("wheel", e => {
+  e.preventDefault();
+  const f = Math.exp(-e.deltaY * (e.deltaMode === 1 ? 0.05 : 0.0015));
+  const [x, y] = ndc(e.clientX, e.clientY);     // zoom about the cursor
+  cam.pan[0] = x - (x - cam.pan[0]) * f; cam.pan[1] = y - (y - cam.pan[1]) * f; cam.S *= f; draw();
+}, { passive: false });
+canvas.addEventListener("dblclick", reset);
+window.addEventListener("resize", draw);
+document.getElementById("showps").addEventListener("change", draw);
+document.getElementById("rf").addEventListener("input", e => {
+  rf = e.target.value / 100; document.getElementById("rfout").textContent = e.target.value + " %"; draw(); });
+
+select(0);
+</script>
+</body>
+</html>

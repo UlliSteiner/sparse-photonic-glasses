@@ -1,0 +1,189 @@
+{
+ "paper": "Hwang, Stephenson, Magkiriadou, Park, Manoharan, \"Effects of multiple scattering on angle-independent structural color in disordered colloidal materials\", arXiv:1902.08733 (2019; Phys. Rev. E 101, 012614 (2020)); digitised from arXiv PDF vector data",
+ "curves": [
+  {
+   "name": "fig1b_PS280nm_intsphere",
+   "figure_panel": "Fig. 1b, \"experiment\" (light pink markers, 401 points)",
+   "sample": "Direct photonic glass film: 280-nm polystyrene spheres (2 % polydispersity) in AIR, phi=0.53 (gravimetric), thickness 77 um, dried in a sealed glass-slide/coverslip chamber (Mylar spacer); light incident through the glass slide. No absorber. Background behind sample not stated.",
+   "measurement": "Agilent Cary 7000 with integrating sphere (\"reflectance measured from all scattering angles\"); 1 mm x 3 mm spot; reference standard not stated; specular inclusion not stated.",
+   "y_quantity": "absolute reflectance (fraction), not normalised",
+   "quality_note": "Whitish-pink: broad peak ~620 nm on high rising background (R 0.65-0.76). Same film as Figs. 5 and 10; matches Hwang 2021 Fig. 3a/3c 77-um curve. Vector data; axes calibrated from tick-label centres (coincide with axis-box edges); verified on overlay.",
+   "global_max": {
+    "wavelength_nm": 400.0,
+    "R": 0.7584,
+    "at_range_edge": true
+   },
+   "interior_peak": {
+    "wavelength_nm": 620.0,
+    "R": 0.7212
+   },
+   "peak_nm": 620.0,
+   "peak_R": 0.7212,
+   "digitised_range_nm": [
+    400.0,
+    800.0
+   ]
+  },
+  {
+   "name": "fig5a_PS280nm_unpolarized_16deg",
+   "figure_panel": "Fig. 5a unpolarized (purple markers)",
+   "sample": "Direct photonic glass film: 280-nm polystyrene spheres (2 % polydispersity) in AIR, phi=0.53 (gravimetric), thickness 77 um, dried in a sealed glass-slide/coverslip chamber (Mylar spacer); light incident through the glass slide. No absorber. Background behind sample not stated.",
+   "measurement": "Agilent Cary 7000 UMS goniometer: detection angle 16 deg (12 deg aperture), monochromatic illumination through glass slide, glass-slide reflection subtracted, normalised to incident intensity and polariser transmittances; mean of 5 spots.",
+   "y_quantity": "reflectance into the 12-deg detector aperture at 16 deg (fraction of incident power, ~0.007); NOT total hemispherical reflectance - absolute scale not comparable to integrating-sphere data, but spectral shape usable",
+   "quality_note": "Primary peak 660 nm + secondary 580 nm, peak/background contrast low. Vector data; axes calibrated from tick-label centres (coincide with axis-box edges); verified on overlay.",
+   "global_max": {
+    "wavelength_nm": 655.0,
+    "R": 0.0075,
+    "at_range_edge": false
+   },
+   "interior_peak": {
+    "wavelength_nm": 654.0,
+    "R": 0.0075
+   },
+   "peak_nm": 654.0,
+   "peak_R": 0.0075,
+   "digitised_range_nm": [
+    401.0,
+    800.0
+   ]
+  },
+  {
+   "name": "fig5a_PS280nm_copol_16deg",
+   "figure_panel": "Fig. 5a co-polarized (red markers)",
+   "sample": "Direct photonic glass film: 280-nm polystyrene spheres (2 % polydispersity) in AIR, phi=0.53 (gravimetric), thickness 77 um, dried in a sealed glass-slide/coverslip chamber (Mylar spacer); light incident through the glass slide. No absorber. Background behind sample not stated.",
+   "measurement": "Agilent Cary 7000 UMS goniometer: detection angle 16 deg (12 deg aperture), monochromatic illumination through glass slide, glass-slide reflection subtracted, normalised to incident intensity and polariser transmittances; mean of 5 spots. Parallel polarisers.",
+   "y_quantity": "as unpolarized: angle-resolved, aperture-limited reflectance (fraction)",
+   "quality_note": "Most peaked (single-scattering dominated) measured curve: peak ~660 nm over ~0.004 background. Not a natural-light colour measurement. Vector data; axes calibrated from tick-label centres (coincide with axis-box edges); verified on overlay.",
+   "global_max": {
+    "wavelength_nm": 661.0,
+    "R": 0.0058,
+    "at_range_edge": false
+   },
+   "interior_peak": {
+    "wavelength_nm": 661.0,
+    "R": 0.0058
+   },
+   "peak_nm": 661.0,
+   "peak_R": 0.0058,
+   "digitised_range_nm": [
+    401.0,
+    800.0
+   ]
+  },
+  {
+   "name": "fig5a_PS280nm_crosspol_16deg",
+   "figure_panel": "Fig. 5a cross-polarized (blue markers)",
+   "sample": "Direct photonic glass film: 280-nm polystyrene spheres (2 % polydispersity) in AIR, phi=0.53 (gravimetric), thickness 77 um, dried in a sealed glass-slide/coverslip chamber (Mylar spacer); light incident through the glass slide. No absorber. Background behind sample not stated.",
+   "measurement": "Agilent Cary 7000 UMS goniometer: detection angle 16 deg (12 deg aperture), monochromatic illumination through glass slide, glass-slide reflection subtracted, normalised to incident intensity and polariser transmittances; mean of 5 spots. Crossed polarisers (multiply scattered light only).",
+   "y_quantity": "as unpolarized: angle-resolved, aperture-limited reflectance (fraction)",
+   "quality_note": "Noisy; step down at ~600 nm, no peak at 660 nm. Only meaningful as multiple-scattering diagnostic. Vector data; axes calibrated from tick-label centres (coincide with axis-box edges); verified on overlay.",
+   "global_max": {
+    "wavelength_nm": 401.0,
+    "R": 0.0042,
+    "at_range_edge": true
+   },
+   "interior_peak": {
+    "wavelength_nm": 576.0,
+    "R": 0.0035
+   },
+   "peak_nm": 576.0,
+   "peak_R": 0.0035,
+   "digitised_range_nm": [
+    401.0,
+    800.0
+   ]
+  },
+  {
+   "name": "fig9_binaryPS_t7um",
+   "figure_panel": "Fig. 9 green (7 um)",
+   "sample": "Direct photonic glass film: binary PS mixture (2 parts 240 nm : 1 part 190 nm by volume, 2 % polydispersity each) in AIR, phi~0.5 (estimated from peak position), formed in PDMS microevaporator channels (70 um wide, glass/PDMS). No absorber. Thickness 7 um.",
+   "measurement": "Microspectrophotometer: Nikon Eclipse LV-100 + Ocean Optics HR2000+, collimated halogen illumination, 50x objective NA 0.8 collection (specular included within NA), normalised to an aluminium mirror.",
+   "y_quantity": "reflectance relative to Al mirror (fraction, as plotted; not corrected for mirror reflectivity ~0.9)",
+   "quality_note": "Paper's saturation s_uv = 0.04 (translucent, dark background visible). Plot axis starts at ~432 nm. Vector data; axes calibrated from tick-label centres (coincide with axis-box edges); verified on overlay.",
+   "global_max": {
+    "wavelength_nm": 522.0,
+    "R": 0.2829,
+    "at_range_edge": false
+   },
+   "interior_peak": {
+    "wavelength_nm": 523.0,
+    "R": 0.2828
+   },
+   "peak_nm": 523.0,
+   "peak_R": 0.2828,
+   "digitised_range_nm": [
+    432.0,
+    750.0
+   ]
+  },
+  {
+   "name": "fig9_binaryPS_t19um",
+   "figure_panel": "Fig. 9 red (19 um)",
+   "sample": "Direct photonic glass film: binary PS mixture (2 parts 240 nm : 1 part 190 nm by volume, 2 % polydispersity each) in AIR, phi~0.5 (estimated from peak position), formed in PDMS microevaporator channels (70 um wide, glass/PDMS). No absorber. Thickness 19 um.",
+   "measurement": "Microspectrophotometer: Nikon Eclipse LV-100 + Ocean Optics HR2000+, collimated halogen illumination, 50x objective NA 0.8 collection (specular included within NA), normalised to an aluminium mirror.",
+   "y_quantity": "reflectance relative to Al mirror (fraction, as plotted)",
+   "quality_note": "Paper's saturation s_uv = 0.16. Peak ~511 nm. Vector data; axes calibrated from tick-label centres (coincide with axis-box edges); verified on overlay.",
+   "global_max": {
+    "wavelength_nm": 511.0,
+    "R": 0.4559,
+    "at_range_edge": false
+   },
+   "interior_peak": {
+    "wavelength_nm": 512.0,
+    "R": 0.4558
+   },
+   "peak_nm": 512.0,
+   "peak_R": 0.4558,
+   "digitised_range_nm": [
+    432.0,
+    750.0
+   ]
+  },
+  {
+   "name": "fig9_binaryPS_t33um",
+   "figure_panel": "Fig. 9 purple (33 um)",
+   "sample": "Direct photonic glass film: binary PS mixture (2 parts 240 nm : 1 part 190 nm by volume, 2 % polydispersity each) in AIR, phi~0.5 (estimated from peak position), formed in PDMS microevaporator channels (70 um wide, glass/PDMS). No absorber. Thickness 33 um.",
+   "measurement": "Microspectrophotometer: Nikon Eclipse LV-100 + Ocean Optics HR2000+, collimated halogen illumination, 50x objective NA 0.8 collection (specular included within NA), normalised to an aluminium mirror.",
+   "y_quantity": "reflectance relative to Al mirror (fraction, as plotted)",
+   "quality_note": "Paper's saturation s_uv = 0.19 (highest). Peak ~516 nm. Vector data; axes calibrated from tick-label centres (coincide with axis-box edges); verified on overlay.",
+   "global_max": {
+    "wavelength_nm": 515.0,
+    "R": 0.478,
+    "at_range_edge": false
+   },
+   "interior_peak": {
+    "wavelength_nm": 515.0,
+    "R": 0.4779
+   },
+   "peak_nm": 515.0,
+   "peak_R": 0.4779,
+   "digitised_range_nm": [
+    432.0,
+    750.0
+   ]
+  },
+  {
+   "name": "fig9_binaryPS_t47um",
+   "figure_panel": "Fig. 9 blue (47 um)",
+   "sample": "Direct photonic glass film: binary PS mixture (2 parts 240 nm : 1 part 190 nm by volume, 2 % polydispersity each) in AIR, phi~0.5 (estimated from peak position), formed in PDMS microevaporator channels (70 um wide, glass/PDMS). No absorber. Thickness 47 um.",
+   "measurement": "Microspectrophotometer: Nikon Eclipse LV-100 + Ocean Optics HR2000+, collimated halogen illumination, 50x objective NA 0.8 collection (specular included within NA), normalised to an aluminium mirror.",
+   "y_quantity": "reflectance relative to Al mirror (fraction, as plotted)",
+   "quality_note": "Paper's saturation s_uv = 0.08 (whitened). Weak peak ~530 nm; global max at 432 nm edge. Vector data; axes calibrated from tick-label centres (coincide with axis-box edges); verified on overlay.",
+   "global_max": {
+    "wavelength_nm": 432.0,
+    "R": 0.5245,
+    "at_range_edge": true
+   },
+   "interior_peak": {
+    "wavelength_nm": 532.0,
+    "R": 0.5232
+   },
+   "peak_nm": 532.0,
+   "peak_R": 0.5232,
+   "digitised_range_nm": [
+    432.0,
+    750.0
+   ]
+  }
+ ]
+}

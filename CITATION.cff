@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Sparse photonic glasses: code and data"
+authors:
+  - family-names: Steiner
+    given-names: Ullrich
+    affiliation: "Adolphe Merkle Institute, University of Fribourg"
+version: "1.0.0"
+date-released: "2026-12-24"
+license: MIT
+repository-code: "https://github.com/UlliSteiner/sparse-photonic-glasses"
+preferred-citation:
+  type: article
+  title: "Sparse photonic glasses rival the colour saturation of opals without iridescence"
+  authors:
+    - family-names: Steiner
+      given-names: Ullrich
+      affiliation: "Adolphe Merkle Institute, University of Fribourg"
+  year: 2026
+  notes: "Submitted"

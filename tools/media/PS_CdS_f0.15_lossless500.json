@@ -1,0 +1,29 @@
+{
+    "attrs": {},
+    "name": "PS_CdS_f0.15_lossless500",
+    "frequency_range": null,
+    "allow_gain": false,
+    "nonlinear_spec": null,
+    "modulation_spec": null,
+    "viz_spec": null,
+    "heat_spec": null,
+    "type": "Lorentz",
+    "eps_inf": 1.0,
+    "coeffs": [
+        [
+            1.4435,
+            2108497490554166.2,
+            0.0
+        ],
+        [
+            0.05005208616292713,
+            686134134942533.0,
+            68613413494.2533
+        ],
+        [
+            0.2449509618926969,
+            2498270043773337.5,
+            0.0
+        ]
+    ]
+}

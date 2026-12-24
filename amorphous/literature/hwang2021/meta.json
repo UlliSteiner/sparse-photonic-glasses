@@ -1,0 +1,327 @@
+{
+ "paper": "Hwang, Stephenson, Barkley, Brandt, Xiao, Aizenberg, Manoharan, PNAS 118, e2015551118 (2021); arXiv:2007.14831 (digitised from arXiv PDF vector paths)",
+ "curves": [
+  {
+   "name": "fig3a_PS_d276nm",
+   "figure_panel": "Fig. 3a top (stacked sub-panel with own 30-90 % axis)",
+   "sample": "Direct photonic glass film: polystyrene spheres in AIR (dried film), no absorber stated; fine/coarse roughness 0.5/0.9 used in model. Substrate/background not stated in main text. Radius 138 nm (d=276 nm), phi=0.56, thickness 77 um. Likely the same 280-nm, 77-um film as Hwang 2019 Fig. 1b (spectra nearly identical).",
+   "measurement": "Diffuse reflectance spectrum (paper says it simulates/compares the diffuse reflectance; instrument details are only in the SI Appendix, which was not available, so integrating-sphere geometry, specular inclusion and reference standard are UNVERIFIED). Curve is the mean over several spots; grey band in figure = 2 s.d.",
+   "y_quantity": "absolute reflectance, plotted in %, stored as fraction (value/100); not normalised",
+   "quality_note": "Broad, low-contrast: peak ~620 nm sits on a strong rising short-wavelength background; whitish/pink. Vector path coordinates; axes calibrated from tick-label centres, which coincide with axis-box edges to <0.1 pt (<0.1 % R); verified by tick crosses on overlay.",
+   "global_max": {
+    "wavelength_nm": 400.0,
+    "R": 0.7597,
+    "at_range_edge": true
+   },
+   "interior_peak": {
+    "wavelength_nm": 620.0,
+    "R": 0.7225
+   },
+   "peak_nm": 620.0,
+   "peak_R": 0.7225,
+   "digitised_range_nm": [
+    400.0,
+    800.0
+   ]
+  },
+  {
+   "name": "fig3a_PS_d218nm",
+   "figure_panel": "Fig. 3a middle sub-panel",
+   "sample": "Direct photonic glass film: polystyrene spheres in AIR (dried film), no absorber stated; fine/coarse roughness 0.5/0.9 used in model. Substrate/background not stated in main text. Radius 109 nm (d=218 nm), phi=0.52, thickness 85 um.",
+   "measurement": "Diffuse reflectance spectrum (paper says it simulates/compares the diffuse reflectance; instrument details are only in the SI Appendix, which was not available, so integrating-sphere geometry, specular inclusion and reference standard are UNVERIFIED). Curve is the mean over several spots; grey band in figure = 2 s.d.",
+   "y_quantity": "absolute reflectance, plotted in %, stored as fraction (value/100); not normalised",
+   "quality_note": "Weak peak ~500 nm on high (~70-78 %) background. Vector path coordinates; axes calibrated from tick-label centres, which coincide with axis-box edges to <0.1 pt (<0.1 % R); verified by tick crosses on overlay.",
+   "global_max": {
+    "wavelength_nm": 501.0,
+    "R": 0.7793,
+    "at_range_edge": false
+   },
+   "interior_peak": {
+    "wavelength_nm": 499.0,
+    "R": 0.7783
+   },
+   "peak_nm": 499.0,
+   "peak_R": 0.7783,
+   "digitised_range_nm": [
+    400.0,
+    800.0
+   ]
+  },
+  {
+   "name": "fig3a_PS_d188nm",
+   "figure_panel": "Fig. 3a bottom sub-panel",
+   "sample": "Direct photonic glass film: polystyrene spheres in AIR (dried film), no absorber stated; fine/coarse roughness 0.5/0.9 used in model. Substrate/background not stated in main text. Radius 94 nm (d=188 nm), phi=0.52, thickness 119 um.",
+   "measurement": "Diffuse reflectance spectrum (paper says it simulates/compares the diffuse reflectance; instrument details are only in the SI Appendix, which was not available, so integrating-sphere geometry, specular inclusion and reference standard are UNVERIFIED). Curve is the mean over several spots; grey band in figure = 2 s.d.",
+   "y_quantity": "absolute reflectance, plotted in %, stored as fraction (value/100); not normalised",
+   "quality_note": "Peak ~430 nm close to range edge; monotonic decrease beyond; low contrast. Vector path coordinates; axes calibrated from tick-label centres, which coincide with axis-box edges to <0.1 pt (<0.1 % R); verified by tick crosses on overlay.",
+   "global_max": {
+    "wavelength_nm": 426.0,
+    "R": 0.7668,
+    "at_range_edge": false
+   },
+   "interior_peak": {
+    "wavelength_nm": 429.0,
+    "R": 0.7663
+   },
+   "peak_nm": 429.0,
+   "peak_R": 0.7663,
+   "digitised_range_nm": [
+    400.0,
+    800.0
+   ]
+  },
+  {
+   "name": "fig3b_CB0p03wt",
+   "figure_panel": "Fig. 3b (lightest green)",
+   "sample": "Direct glass: concentrated polystyrene spheres in WATER (liquid packing, in a cell; cell details in SI) with carbon black added. Radius 101 nm (d=202 nm), phi=0.415, thickness 96 um, carbon black 0.03 wt% (in water).",
+   "measurement": "Diffuse reflectance spectrum (paper says it simulates/compares the diffuse reflectance; instrument details are only in the SI Appendix, which was not available, so integrating-sphere geometry, specular inclusion and reference standard are UNVERIFIED). Curve is the mean over several spots; grey band in figure = 2 s.d.",
+   "y_quantity": "absolute reflectance, plotted in %, stored as fraction (value/100); not normalised",
+   "quality_note": "Clear green peak ~548 nm, contrast moderate. Vector path coordinates; axes calibrated from tick-label centres, which coincide with axis-box edges to <0.1 pt (<0.1 % R); verified by tick crosses on overlay.",
+   "global_max": {
+    "wavelength_nm": 548.0,
+    "R": 0.4523,
+    "at_range_edge": false
+   },
+   "interior_peak": {
+    "wavelength_nm": 547.0,
+    "R": 0.452
+   },
+   "peak_nm": 547.0,
+   "peak_R": 0.452,
+   "digitised_range_nm": [
+    400.0,
+    800.0
+   ]
+  },
+  {
+   "name": "fig3b_CB0p055wt",
+   "figure_panel": "Fig. 3b (middle)",
+   "sample": "Direct glass: concentrated polystyrene spheres in WATER (liquid packing, in a cell; cell details in SI) with carbon black added. Radius 101 nm, phi=0.406, thickness 71 um, carbon black 0.055 wt%.",
+   "measurement": "Diffuse reflectance spectrum (paper says it simulates/compares the diffuse reflectance; instrument details are only in the SI Appendix, which was not available, so integrating-sphere geometry, specular inclusion and reference standard are UNVERIFIED). Curve is the mean over several spots; grey band in figure = 2 s.d.",
+   "y_quantity": "absolute reflectance, plotted in %, stored as fraction (value/100); not normalised",
+   "quality_note": "Green peak ~550 nm. Vector path coordinates; axes calibrated from tick-label centres, which coincide with axis-box edges to <0.1 pt (<0.1 % R); verified by tick crosses on overlay.",
+   "global_max": {
+    "wavelength_nm": 550.0,
+    "R": 0.3712,
+    "at_range_edge": false
+   },
+   "interior_peak": {
+    "wavelength_nm": 550.0,
+    "R": 0.3706
+   },
+   "peak_nm": 550.0,
+   "peak_R": 0.3706,
+   "digitised_range_nm": [
+    400.0,
+    800.0
+   ]
+  },
+  {
+   "name": "fig3b_CB0p1wt",
+   "figure_panel": "Fig. 3b (darkest)",
+   "sample": "Direct glass: concentrated polystyrene spheres in WATER (liquid packing, in a cell; cell details in SI) with carbon black added. Radius 101 nm, phi=0.386, thickness 84 um, carbon black 0.1 wt%.",
+   "measurement": "Diffuse reflectance spectrum (paper says it simulates/compares the diffuse reflectance; instrument details are only in the SI Appendix, which was not available, so integrating-sphere geometry, specular inclusion and reference standard are UNVERIFIED). Curve is the mean over several spots; grey band in figure = 2 s.d.",
+   "y_quantity": "absolute reflectance, plotted in %, stored as fraction (value/100); not normalised",
+   "quality_note": "Darkest; peak ~557 nm, lowest background; most saturated of 3b. Vector path coordinates; axes calibrated from tick-label centres, which coincide with axis-box edges to <0.1 pt (<0.1 % R); verified by tick crosses on overlay.",
+   "global_max": {
+    "wavelength_nm": 557.0,
+    "R": 0.3061,
+    "at_range_edge": false
+   },
+   "interior_peak": {
+    "wavelength_nm": 558.0,
+    "R": 0.306
+   },
+   "peak_nm": 558.0,
+   "peak_R": 0.306,
+   "digitised_range_nm": [
+    400.0,
+    800.0
+   ]
+  },
+  {
+   "name": "fig3c_t3930um",
+   "figure_panel": "Fig. 3c (top, lightest)",
+   "sample": "Direct photonic glass film: polystyrene spheres in AIR (dried film), no absorber stated; fine/coarse roughness 0.5/0.9 used in model. Substrate/background not stated in main text. Radius 138 nm (d=276 nm), phi=0.50, thickness 3930 um (>> transport length 47 um).",
+   "measurement": "Diffuse reflectance spectrum (paper says it simulates/compares the diffuse reflectance; instrument details are only in the SI Appendix, which was not available, so integrating-sphere geometry, specular inclusion and reference standard are UNVERIFIED). Curve is the mean over several spots; grey band in figure = 2 s.d.",
+   "y_quantity": "absolute reflectance, plotted in %, stored as fraction (value/100); not normalised",
+   "quality_note": "Essentially white, flat ~84-85 %. Low-chroma reference. Vector path coordinates; axes calibrated from tick-label centres, which coincide with axis-box edges to <0.1 pt (<0.1 % R); verified by tick crosses on overlay.",
+   "global_max": {
+    "wavelength_nm": 402.0,
+    "R": 0.8563,
+    "at_range_edge": true
+   },
+   "interior_peak": {
+    "wavelength_nm": 458.0,
+    "R": 0.8507
+   },
+   "peak_nm": 458.0,
+   "peak_R": 0.8507,
+   "digitised_range_nm": [
+    400.0,
+    800.0
+   ]
+  },
+  {
+   "name": "fig3c_t77um",
+   "figure_panel": "Fig. 3c (second)",
+   "sample": "Direct photonic glass film: polystyrene spheres in AIR (dried film), no absorber stated; fine/coarse roughness 0.5/0.9 used in model. Substrate/background not stated in main text. Radius 138 nm, phi=0.56, thickness 77 um.",
+   "measurement": "Diffuse reflectance spectrum (paper says it simulates/compares the diffuse reflectance; instrument details are only in the SI Appendix, which was not available, so integrating-sphere geometry, specular inclusion and reference standard are UNVERIFIED). Curve is the mean over several spots; grey band in figure = 2 s.d.",
+   "y_quantity": "absolute reflectance, plotted in %, stored as fraction (value/100); not normalised",
+   "quality_note": "Same sample parameters as fig3a_PS_d276nm (separately plotted; near-identical). Vector path coordinates; axes calibrated from tick-label centres, which coincide with axis-box edges to <0.1 pt (<0.1 % R); verified by tick crosses on overlay.",
+   "global_max": {
+    "wavelength_nm": 400.0,
+    "R": 0.7584,
+    "at_range_edge": true
+   },
+   "interior_peak": {
+    "wavelength_nm": 620.0,
+    "R": 0.7211
+   },
+   "peak_nm": 620.0,
+   "peak_R": 0.7211,
+   "digitised_range_nm": [
+    400.0,
+    800.0
+   ]
+  },
+  {
+   "name": "fig3c_t13um",
+   "figure_panel": "Fig. 3c (third)",
+   "sample": "Direct photonic glass film: polystyrene spheres in AIR (dried film), no absorber stated; fine/coarse roughness 0.5/0.9 used in model. Substrate/background not stated in main text. Radius 138 nm, phi=0.58, thickness 13 um.",
+   "measurement": "Diffuse reflectance spectrum (paper says it simulates/compares the diffuse reflectance; instrument details are only in the SI Appendix, which was not available, so integrating-sphere geometry, specular inclusion and reference standard are UNVERIFIED). Curve is the mean over several spots; grey band in figure = 2 s.d.",
+   "y_quantity": "absolute reflectance, plotted in %, stored as fraction (value/100); not normalised",
+   "quality_note": "Peak ~610 nm on rising blue background; better contrast than thick films. Vector path coordinates; axes calibrated from tick-label centres, which coincide with axis-box edges to <0.1 pt (<0.1 % R); verified by tick crosses on overlay.",
+   "global_max": {
+    "wavelength_nm": 400.0,
+    "R": 0.6382,
+    "at_range_edge": true
+   },
+   "interior_peak": {
+    "wavelength_nm": 607.0,
+    "R": 0.5551
+   },
+   "peak_nm": 607.0,
+   "peak_R": 0.5551,
+   "digitised_range_nm": [
+    400.0,
+    800.0
+   ]
+  },
+  {
+   "name": "fig3c_t6um",
+   "figure_panel": "Fig. 3c (bottom, darkest)",
+   "sample": "Direct photonic glass film: polystyrene spheres in AIR (dried film), no absorber stated; fine/coarse roughness 0.5/0.9 used in model. Substrate/background not stated in main text. Radius 138 nm, phi=0.58, thickness 6 um (< min transport length 8 um). Background behind film not stated (matters for thin films).",
+   "measurement": "Diffuse reflectance spectrum (paper says it simulates/compares the diffuse reflectance; instrument details are only in the SI Appendix, which was not available, so integrating-sphere geometry, specular inclusion and reference standard are UNVERIFIED). Curve is the mean over several spots; grey band in figure = 2 s.d.",
+   "y_quantity": "absolute reflectance, plotted in %, stored as fraction (value/100); not normalised",
+   "quality_note": "Peak ~605 nm, lowest overall reflectance; trace is slightly noisy at long wavelength. Vector path coordinates; axes calibrated from tick-label centres, which coincide with axis-box edges to <0.1 pt (<0.1 % R); verified by tick crosses on overlay.",
+   "global_max": {
+    "wavelength_nm": 400.0,
+    "R": 0.5536,
+    "at_range_edge": true
+   },
+   "interior_peak": {
+    "wavelength_nm": 603.0,
+    "R": 0.4316
+   },
+   "peak_nm": 603.0,
+   "peak_R": 0.4316,
+   "digitised_range_nm": [
+    400.0,
+    800.0
+   ]
+  },
+  {
+   "name": "fig5a_blue_achieved",
+   "figure_panel": "Fig. 5a solid line (achieved)",
+   "sample": "Direct glass: polystyrene spheres in WATER with carbon black. Design params: radius 82 nm (d=164 nm), phi=0.42, thickness 130 um, 0.08 wt% carbon black.",
+   "measurement": "Diffuse reflectance spectrum (paper says it simulates/compares the diffuse reflectance; instrument details are only in the SI Appendix, which was not available, so integrating-sphere geometry, specular inclusion and reference standard are UNVERIFIED). Curve is the mean over several spots; grey band in figure = 2 s.d.",
+   "y_quantity": "absolute reflectance, plotted in %, stored as fraction (value/100); not normalised",
+   "quality_note": "Blue; mean of 11 locations. Plotted axis ends at 750 nm (data truncated there). Vector path coordinates; axes calibrated from tick-label centres, which coincide with axis-box edges to <0.1 pt (<0.1 % R); verified by tick crosses on overlay.",
+   "global_max": {
+    "wavelength_nm": 454.0,
+    "R": 0.3538,
+    "at_range_edge": false
+   },
+   "interior_peak": {
+    "wavelength_nm": 452.0,
+    "R": 0.3533
+   },
+   "peak_nm": 452.0,
+   "peak_R": 0.3533,
+   "digitised_range_nm": [
+    400.0,
+    750.0
+   ]
+  },
+  {
+   "name": "fig5b_green_achieved",
+   "figure_panel": "Fig. 5b solid line (achieved)",
+   "sample": "Direct photonic glass: polystyrene spheres in AIR with carbon black. Design params: radius 110 nm (d=220 nm), phi=0.4975, thickness 40 um, 0.42 wt% carbon black.",
+   "measurement": "Diffuse reflectance spectrum (paper says it simulates/compares the diffuse reflectance; instrument details are only in the SI Appendix, which was not available, so integrating-sphere geometry, specular inclusion and reference standard are UNVERIFIED). Curve is the mean over several spots; grey band in figure = 2 s.d.",
+   "y_quantity": "absolute reflectance, plotted in %, stored as fraction (value/100); not normalised",
+   "quality_note": "Green; mean of 19 locations; truncated at 750 nm. Vector path coordinates; axes calibrated from tick-label centres, which coincide with axis-box edges to <0.1 pt (<0.1 % R); verified by tick crosses on overlay.",
+   "global_max": {
+    "wavelength_nm": 506.0,
+    "R": 0.3396,
+    "at_range_edge": false
+   },
+   "interior_peak": {
+    "wavelength_nm": 506.0,
+    "R": 0.3392
+   },
+   "peak_nm": 506.0,
+   "peak_R": 0.3392,
+   "digitised_range_nm": [
+    400.0,
+    750.0
+   ]
+  },
+  {
+   "name": "fig5c_brown_achieved",
+   "figure_panel": "Fig. 5c solid line (achieved)",
+   "sample": "Direct glass: polystyrene spheres in WATER with carbon black. Design params: radius 112 nm (d=224 nm), phi=0.35, thickness 110 um, 0.016 wt% carbon black.",
+   "measurement": "Diffuse reflectance spectrum (paper says it simulates/compares the diffuse reflectance; instrument details are only in the SI Appendix, which was not available, so integrating-sphere geometry, specular inclusion and reference standard are UNVERIFIED). Curve is the mean over several spots; grey band in figure = 2 s.d.",
+   "y_quantity": "absolute reflectance, plotted in %, stored as fraction (value/100); not normalised",
+   "quality_note": "Light brown, nearly flat ~50 %; low chroma. Mean of 12 locations; truncated at 750 nm. Vector path coordinates; axes calibrated from tick-label centres, which coincide with axis-box edges to <0.1 pt (<0.1 % R); verified by tick crosses on overlay.",
+   "global_max": {
+    "wavelength_nm": 400.0,
+    "R": 0.5426,
+    "at_range_edge": true
+   },
+   "interior_peak": {
+    "wavelength_nm": 585.0,
+    "R": 0.514
+   },
+   "peak_nm": 585.0,
+   "peak_R": 0.514,
+   "digitised_range_nm": [
+    400.0,
+    750.0
+   ]
+  },
+  {
+   "name": "fig6f_PS_in_air_achieved",
+   "figure_panel": "Fig. 6f dashed line (\"PS-in-air sample\")",
+   "sample": "Direct photonic glass: polystyrene spheres in AIR with carbon black, made to the best-fit design for the mountain-bluebird colour: radius 101 nm (d=202 nm), phi=0.54, thickness 50 um, 0.9 wt% carbon black.",
+   "measurement": "Diffuse reflectance spectrum (paper says it simulates/compares the diffuse reflectance; instrument details are only in the SI Appendix, which was not available, so integrating-sphere geometry, specular inclusion and reference standard are UNVERIFIED). Curve is the mean over several spots; grey band in figure = 2 s.d.",
+   "y_quantity": "absolute reflectance, plotted in %, stored as fraction (value/100); not normalised",
+   "quality_note": "Blue, low reflectance (peak ~23 % at ~467 nm), most absorber-loaded sample. Paper gives measured CIELAB L*=42.8+-0.7, a*=-3.5+-0.8, b*=-14.3+-1.9. Bird-feather spectrum (solid) not digitised. Truncated at 750 nm (path continues beyond the clip). Vector path coordinates; axes calibrated from tick-label centres, which coincide with axis-box edges to <0.1 pt (<0.1 % R); verified by tick crosses on overlay.",
+   "global_max": {
+    "wavelength_nm": 467.0,
+    "R": 0.2324,
+    "at_range_edge": false
+   },
+   "interior_peak": {
+    "wavelength_nm": 466.0,
+    "R": 0.2319
+   },
+   "peak_nm": 466.0,
+   "peak_R": 0.2319,
+   "digitised_range_nm": [
+    400.0,
+    750.0
+   ]
+  }
+ ]
+}

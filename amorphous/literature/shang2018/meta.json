@@ -1,0 +1,6 @@
+{
+ "paper": "Shang et al., Sci. Rep. 2018, arXiv:1802.10536, \"Photonic glass for high contrast structural color\"",
+ "curves": [],
+ "note": "No measured spectra in this paper: it is purely theoretical/simulation (first-order Ewald-sphere model + CST FIT simulations of MUSEN-generated random packings at 64% packing). Fig. 6 and Fig. S2 spectra are simulated (solid silica d=215.6 nm, 12.3 um layer; hollow zirconia d=221.8 nm, air core 198 nm, 7.9 um layer). Nothing digitised per instructions; no spectra.npz written.",
+ "stated_colour_numbers": "SI section 5 / Fig. S2 (simulated spectra, CIE 1931): \"For the solid spheres we are at x=0.24 and y=0.25. The core-shell particles with their sharp reflection edge are further away from the white point yielding x=0.187 and y=0.092 and thus a more strongly saturated blue.\""
+}

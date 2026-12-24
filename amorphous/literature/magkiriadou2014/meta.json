@@ -1,0 +1,48 @@
+{
+ "paper": "Magkiriadou, Park, Kim, Manoharan, PRE 90, 062302 (2014), arXiv:1409.8575",
+ "curves": [
+  {
+   "name": "magkiriadou2014_fig1_d170_blue",
+   "particle_diameter_nm": 170,
+   "peak_nm": null,
+   "peak_R": 0.176,
+   "note": "No peak in range; monotonically decreasing from 425 nm (structural resonance in UV). R_max at 425 nm edge. Sample looks dark blue.",
+   "quality": "excellent (vector)",
+   "figure": "Fig. 1 (same measured data reappear as solid lines in Fig. 5a,b and vs kd in Fig. 6a)",
+   "sample": "Direct photonic glass: dense amorphous packing of PMMA spheres in air, slip-cast on gypsum substrate from 2 parts 20 wt% PMMA + 1 part (1 wt% carbon black (Cabot) + 2 wt% Pluronic F108), centrifuged 5200 g. Carbon black ~2.5 wt% relative to PMMA (my estimate from the recipe, assuming equal suspension densities). phi not measured; model uses 0.55, fitted optical thickness l = 16 um.",
+   "measurement": "Reflection microscope (Nikon LV-100) + fibre spectrometer (Ocean Optics HR2000+); collimated halogen illumination (divergence 0.02 rad, near-normal); collected by 50x objective NA 0.8 (scattering up to 0.93 rad), so specular reflection is included; normalised to an aluminium mirror (not corrected for Al reflectivity); averaged over 5 spots; smoothed with 50 nm window.",
+   "y_scale": "absolute reflectance relative to Al mirror, plotted in % (stored as fraction)",
+   "direct_or_inverse": "direct",
+   "digitisation": "exact vector path coordinates from PDF (page 1), axes calibrated from tick marks; 425-800 nm plotted range"
+  },
+  {
+   "name": "magkiriadou2014_fig1_d240_green",
+   "particle_diameter_nm": 240,
+   "peak_nm": 514,
+   "peak_R": 0.279,
+   "note": "Paper: peak at 515 nm. Broad peak, background ~0.065 at 800 nm, ~0.22 at 425 nm. Sample looks blue-green/cyan. Best-fit model diameter 238 nm.",
+   "quality": "excellent (vector)",
+   "figure": "Fig. 1 (same measured data reappear as solid lines in Fig. 5a,b and vs kd in Fig. 6a)",
+   "sample": "Direct photonic glass: dense amorphous packing of PMMA spheres in air, slip-cast on gypsum substrate from 2 parts 20 wt% PMMA + 1 part (1 wt% carbon black (Cabot) + 2 wt% Pluronic F108), centrifuged 5200 g. Carbon black ~2.5 wt% relative to PMMA (my estimate from the recipe, assuming equal suspension densities). phi not measured; model uses 0.55, fitted optical thickness l = 16 um.",
+   "measurement": "Reflection microscope (Nikon LV-100) + fibre spectrometer (Ocean Optics HR2000+); collimated halogen illumination (divergence 0.02 rad, near-normal); collected by 50x objective NA 0.8 (scattering up to 0.93 rad), so specular reflection is included; normalised to an aluminium mirror (not corrected for Al reflectivity); averaged over 5 spots; smoothed with 50 nm window.",
+   "y_scale": "absolute reflectance relative to Al mirror, plotted in % (stored as fraction)",
+   "direct_or_inverse": "direct",
+   "digitisation": "exact vector path coordinates from PDF (page 1), axes calibrated from tick marks; 425-800 nm plotted range"
+  },
+  {
+   "name": "magkiriadou2014_fig1_d330_purple",
+   "particle_diameter_nm": 330,
+   "peak_nm": 689,
+   "peak_R": 0.243,
+   "note": "Paper quotes structural peak at 710 nm (flat double hump 689-725 nm, R~0.24). Global max is at the 425 nm edge (R=0.328): the blue backscattering resonance that makes the sample purple instead of red. Best-fit model diameter 334 nm.",
+   "quality": "excellent (vector)",
+   "figure": "Fig. 1 (same measured data reappear as solid lines in Fig. 5a,b and vs kd in Fig. 6a)",
+   "sample": "Direct photonic glass: dense amorphous packing of PMMA spheres in air, slip-cast on gypsum substrate from 2 parts 20 wt% PMMA + 1 part (1 wt% carbon black (Cabot) + 2 wt% Pluronic F108), centrifuged 5200 g. Carbon black ~2.5 wt% relative to PMMA (my estimate from the recipe, assuming equal suspension densities). phi not measured; model uses 0.55, fitted optical thickness l = 16 um.",
+   "measurement": "Reflection microscope (Nikon LV-100) + fibre spectrometer (Ocean Optics HR2000+); collimated halogen illumination (divergence 0.02 rad, near-normal); collected by 50x objective NA 0.8 (scattering up to 0.93 rad), so specular reflection is included; normalised to an aluminium mirror (not corrected for Al reflectivity); averaged over 5 spots; smoothed with 50 nm window.",
+   "y_scale": "absolute reflectance relative to Al mirror, plotted in % (stored as fraction)",
+   "direct_or_inverse": "direct",
+   "digitisation": "exact vector path coordinates from PDF (page 1), axes calibrated from tick marks; 425-800 nm plotted range"
+  }
+ ],
+ "inverse_glass_note": "The only inverse/core-shell glass in this paper (Fig. 9, air-core silica-shell spheres in silica matrix, peak 632 nm) is calculated only; not digitised."
+}

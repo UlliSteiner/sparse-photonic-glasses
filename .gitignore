@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+# figure outputs (regenerate with make_figures.sh)
+amorphous/paper_figs_v2/*.png
+amorphous/paper_figs_v2/*.pdf
+amorphous/phi045/nearfield/FigS_nearfield.*
+# large simulation outputs (structures, run definitions and field monitors are on Zenodo)
+*.hdf5
+trajectory.gsd
+checkpoint.chk
+*_sim.json

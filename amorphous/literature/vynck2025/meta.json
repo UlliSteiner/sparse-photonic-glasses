@@ -1,0 +1,345 @@
+{
+ "paper": "Vynck et al. 2025, arXiv:2512.15103, \"Structural color palette of disordered colloids in the Rayleigh scattering regime\"",
+ "notes": "Only measured data: Fig. 3a,c,e (ballistic T, diffuse T, diffuse R) of ZrO2:Y2O3 suspensions. Digitised: diffuse reflectance Fig. 3e (9 curves) and Fig. 7a experiments (90 nm particles, with/without carbon graphite). Raw numerical+experimental spectra are on Zenodo DOI 10.5281/zenodo.20122650 (better than digitising). These are monotonic Rayleigh spectra (bluish-white), not photonic-glass peaks. Fig. 4/5b show colour patches derived from these spectra (no numbers).",
+ "curves": [
+  {
+   "name": "ZrO2Y2O3_20nm_0p43wt",
+   "figure": "Fig. 3e (experiments, diffuse reflectance)",
+   "line_colour_rgb": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sample": {
+    "material": "ZrO2:Y2O3 nanoparticles (~20 nm diameter) in water (liquid suspension in cuvette)",
+    "diameter_nm": 20,
+    "mass_fraction_wt_pct": 0.43,
+    "number_density_um3_used_in_numerics": 171.0,
+    "volume_fraction": "<=~0.143 (stated for 50 wt%); others dilute",
+    "absorber": "none",
+    "thickness": "L = 10 mm cuvette (20x30 mm lateral)",
+    "substrate": "quartz cuvette",
+    "structure": "Rayleigh-scattering colloidal suspension, NOT a photonic glass; no resonance peak"
+   },
+   "measurement": "Perkin Elmer Lambda 1050+ with integrating sphere, diffuse reflectance (specular handling not stated), normal incidence, 2 nm step, reference = quartz cuvette full of water; authors note incomplete collection of diffuse light at high density",
+   "absolute": true,
+   "normalised": false,
+   "peak_nm": 380.0,
+   "R_peak": 0.1341,
+   "local_maxima_nm_R": [],
+   "wavelength_range_nm": [
+    360,
+    800
+   ],
+   "quality": "vector path from PDF, exact to plotting precision; curve colour order black->red assumed to follow caption order of mass fractions (checked: colours run black, dark blue, blue, light blue, cyan, green, yellow, orange, red)"
+  },
+  {
+   "name": "ZrO2Y2O3_20nm_0p71wt",
+   "figure": "Fig. 3e (experiments, diffuse reflectance)",
+   "line_colour_rgb": [
+    0.078,
+    0.169,
+    0.549
+   ],
+   "sample": {
+    "material": "ZrO2:Y2O3 nanoparticles (~20 nm diameter) in water (liquid suspension in cuvette)",
+    "diameter_nm": 20,
+    "mass_fraction_wt_pct": 0.71,
+    "number_density_um3_used_in_numerics": 284.0,
+    "volume_fraction": "<=~0.143 (stated for 50 wt%); others dilute",
+    "absorber": "none",
+    "thickness": "L = 10 mm cuvette (20x30 mm lateral)",
+    "substrate": "quartz cuvette",
+    "structure": "Rayleigh-scattering colloidal suspension, NOT a photonic glass; no resonance peak"
+   },
+   "measurement": "Perkin Elmer Lambda 1050+ with integrating sphere, diffuse reflectance (specular handling not stated), normal incidence, 2 nm step, reference = quartz cuvette full of water; authors note incomplete collection of diffuse light at high density",
+   "absolute": true,
+   "normalised": false,
+   "peak_nm": 380.0,
+   "R_peak": 0.1993,
+   "local_maxima_nm_R": [],
+   "wavelength_range_nm": [
+    360,
+    800
+   ],
+   "quality": "vector path from PDF, exact to plotting precision; curve colour order black->red assumed to follow caption order of mass fractions (checked: colours run black, dark blue, blue, light blue, cyan, green, yellow, orange, red)"
+  },
+  {
+   "name": "ZrO2Y2O3_20nm_0p85wt",
+   "figure": "Fig. 3e (experiments, diffuse reflectance)",
+   "line_colour_rgb": [
+    0.0,
+    0.447,
+    0.74
+   ],
+   "sample": {
+    "material": "ZrO2:Y2O3 nanoparticles (~20 nm diameter) in water (liquid suspension in cuvette)",
+    "diameter_nm": 20,
+    "mass_fraction_wt_pct": 0.85,
+    "number_density_um3_used_in_numerics": 341.0,
+    "volume_fraction": "<=~0.143 (stated for 50 wt%); others dilute",
+    "absorber": "none",
+    "thickness": "L = 10 mm cuvette (20x30 mm lateral)",
+    "substrate": "quartz cuvette",
+    "structure": "Rayleigh-scattering colloidal suspension, NOT a photonic glass; no resonance peak"
+   },
+   "measurement": "Perkin Elmer Lambda 1050+ with integrating sphere, diffuse reflectance (specular handling not stated), normal incidence, 2 nm step, reference = quartz cuvette full of water; authors note incomplete collection of diffuse light at high density",
+   "absolute": true,
+   "normalised": false,
+   "peak_nm": 380.0,
+   "R_peak": 0.2737,
+   "local_maxima_nm_R": [],
+   "wavelength_range_nm": [
+    360,
+    800
+   ],
+   "quality": "vector path from PDF, exact to plotting precision; curve colour order black->red assumed to follow caption order of mass fractions (checked: colours run black, dark blue, blue, light blue, cyan, green, yellow, orange, red)"
+  },
+  {
+   "name": "ZrO2Y2O3_20nm_1p1wt",
+   "figure": "Fig. 3e (experiments, diffuse reflectance)",
+   "line_colour_rgb": [
+    0.302,
+    0.744,
+    0.934
+   ],
+   "sample": {
+    "material": "ZrO2:Y2O3 nanoparticles (~20 nm diameter) in water (liquid suspension in cuvette)",
+    "diameter_nm": 20,
+    "mass_fraction_wt_pct": 1.1,
+    "number_density_um3_used_in_numerics": 426.0,
+    "volume_fraction": "<=~0.143 (stated for 50 wt%); others dilute",
+    "absorber": "none",
+    "thickness": "L = 10 mm cuvette (20x30 mm lateral)",
+    "substrate": "quartz cuvette",
+    "structure": "Rayleigh-scattering colloidal suspension, NOT a photonic glass; no resonance peak"
+   },
+   "measurement": "Perkin Elmer Lambda 1050+ with integrating sphere, diffuse reflectance (specular handling not stated), normal incidence, 2 nm step, reference = quartz cuvette full of water; authors note incomplete collection of diffuse light at high density",
+   "absolute": true,
+   "normalised": false,
+   "peak_nm": 380.0,
+   "R_peak": 0.2791,
+   "local_maxima_nm_R": [],
+   "wavelength_range_nm": [
+    360,
+    800
+   ],
+   "quality": "vector path from PDF, exact to plotting precision; curve colour order black->red assumed to follow caption order of mass fractions (checked: colours run black, dark blue, blue, light blue, cyan, green, yellow, orange, red)"
+  },
+  {
+   "name": "ZrO2Y2O3_20nm_1p7wt",
+   "figure": "Fig. 3e (experiments, diffuse reflectance)",
+   "line_colour_rgb": [
+    0.0,
+    0.748,
+    0.748
+   ],
+   "sample": {
+    "material": "ZrO2:Y2O3 nanoparticles (~20 nm diameter) in water (liquid suspension in cuvette)",
+    "diameter_nm": 20,
+    "mass_fraction_wt_pct": 1.7,
+    "number_density_um3_used_in_numerics": 682.0,
+    "volume_fraction": "<=~0.143 (stated for 50 wt%); others dilute",
+    "absorber": "none",
+    "thickness": "L = 10 mm cuvette (20x30 mm lateral)",
+    "substrate": "quartz cuvette",
+    "structure": "Rayleigh-scattering colloidal suspension, NOT a photonic glass; no resonance peak"
+   },
+   "measurement": "Perkin Elmer Lambda 1050+ with integrating sphere, diffuse reflectance (specular handling not stated), normal incidence, 2 nm step, reference = quartz cuvette full of water; authors note incomplete collection of diffuse light at high density",
+   "absolute": true,
+   "normalised": false,
+   "peak_nm": 380.0,
+   "R_peak": 0.3984,
+   "local_maxima_nm_R": [],
+   "wavelength_range_nm": [
+    360,
+    800
+   ],
+   "quality": "vector path from PDF, exact to plotting precision; curve colour order black->red assumed to follow caption order of mass fractions (checked: colours run black, dark blue, blue, light blue, cyan, green, yellow, orange, red)"
+  },
+  {
+   "name": "ZrO2Y2O3_20nm_4p1wt",
+   "figure": "Fig. 3e (experiments, diffuse reflectance)",
+   "line_colour_rgb": [
+    0.467,
+    0.674,
+    0.188
+   ],
+   "sample": {
+    "material": "ZrO2:Y2O3 nanoparticles (~20 nm diameter) in water (liquid suspension in cuvette)",
+    "diameter_nm": 20,
+    "mass_fraction_wt_pct": 4.1,
+    "number_density_um3_used_in_numerics": 1710.0,
+    "volume_fraction": "<=~0.143 (stated for 50 wt%); others dilute",
+    "absorber": "none",
+    "thickness": "L = 10 mm cuvette (20x30 mm lateral)",
+    "substrate": "quartz cuvette",
+    "structure": "Rayleigh-scattering colloidal suspension, NOT a photonic glass; no resonance peak"
+   },
+   "measurement": "Perkin Elmer Lambda 1050+ with integrating sphere, diffuse reflectance (specular handling not stated), normal incidence, 2 nm step, reference = quartz cuvette full of water; authors note incomplete collection of diffuse light at high density",
+   "absolute": true,
+   "normalised": false,
+   "peak_nm": 380.0,
+   "R_peak": 0.5243,
+   "local_maxima_nm_R": [],
+   "wavelength_range_nm": [
+    360,
+    800
+   ],
+   "quality": "vector path from PDF, exact to plotting precision; curve colour order black->red assumed to follow caption order of mass fractions (checked: colours run black, dark blue, blue, light blue, cyan, green, yellow, orange, red)"
+  },
+  {
+   "name": "ZrO2Y2O3_20nm_8p0wt",
+   "figure": "Fig. 3e (experiments, diffuse reflectance)",
+   "line_colour_rgb": [
+    1.0,
+    0.844,
+    0.0
+   ],
+   "sample": {
+    "material": "ZrO2:Y2O3 nanoparticles (~20 nm diameter) in water (liquid suspension in cuvette)",
+    "diameter_nm": 20,
+    "mass_fraction_wt_pct": 8.0,
+    "number_density_um3_used_in_numerics": 3410.0,
+    "volume_fraction": "<=~0.143 (stated for 50 wt%); others dilute",
+    "absorber": "none",
+    "thickness": "L = 10 mm cuvette (20x30 mm lateral)",
+    "substrate": "quartz cuvette",
+    "structure": "Rayleigh-scattering colloidal suspension, NOT a photonic glass; no resonance peak"
+   },
+   "measurement": "Perkin Elmer Lambda 1050+ with integrating sphere, diffuse reflectance (specular handling not stated), normal incidence, 2 nm step, reference = quartz cuvette full of water; authors note incomplete collection of diffuse light at high density",
+   "absolute": true,
+   "normalised": false,
+   "peak_nm": 380.0,
+   "R_peak": 0.5305,
+   "local_maxima_nm_R": [],
+   "wavelength_range_nm": [
+    360,
+    800
+   ],
+   "quality": "vector path from PDF, exact to plotting precision; curve colour order black->red assumed to follow caption order of mass fractions (checked: colours run black, dark blue, blue, light blue, cyan, green, yellow, orange, red)"
+  },
+  {
+   "name": "ZrO2Y2O3_20nm_18wt",
+   "figure": "Fig. 3e (experiments, diffuse reflectance)",
+   "line_colour_rgb": [
+    0.93,
+    0.693,
+    0.125
+   ],
+   "sample": {
+    "material": "ZrO2:Y2O3 nanoparticles (~20 nm diameter) in water (liquid suspension in cuvette)",
+    "diameter_nm": 20,
+    "mass_fraction_wt_pct": 18,
+    "number_density_um3_used_in_numerics": 8530.0,
+    "volume_fraction": "<=~0.143 (stated for 50 wt%); others dilute",
+    "absorber": "none",
+    "thickness": "L = 10 mm cuvette (20x30 mm lateral)",
+    "substrate": "quartz cuvette",
+    "structure": "Rayleigh-scattering colloidal suspension, NOT a photonic glass; no resonance peak"
+   },
+   "measurement": "Perkin Elmer Lambda 1050+ with integrating sphere, diffuse reflectance (specular handling not stated), normal incidence, 2 nm step, reference = quartz cuvette full of water; authors note incomplete collection of diffuse light at high density",
+   "absolute": true,
+   "normalised": false,
+   "peak_nm": 446.0,
+   "R_peak": 0.5044,
+   "local_maxima_nm_R": [
+    [
+     446,
+     0.504
+    ]
+   ],
+   "wavelength_range_nm": [
+    360,
+    800
+   ],
+   "quality": "vector path from PDF, exact to plotting precision; curve colour order black->red assumed to follow caption order of mass fractions (checked: colours run black, dark blue, blue, light blue, cyan, green, yellow, orange, red)"
+  },
+  {
+   "name": "ZrO2Y2O3_20nm_50wt",
+   "figure": "Fig. 3e (experiments, diffuse reflectance)",
+   "line_colour_rgb": [
+    0.852,
+    0.325,
+    0.098
+   ],
+   "sample": {
+    "material": "ZrO2:Y2O3 nanoparticles (~20 nm diameter) in water (liquid suspension in cuvette)",
+    "diameter_nm": 20,
+    "mass_fraction_wt_pct": 50,
+    "number_density_um3_used_in_numerics": 34100.0,
+    "volume_fraction": "<=~0.143 (stated for 50 wt%); others dilute",
+    "absorber": "none",
+    "thickness": "L = 10 mm cuvette (20x30 mm lateral)",
+    "substrate": "quartz cuvette",
+    "structure": "Rayleigh-scattering colloidal suspension, NOT a photonic glass; no resonance peak"
+   },
+   "measurement": "Perkin Elmer Lambda 1050+ with integrating sphere, diffuse reflectance (specular handling not stated), normal incidence, 2 nm step, reference = quartz cuvette full of water; authors note incomplete collection of diffuse light at high density",
+   "absolute": true,
+   "normalised": false,
+   "peak_nm": 420.0,
+   "R_peak": 0.631,
+   "local_maxima_nm_R": [
+    [
+     418,
+     0.63
+    ]
+   ],
+   "wavelength_range_nm": [
+    360,
+    800
+   ],
+   "quality": "vector path from PDF, exact to plotting precision; curve colour order black->red assumed to follow caption order of mass fractions (checked: colours run black, dark blue, blue, light blue, cyan, green, yellow, orange, red)"
+  },
+  {
+   "name": "ZrO2Y2O3_90nm_rho400",
+   "figure": "Fig. 7a left (experiments), black: without carbon",
+   "sample": {
+    "material": "ZrO2:Y2O3 nanoparticles (90 nm diameter) in water",
+    "diameter_nm": 90,
+    "number_density_um3": 400,
+    "volume_fraction": "~0.15 (computed from rho*pi*d^3/6; not stated)",
+    "absorber": "none",
+    "thickness": "L = 10 mm quartz cuvette, 20 mm lateral",
+    "substrate": "quartz cuvette",
+    "structure": "Rayleigh/early-Mie colloidal suspension, NOT a photonic glass"
+   },
+   "measurement": "Perkin Elmer Lambda 1050+ with integrating sphere, diffuse reflectance, normal incidence, 2 nm step, reference = quartz cuvette full of water (per Methods)",
+   "absolute": true,
+   "normalised": false,
+   "peak_nm": 400.0,
+   "R_peak": 0.8201,
+   "local_maxima_nm_R": [],
+   "wavelength_range_nm": [
+    400,
+    800
+   ],
+   "quality": "vector path, exact; NaN below 400 nm (not plotted)"
+  },
+  {
+   "name": "ZrO2Y2O3_90nm_rho400_carbon",
+   "figure": "Fig. 7a left (experiments), grey: with carbon black/graphite",
+   "sample": {
+    "material": "ZrO2:Y2O3 nanoparticles (90 nm diameter) in water",
+    "diameter_nm": 90,
+    "number_density_um3": 400,
+    "volume_fraction": "~0.15 (computed from rho*pi*d^3/6; not stated)",
+    "absorber": "carbon graphite particles 0.3e-3 g/cm3 (micron-sized, non-uniform absorption + extra scattering)",
+    "thickness": "L = 10 mm quartz cuvette, 20 mm lateral",
+    "substrate": "quartz cuvette",
+    "structure": "Rayleigh/early-Mie colloidal suspension, NOT a photonic glass"
+   },
+   "measurement": "Perkin Elmer Lambda 1050+ with integrating sphere, diffuse reflectance, normal incidence, 2 nm step, reference = quartz cuvette full of water (per Methods)",
+   "absolute": true,
+   "normalised": false,
+   "peak_nm": 400.0,
+   "R_peak": 0.5663,
+   "local_maxima_nm_R": [],
+   "wavelength_range_nm": [
+    400,
+    800
+   ],
+   "quality": "vector path, exact; NaN below 400 nm (not plotted)"
+  }
+ ]
+}

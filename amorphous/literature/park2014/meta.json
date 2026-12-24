@@ -1,0 +1,112 @@
+[
+ {
+  "name": "fig2a_180mOsm",
+  "figure": "Fig. 2a",
+  "sample": "PS/poly(NIPAm-co-AAc) core-shell particles, PS core Rh=78+-5 nm, shell index-matched to water; dense amorphous packing inside ~100 um W/O/W microcapsule with 0.8 um ETPTA shell (n=1.4689), in water; NO absorber (no carbon black in this paper); amorphous (SEM + isotropic 2D FFT ring); core-shell Rh=168+-17 nm; osmotically compressed at 180 mOsm/L (2 h) -> red",
+  "measurement": "single-capsule reflection with microscope-mounted fibre-optic spectrometer (Fig. 4c; objective NA not stated in main text); reference not stated in main text (see SI); capsules in water",
+  "absolute": "unknown",
+  "peak_nm": 605,
+  "R_peak": 0.5256,
+  "quality": "clean digitisation of PNG raster (1416 px); values <420 nm set NaN (detector-noise spikes, paper uses 420-435 nm as background). Peak/background 1.35 (180) to 1.83 (440) per text. Note same 440 mOsm green sample type reads 68% here but 36% (co-pol) in Fig. 2d -> absolute scale doubtful/relative to a reference."
+ },
+ {
+  "name": "fig2a_260mOsm",
+  "figure": "Fig. 2a",
+  "sample": "PS/poly(NIPAm-co-AAc) core-shell particles, PS core Rh=78+-5 nm, shell index-matched to water; dense amorphous packing inside ~100 um W/O/W microcapsule with 0.8 um ETPTA shell (n=1.4689), in water; NO absorber (no carbon black in this paper); amorphous (SEM + isotropic 2D FFT ring); core-shell Rh=168+-17 nm; osmotically compressed at 260 mOsm/L (2 h) -> orange/yellow",
+  "measurement": "single-capsule reflection with microscope-mounted fibre-optic spectrometer (Fig. 4c; objective NA not stated in main text); reference not stated in main text (see SI); capsules in water",
+  "absolute": "unknown",
+  "peak_nm": 584,
+  "R_peak": 0.5691,
+  "quality": "clean digitisation of PNG raster (1416 px); values <420 nm set NaN (detector-noise spikes, paper uses 420-435 nm as background). Peak/background 1.35 (180) to 1.83 (440) per text. Note same 440 mOsm green sample type reads 68% here but 36% (co-pol) in Fig. 2d -> absolute scale doubtful/relative to a reference."
+ },
+ {
+  "name": "fig2a_340mOsm",
+  "figure": "Fig. 2a",
+  "sample": "PS/poly(NIPAm-co-AAc) core-shell particles, PS core Rh=78+-5 nm, shell index-matched to water; dense amorphous packing inside ~100 um W/O/W microcapsule with 0.8 um ETPTA shell (n=1.4689), in water; NO absorber (no carbon black in this paper); amorphous (SEM + isotropic 2D FFT ring); core-shell Rh=168+-17 nm; osmotically compressed at 340 mOsm/L (2 h) -> yellow-green",
+  "measurement": "single-capsule reflection with microscope-mounted fibre-optic spectrometer (Fig. 4c; objective NA not stated in main text); reference not stated in main text (see SI); capsules in water",
+  "absolute": "unknown",
+  "peak_nm": 557,
+  "R_peak": 0.6522,
+  "quality": "clean digitisation of PNG raster (1416 px); values <420 nm set NaN (detector-noise spikes, paper uses 420-435 nm as background). Peak/background 1.35 (180) to 1.83 (440) per text. Note same 440 mOsm green sample type reads 68% here but 36% (co-pol) in Fig. 2d -> absolute scale doubtful/relative to a reference."
+ },
+ {
+  "name": "fig2a_440mOsm",
+  "figure": "Fig. 2a",
+  "sample": "PS/poly(NIPAm-co-AAc) core-shell particles, PS core Rh=78+-5 nm, shell index-matched to water; dense amorphous packing inside ~100 um W/O/W microcapsule with 0.8 um ETPTA shell (n=1.4689), in water; NO absorber (no carbon black in this paper); amorphous (SEM + isotropic 2D FFT ring); core-shell Rh=168+-17 nm; osmotically compressed at 440 mOsm/L (2 h) -> green",
+  "measurement": "single-capsule reflection with microscope-mounted fibre-optic spectrometer (Fig. 4c; objective NA not stated in main text); reference not stated in main text (see SI); capsules in water",
+  "absolute": "unknown",
+  "peak_nm": 551,
+  "R_peak": 0.6821,
+  "quality": "clean digitisation of PNG raster (1416 px); values <420 nm set NaN (detector-noise spikes, paper uses 420-435 nm as background). Peak/background 1.35 (180) to 1.83 (440) per text. Note same 440 mOsm green sample type reads 68% here but 36% (co-pol) in Fig. 2d -> absolute scale doubtful/relative to a reference."
+ },
+ {
+  "name": "fig2d_red_copol",
+  "figure": "Fig. 2d upper",
+  "sample": "PS/poly(NIPAm-co-AAc) core-shell particles, PS core Rh=78+-5 nm, shell index-matched to water; dense amorphous packing inside ~100 um W/O/W microcapsule with 0.8 um ETPTA shell (n=1.4689), in water; NO absorber (no carbon black in this paper); amorphous (SEM + isotropic 2D FFT ring); core-shell Rh=168 nm; 180 mOsm/L (red)",
+  "measurement": "single-capsule reflection with microscope-mounted fibre-optic spectrometer (Fig. 4c; objective NA not stated in main text); reference not stated in main text (see SI); capsules in water; linearly polarised illumination, analyser parallel",
+  "absolute": "unknown",
+  "peak_nm": 600,
+  "R_peak": 0.2699,
+  "quality": "solid=co-pol, dashed=cross-pol; <420 nm NaN (noise). Cross-pol nearly flat (multiple scattering). Polariser losses likely reduce level vs Fig. 2a."
+ },
+ {
+  "name": "fig2d_red_crosspol",
+  "figure": "Fig. 2d upper",
+  "sample": "PS/poly(NIPAm-co-AAc) core-shell particles, PS core Rh=78+-5 nm, shell index-matched to water; dense amorphous packing inside ~100 um W/O/W microcapsule with 0.8 um ETPTA shell (n=1.4689), in water; NO absorber (no carbon black in this paper); amorphous (SEM + isotropic 2D FFT ring); core-shell Rh=168 nm; 180 mOsm/L (red)",
+  "measurement": "single-capsule reflection with microscope-mounted fibre-optic spectrometer (Fig. 4c; objective NA not stated in main text); reference not stated in main text (see SI); capsules in water; linearly polarised illumination, analyser crossed",
+  "absolute": "unknown",
+  "peak_nm": 450,
+  "R_peak": 0.0349,
+  "quality": "solid=co-pol, dashed=cross-pol; <420 nm NaN (noise). Cross-pol nearly flat (multiple scattering). Polariser losses likely reduce level vs Fig. 2a."
+ },
+ {
+  "name": "fig2d_green_copol",
+  "figure": "Fig. 2d lower",
+  "sample": "PS/poly(NIPAm-co-AAc) core-shell particles, PS core Rh=78+-5 nm, shell index-matched to water; dense amorphous packing inside ~100 um W/O/W microcapsule with 0.8 um ETPTA shell (n=1.4689), in water; NO absorber (no carbon black in this paper); amorphous (SEM + isotropic 2D FFT ring); core-shell Rh=168 nm; 440 mOsm/L (green)",
+  "measurement": "single-capsule reflection with microscope-mounted fibre-optic spectrometer (Fig. 4c; objective NA not stated in main text); reference not stated in main text (see SI); capsules in water; linearly polarised illumination, analyser parallel",
+  "absolute": "unknown",
+  "peak_nm": 557,
+  "R_peak": 0.3579,
+  "quality": "solid=co-pol, dashed=cross-pol; <420 nm NaN (noise). Cross-pol nearly flat (multiple scattering). Polariser losses likely reduce level vs Fig. 2a."
+ },
+ {
+  "name": "fig2d_green_crosspol",
+  "figure": "Fig. 2d lower",
+  "sample": "PS/poly(NIPAm-co-AAc) core-shell particles, PS core Rh=78+-5 nm, shell index-matched to water; dense amorphous packing inside ~100 um W/O/W microcapsule with 0.8 um ETPTA shell (n=1.4689), in water; NO absorber (no carbon black in this paper); amorphous (SEM + isotropic 2D FFT ring); core-shell Rh=168 nm; 440 mOsm/L (green)",
+  "measurement": "single-capsule reflection with microscope-mounted fibre-optic spectrometer (Fig. 4c; objective NA not stated in main text); reference not stated in main text (see SI); capsules in water; linearly polarised illumination, analyser crossed",
+  "absolute": "unknown",
+  "peak_nm": 450,
+  "R_peak": 0.0399,
+  "quality": "solid=co-pol, dashed=cross-pol; <420 nm NaN (noise). Cross-pol nearly flat (multiple scattering). Polariser losses likely reduce level vs Fig. 2a."
+ },
+ {
+  "name": "fig3c_blue",
+  "figure": "Fig. 3c",
+  "sample": "PS/poly(NIPAm-co-AAc) core-shell particles, PS core Rh=78+-5 nm, shell index-matched to water; dense amorphous packing inside ~100 um W/O/W microcapsule with 0.8 um ETPTA shell (n=1.4689), in water; NO absorber (no carbon black in this paper); amorphous (SEM + isotropic 2D FFT ring); core-shell Rh=135 nm; 440 mOsm/L 1 h (blue)",
+  "measurement": "single-capsule reflection with microscope-mounted fibre-optic spectrometer (Fig. 4c; objective NA not stated in main text); reference not stated in main text (see SI); capsules in water",
+  "absolute": false,
+  "peak_nm": 480,
+  "R_peak": 0.6847,
+  "quality": "y axis \"Intensity\" has NO scale: values are fraction of axis height (0 = x-axis line, 1 = top of y axis); zero offset unknown. Usable for spectral shape/hue only. Range 445-800 nm (<445 nm spikes removed). Same plot reproduced in Goerlitzer 2018 Fig. 5c."
+ },
+ {
+  "name": "fig3c_green",
+  "figure": "Fig. 3c",
+  "sample": "PS/poly(NIPAm-co-AAc) core-shell particles, PS core Rh=78+-5 nm, shell index-matched to water; dense amorphous packing inside ~100 um W/O/W microcapsule with 0.8 um ETPTA shell (n=1.4689), in water; NO absorber (no carbon black in this paper); amorphous (SEM + isotropic 2D FFT ring); core-shell Rh=168 nm; 440 mOsm/L 1 h (green)",
+  "measurement": "single-capsule reflection with microscope-mounted fibre-optic spectrometer (Fig. 4c; objective NA not stated in main text); reference not stated in main text (see SI); capsules in water",
+  "absolute": false,
+  "peak_nm": 566,
+  "R_peak": 0.8588,
+  "quality": "y axis \"Intensity\" has NO scale: values are fraction of axis height (0 = x-axis line, 1 = top of y axis); zero offset unknown. Usable for spectral shape/hue only. Range 445-800 nm (<445 nm spikes removed). Same plot reproduced in Goerlitzer 2018 Fig. 5c."
+ },
+ {
+  "name": "fig3c_red",
+  "figure": "Fig. 3c",
+  "sample": "PS/poly(NIPAm-co-AAc) core-shell particles, PS core Rh=78+-5 nm, shell index-matched to water; dense amorphous packing inside ~100 um W/O/W microcapsule with 0.8 um ETPTA shell (n=1.4689), in water; NO absorber (no carbon black in this paper); amorphous (SEM + isotropic 2D FFT ring); core-shell Rh=210 nm; 440 mOsm/L 1 h (red)",
+  "measurement": "single-capsule reflection with microscope-mounted fibre-optic spectrometer (Fig. 4c; objective NA not stated in main text); reference not stated in main text (see SI); capsules in water",
+  "absolute": false,
+  "peak_nm": 651,
+  "R_peak": 0.6156,
+  "quality": "y axis \"Intensity\" has NO scale: values are fraction of axis height (0 = x-axis line, 1 = top of y axis); zero offset unknown. Usable for spectral shape/hue only. Range 445-800 nm (<445 nm spikes removed). Same plot reproduced in Goerlitzer 2018 Fig. 5c."
+ }
+]

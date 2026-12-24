@@ -1,0 +1,13 @@
+name: photonic-glass-optics
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pymeep>=1.29
+  - numpy
+  - scipy
+  - matplotlib
+  - h5py
+  - gsd
+  - pip
+  - pip:
+      - tidy3d==2.13.0

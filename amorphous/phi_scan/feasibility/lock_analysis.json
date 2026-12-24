@@ -1,0 +1,829 @@
+{
+ "lock030s4_rp45_n3_q40": {
+  "n_PS": 3182,
+  "n_partner": 7706,
+  "partner_radius": 45.0,
+  "partner_PS_contacts_hist": {
+   "0": 242,
+   "1": 1334,
+   "2": 3001,
+   "3": 2519,
+   "4": 610
+  },
+  "frac_partners_bridging": 0.7954840384116273,
+  "partners_touching_per_PS": 5.447203016970459,
+  "bridged_neighbours_per_PS": 6.960402262727844,
+  "Zb_sd": 2.0210248351720117,
+  "frac_PS_unbridged": 0.001257071024512885,
+  "frac_PS_Zb_lt3": 0.014456316781898177,
+  "frac_PS_Zb_ge6": 0.7708988057825267,
+  "largest_cluster": 0.9987429289754871,
+  "direct_PS_PS_contacts_per_PS": 0.008170961659333752,
+  "SV_before": {
+   "peak": 4.067835216949761,
+   "kd": 5.79596944165472,
+   "fwhm": 0.6937081164766186,
+   "red": 0.11166608836103252
+  },
+  "SV_after": {
+   "peak": 3.5975756309458857,
+   "kd": 5.8987674316461325,
+   "fwhm": 0.795680631689013,
+   "red": 0.1790581110825545
+  }
+ },
+ "lock040_rp25_n3_q40": {
+  "n_PS": 4242,
+  "n_partner": 12726,
+  "partner_radius": 25.0,
+  "partner_PS_contacts_hist": {
+   "0": 1453,
+   "1": 4686,
+   "2": 4839,
+   "3": 1735,
+   "4": 13
+  },
+  "frac_partners_bridging": 0.5176017601760176,
+  "partners_touching_per_PS": 4.625412541254126,
+  "bridged_neighbours_per_PS": 4.1683168316831685,
+  "Zb_sd": 1.834489484717079,
+  "frac_PS_unbridged": 0.013672795851013672,
+  "frac_PS_Zb_lt3": 0.18835454974068835,
+  "frac_PS_Zb_ge6": 0.23102310231023102,
+  "largest_cluster": 0.9853842527109854,
+  "direct_PS_PS_contacts_per_PS": 0.09523809523809523,
+  "SV_before": {
+   "peak": 4.270937016736834,
+   "kd": 6.400387743110843,
+   "fwhm": 0.8018242627610244,
+   "red": 0.06394612340026146
+  },
+  "SV_after": {
+   "peak": 4.0276734138583805,
+   "kd": 6.49628644329396,
+   "fwhm": 0.798445481979158,
+   "red": 0.10174233051475605
+  }
+ },
+ "lock040_rp25_n3_q80": {
+  "n_PS": 4242,
+  "n_partner": 12726,
+  "partner_radius": 25.0,
+  "partner_PS_contacts_hist": {
+   "0": 209,
+   "1": 1761,
+   "2": 5093,
+   "3": 5398,
+   "4": 265
+  },
+  "frac_partners_bridging": 0.8451988055948452,
+  "partners_touching_per_PS": 6.883781235266384,
+  "bridged_neighbours_per_PS": 7.830740216878831,
+  "Zb_sd": 1.7043688126220533,
+  "frac_PS_unbridged": 0.0,
+  "frac_PS_Zb_lt3": 0.001885902876001886,
+  "frac_PS_Zb_ge6": 0.9120697784064121,
+  "largest_cluster": 1.0,
+  "direct_PS_PS_contacts_per_PS": 0.3045733144743046,
+  "SV_before": {
+   "peak": 4.270937016736834,
+   "kd": 6.400387743110843,
+   "fwhm": 0.8018242627610244,
+   "red": 0.06394612340026146
+  },
+  "SV_after": {
+   "peak": 3.675784530966467,
+   "kd": 6.49628644329396,
+   "fwhm": 0.798445481979158,
+   "red": 0.1385310042960181
+  }
+ },
+ "lock040_rp35_n3_q40": {
+  "n_PS": 4242,
+  "n_partner": 7548,
+  "partner_radius": 35.0,
+  "partner_PS_contacts_hist": {
+   "0": 287,
+   "1": 1379,
+   "2": 2652,
+   "3": 2411,
+   "4": 819
+  },
+  "frac_partners_bridging": 0.7792792792792793,
+  "partners_touching_per_PS": 4.052805280528053,
+  "bridged_neighbours_per_PS": 5.887317303158888,
+  "Zb_sd": 2.2700797481411925,
+  "frac_PS_unbridged": 0.007543611504007544,
+  "frac_PS_Zb_lt3": 0.07213578500707214,
+  "frac_PS_Zb_ge6": 0.5711928335690712,
+  "largest_cluster": 0.991984912776992,
+  "direct_PS_PS_contacts_per_PS": 0.2333804809052334,
+  "SV_before": {
+   "peak": 4.270937016736834,
+   "kd": 6.400387743110843,
+   "fwhm": 0.8018242627610244,
+   "red": 0.06394612340026146
+  },
+  "SV_after": {
+   "peak": 4.297497920408577,
+   "kd": 6.400387743110843,
+   "fwhm": 0.698096688168107,
+   "red": 0.07458010661419298
+  }
+ },
+ "lock040_rp35_n3_q80": {
+  "n_PS": 4242,
+  "n_partner": 7548,
+  "partner_radius": 35.0,
+  "partner_PS_contacts_hist": {
+   "0": 22,
+   "1": 247,
+   "2": 1195,
+   "3": 3268,
+   "4": 2816
+  },
+  "frac_partners_bridging": 0.9643614202437731,
+  "partners_touching_per_PS": 5.588165959453089,
+  "bridged_neighbours_per_PS": 9.565299387081565,
+  "Zb_sd": 1.8694050309333772,
+  "frac_PS_unbridged": 0.0,
+  "frac_PS_Zb_lt3": 0.000942951438000943,
+  "frac_PS_Zb_ge6": 0.9743045733144743,
+  "largest_cluster": 1.0,
+  "direct_PS_PS_contacts_per_PS": 0.5752003771805752,
+  "SV_before": {
+   "peak": 4.270937016736834,
+   "kd": 6.400387743110843,
+   "fwhm": 0.8018242627610244,
+   "red": 0.06394612340026146
+  },
+  "SV_after": {
+   "peak": 3.9703216756533726,
+   "kd": 6.400387743110843,
+   "fwhm": 0.698096688168107,
+   "red": 0.11181219357168033
+  }
+ },
+ "lock045_rp20_n3_q40": {
+  "n_PS": 4772,
+  "n_partner": 14316,
+  "partner_radius": 20.0,
+  "partner_PS_contacts_hist": {
+   "0": 2189,
+   "1": 5797,
+   "2": 4900,
+   "3": 1428,
+   "4": 2
+  },
+  "frac_partners_bridging": 0.44216261525565803,
+  "partners_touching_per_PS": 4.167854149203688,
+  "bridged_neighbours_per_PS": 3.4668901927912823,
+  "Zb_sd": 1.782480203806386,
+  "frac_PS_unbridged": 0.03080469404861693,
+  "frac_PS_Zb_lt3": 0.3126571668063705,
+  "frac_PS_Zb_ge6": 0.12971500419111484,
+  "largest_cluster": 0.9587175188600168,
+  "direct_PS_PS_contacts_per_PS": 0.6026823134953898,
+  "SV_before": {
+   "peak": 4.2396956406292094,
+   "kd": 6.600177374343896,
+   "fwhm": 0.8007055512266312,
+   "red": 0.05195887274316646
+  },
+  "SV_after": {
+   "peak": 4.232917234015245,
+   "kd": 6.706932396132449,
+   "fwhm": 0.8007055512266312,
+   "red": 0.07005063817630833
+  }
+ },
+ "lock045_rp20_n3_q80": {
+  "n_PS": 4772,
+  "n_partner": 14316,
+  "partner_radius": 20.0,
+  "partner_PS_contacts_hist": {
+   "0": 408,
+   "1": 2658,
+   "2": 6010,
+   "3": 5177,
+   "4": 63
+  },
+  "frac_partners_bridging": 0.7858340318524728,
+  "partners_touching_per_PS": 6.383277451802179,
+  "bridged_neighbours_per_PS": 7.1081307627829,
+  "Zb_sd": 1.7802707375786408,
+  "frac_PS_unbridged": 0.00020955574182732607,
+  "frac_PS_Zb_lt3": 0.007334450963956412,
+  "frac_PS_Zb_ge6": 0.8183151718357083,
+  "largest_cluster": 0.9997904442581727,
+  "direct_PS_PS_contacts_per_PS": 0.8918692372170998,
+  "SV_before": {
+   "peak": 4.2396956406292094,
+   "kd": 6.600177374343896,
+   "fwhm": 0.8007055512266312,
+   "red": 0.05195887274316646
+  },
+  "SV_after": {
+   "peak": 4.062859067680202,
+   "kd": 6.706932396132449,
+   "fwhm": 0.8007055512266312,
+   "red": 0.08911089891588966
+  }
+ },
+ "lock045_rp30_n3_q40": {
+  "n_PS": 4772,
+  "n_partner": 8209,
+  "partner_radius": 30.0,
+  "partner_PS_contacts_hist": {
+   "0": 394,
+   "1": 1647,
+   "2": 2921,
+   "3": 2377,
+   "4": 870
+  },
+  "frac_partners_bridging": 0.7513704470702887,
+  "partners_touching_per_PS": 3.792958927074602,
+  "bridged_neighbours_per_PS": 5.514249790444258,
+  "Zb_sd": 2.3094629765820507,
+  "frac_PS_unbridged": 0.013830678960603521,
+  "frac_PS_Zb_lt3": 0.09932942162615256,
+  "frac_PS_Zb_ge6": 0.5050293378038558,
+  "largest_cluster": 0.9830259849119866,
+  "direct_PS_PS_contacts_per_PS": 0.9756915339480302,
+  "SV_before": {
+   "peak": 4.239695305678976,
+   "kd": 6.600177374343896,
+   "fwhm": 0.8007055512266312,
+   "red": 0.051958802549826294
+  },
+  "SV_after": {
+   "peak": 4.338466403149282,
+   "kd": 6.706932396132449,
+   "fwhm": 0.7016959073404809,
+   "red": 0.055580681417966495
+  }
+ },
+ "lock045_rp30_n3_q80": {
+  "n_PS": 4772,
+  "n_partner": 8209,
+  "partner_radius": 30.0,
+  "partner_PS_contacts_hist": {
+   "0": 22,
+   "1": 397,
+   "2": 1686,
+   "3": 3417,
+   "4": 2687
+  },
+  "frac_partners_bridging": 0.9489584602265806,
+  "partners_touching_per_PS": 5.190276613579212,
+  "bridged_neighbours_per_PS": 8.924140821458508,
+  "Zb_sd": 2.0749038787140868,
+  "frac_PS_unbridged": 0.0,
+  "frac_PS_Zb_lt3": 0.002933780385582565,
+  "frac_PS_Zb_ge6": 0.9413243922883487,
+  "largest_cluster": 1.0,
+  "direct_PS_PS_contacts_per_PS": 1.502514668901928,
+  "SV_before": {
+   "peak": 4.239695305678976,
+   "kd": 6.600177374343896,
+   "fwhm": 0.8007055512266312,
+   "red": 0.051958802549826294
+  },
+  "SV_after": {
+   "peak": 4.118467691077014,
+   "kd": 6.706932396132449,
+   "fwhm": 0.8007055512266312,
+   "red": 0.07574252560579006
+  }
+ },
+ "lock045g08_rp30_n3_q40": {
+  "n_PS": 4727,
+  "n_partner": 8348,
+  "partner_radius": 30.0,
+  "partner_PS_contacts_hist": {
+   "0": 385,
+   "1": 1780,
+   "2": 2973,
+   "3": 2380,
+   "4": 830
+  },
+  "frac_partners_bridging": 0.740656444657403,
+  "partners_touching_per_PS": 3.847260418870319,
+  "bridged_neighbours_per_PS": 5.48254707002327,
+  "Zb_sd": 2.3570764114669136,
+  "frac_PS_unbridged": 0.013750793314998943,
+  "frac_PS_Zb_lt3": 0.10662153585783796,
+  "frac_PS_Zb_ge6": 0.4929130526761159,
+  "largest_cluster": 0.9849799026866934,
+  "direct_PS_PS_contacts_per_PS": 0.9020520414639306,
+  "SV_before": {
+   "peak": 4.004964809551577,
+   "kd": 6.59990150624245,
+   "fwhm": 0.8006939751698745,
+   "red": 0.08369521124759458
+  },
+  "SV_after": {
+   "peak": 3.965436798872256,
+   "kd": 6.59990150624245,
+   "fwhm": 0.8006939751698745,
+   "red": 0.08796849793641137
+  }
+ },
+ "lock045g12_rp30_n3_q40": {
+  "n_PS": 4629,
+  "n_partner": 8587,
+  "partner_radius": 30.0,
+  "partner_PS_contacts_hist": {
+   "0": 389,
+   "1": 1864,
+   "2": 3139,
+   "3": 2419,
+   "4": 776
+  },
+  "frac_partners_bridging": 0.7376266449283801,
+  "partners_touching_per_PS": 3.997191618060056,
+  "bridged_neighbours_per_PS": 5.572261827608555,
+  "Zb_sd": 2.3437141433813355,
+  "frac_PS_unbridged": 0.013609850939727802,
+  "frac_PS_Zb_lt3": 0.09462086843810759,
+  "frac_PS_Zb_ge6": 0.49816375027003673,
+  "largest_cluster": 0.9840138258803197,
+  "direct_PS_PS_contacts_per_PS": 0.8252322315834953,
+  "SV_before": {
+   "peak": 3.2483315028409674,
+   "kd": 6.499061810261596,
+   "fwhm": 1.0009138845520038,
+   "red": 0.15014163426892047
+  },
+  "SV_after": {
+   "peak": 3.2182139936301297,
+   "kd": 6.499061810261596,
+   "fwhm": 1.0009138845520038,
+   "red": 0.1578880853404935
+  }
+ },
+ "lock045s2_rp30_n3_q40": {
+  "n_PS": 4772,
+  "n_partner": 8257,
+  "partner_radius": 30.0,
+  "partner_PS_contacts_hist": {
+   "0": 331,
+   "1": 1723,
+   "2": 2962,
+   "3": 2402,
+   "4": 839
+  },
+  "frac_partners_bridging": 0.751241370957975,
+  "partners_touching_per_PS": 3.8158005029337803,
+  "bridged_neighbours_per_PS": 5.487845766974015,
+  "Zb_sd": 2.316722575114002,
+  "frac_PS_unbridged": 0.012363788767812238,
+  "frac_PS_Zb_lt3": 0.10352053646269908,
+  "frac_PS_Zb_ge6": 0.5002095557418273,
+  "largest_cluster": 0.9863788767812238,
+  "direct_PS_PS_contacts_per_PS": 0.9899413243922883,
+  "SV_before": {
+   "peak": 4.223313991463234,
+   "kd": 6.705317112798037,
+   "fwhm": 0.7000211698547574,
+   "red": 0.0527614029376796
+  },
+  "SV_after": {
+   "peak": 4.239149761886622,
+   "kd": 6.705317112798037,
+   "fwhm": 0.7987079898660809,
+   "red": 0.05632383677329332
+  }
+ },
+ "lock045s3_rp30_n3_q40": {
+  "n_PS": 4772,
+  "n_partner": 8208,
+  "partner_radius": 30.0,
+  "partner_PS_contacts_hist": {
+   "0": 400,
+   "1": 1668,
+   "2": 2906,
+   "3": 2391,
+   "4": 843
+  },
+  "frac_partners_bridging": 0.7480506822612085,
+  "partners_touching_per_PS": 3.7772422464375524,
+  "bridged_neighbours_per_PS": 5.4459346186085495,
+  "Zb_sd": 2.327495692133239,
+  "frac_PS_unbridged": 0.013830678960603521,
+  "frac_PS_Zb_lt3": 0.10792120704107293,
+  "frac_PS_Zb_ge6": 0.48700754400670576,
+  "largest_cluster": 0.9849119865884325,
+  "direct_PS_PS_contacts_per_PS": 0.9396479463537301,
+  "SV_before": {
+   "peak": 4.392430240140451,
+   "kd": 6.70588091948868,
+   "fwhm": 0.6994360262071728,
+   "red": 0.05382918730016583
+  },
+  "SV_after": {
+   "peak": 4.288098257415152,
+   "kd": 6.70588091948868,
+   "fwhm": 0.6994360262071728,
+   "red": 0.060322643338312575
+  }
+ },
+ "lock045s4_rp30_n3_q40": {
+  "n_PS": 4772,
+  "n_partner": 8135,
+  "partner_radius": 30.0,
+  "partner_PS_contacts_hist": {
+   "0": 381,
+   "1": 1660,
+   "2": 2922,
+   "3": 2355,
+   "4": 817
+  },
+  "frac_partners_bridging": 0.7491087891825445,
+  "partners_touching_per_PS": 3.737845766974015,
+  "bridged_neighbours_per_PS": 5.3826487845766975,
+  "Zb_sd": 2.2731201678388353,
+  "frac_PS_unbridged": 0.009430008382229673,
+  "frac_PS_Zb_lt3": 0.11085498742665549,
+  "frac_PS_Zb_ge6": 0.4790444258172674,
+  "largest_cluster": 0.9888935456831517,
+  "direct_PS_PS_contacts_per_PS": 0.9928751047778709,
+  "SV_before": {
+   "peak": 4.269029758517654,
+   "kd": 6.704182850531441,
+   "fwhm": 0.6992769309755351,
+   "red": 0.051666990337329244
+  },
+  "SV_after": {
+   "peak": 4.263130215675735,
+   "kd": 6.704182850531441,
+   "fwhm": 0.6992769309755351,
+   "red": 0.05813786826385708
+  }
+ },
+ "lock050_rp25_n1_q20": {
+  "n_PS": 5303,
+  "n_partner": 5303,
+  "partner_radius": 25.0,
+  "partner_PS_contacts_hist": {
+   "0": 1319,
+   "1": 2090,
+   "2": 1280,
+   "3": 427,
+   "4": 187
+  },
+  "frac_partners_bridging": 0.3571563266075806,
+  "partners_touching_per_PS": 1.2594757684329625,
+  "bridged_neighbours_per_PS": 1.3452762587214784,
+  "Zb_sd": 1.507714724481037,
+  "frac_PS_unbridged": 0.40807090326230433,
+  "frac_PS_Zb_lt3": 0.7772958702621158,
+  "frac_PS_Zb_ge6": 0.014142937959645484,
+  "largest_cluster": 0.01697152555157458,
+  "direct_PS_PS_contacts_per_PS": 4.957571186121063,
+  "SV_before": {
+   "peak": 4.328586378624781,
+   "kd": 6.90412258418223,
+   "fwhm": 0.8034824888313983,
+   "red": 0.04407853397824155
+  },
+  "SV_after": {
+   "peak": 4.076281017815555,
+   "kd": 6.90412258418223,
+   "fwhm": 0.8034824888313983,
+   "red": 0.06672575286077125
+  }
+ },
+ "lock050_rp25_n1_q40": {
+  "n_PS": 5303,
+  "n_partner": 5303,
+  "partner_radius": 25.0,
+  "partner_PS_contacts_hist": {
+   "0": 437,
+   "1": 1576,
+   "2": 1852,
+   "3": 1067,
+   "4": 371
+  },
+  "frac_partners_bridging": 0.6204035451631152,
+  "partners_touching_per_PS": 1.8791250235715633,
+  "bridged_neighbours_per_PS": 2.594757684329625,
+  "Zb_sd": 1.9238831743950608,
+  "frac_PS_unbridged": 0.16254950028285875,
+  "frac_PS_Zb_lt3": 0.5163115217801244,
+  "frac_PS_Zb_ge6": 0.07938902508014331,
+  "largest_cluster": 0.7128040731661324,
+  "direct_PS_PS_contacts_per_PS": 5.005845747689987,
+  "SV_before": {
+   "peak": 4.328586378624781,
+   "kd": 6.90412258418223,
+   "fwhm": 0.8034824888313983,
+   "red": 0.04407853397824155
+  },
+  "SV_after": {
+   "peak": 4.117982252116848,
+   "kd": 6.90412258418223,
+   "fwhm": 0.8034824888313983,
+   "red": 0.06462582516777755
+  }
+ },
+ "lock_rp25_n3": {
+  "n_PS": 3182,
+  "n_partner": 9546,
+  "partner_radius": 25.0,
+  "partner_PS_contacts_hist": {
+   "0": 227,
+   "1": 1831,
+   "2": 4767,
+   "3": 2699,
+   "4": 22
+  },
+  "frac_partners_bridging": 0.7844123192960403,
+  "partners_touching_per_PS": 6.143934632306725,
+  "bridged_neighbours_per_PS": 5.953488372093023,
+  "Zb_sd": 1.5928339957401305,
+  "frac_PS_unbridged": 0.00031426775612822125,
+  "frac_PS_Zb_lt3": 0.016341923318667503,
+  "frac_PS_Zb_ge6": 0.6250785669390321,
+  "largest_cluster": 0.9996857322438718,
+  "direct_PS_PS_contacts_per_PS": 0.10685103708359522,
+  "SV_before": {
+   "peak": 3.979143645495801,
+   "kd": 5.793657974252837,
+   "fwhm": 0.69449723580545,
+   "red": 0.10843542938820794
+  },
+  "SV_after": {
+   "peak": 1.984155006310768,
+   "kd": 5.999642839252689,
+   "fwhm": 1.3976483118459981,
+   "red": 0.3369329078275103
+  }
+ },
+ "lock_rp35_n2_q40": {
+  "n_PS": 3182,
+  "n_partner": 6364,
+  "partner_radius": 35.0,
+  "partner_PS_contacts_hist": {
+   "0": 412,
+   "1": 1764,
+   "2": 2624,
+   "3": 1472,
+   "4": 92
+  },
+  "frac_partners_bridging": 0.6580766813324953,
+  "partners_touching_per_PS": 3.7071024512884976,
+  "bridged_neighbours_per_PS": 4.098680075424261,
+  "Zb_sd": 1.8566657103864161,
+  "frac_PS_unbridged": 0.01697045883092395,
+  "frac_PS_Zb_lt3": 0.20175989943431805,
+  "frac_PS_Zb_ge6": 0.21841609050911376,
+  "largest_cluster": 0.978629792583281,
+  "direct_PS_PS_contacts_per_PS": 0.009428032683846637,
+  "SV_before": {
+   "peak": 3.979143645495801,
+   "kd": 5.793657974252837,
+   "fwhm": 0.69449723580545,
+   "red": 0.10843542938820794
+  },
+  "SV_after": {
+   "peak": 3.025664758025157,
+   "kd": 5.895924397498398,
+   "fwhm": 0.7999260623003028,
+   "red": 0.22047743851305882
+  }
+ },
+ "lock_rp35_n2_q80": {
+  "n_PS": 3182,
+  "n_partner": 6364,
+  "partner_radius": 35.0,
+  "partner_PS_contacts_hist": {
+   "0": 19,
+   "1": 350,
+   "2": 1800,
+   "3": 3409,
+   "4": 786
+  },
+  "frac_partners_bridging": 0.9420175989943432,
+  "partners_touching_per_PS": 5.44343180389692,
+  "bridged_neighbours_per_PS": 7.500314267756128,
+  "Zb_sd": 1.73327508374854,
+  "frac_PS_unbridged": 0.0,
+  "frac_PS_Zb_lt3": 0.0018856065367693275,
+  "frac_PS_Zb_ge6": 0.8739786297925832,
+  "largest_cluster": 1.0,
+  "direct_PS_PS_contacts_per_PS": 0.1565053425518542,
+  "SV_before": {
+   "peak": 3.979143645495801,
+   "kd": 5.793657974252837,
+   "fwhm": 0.69449723580545,
+   "red": 0.10843542938820794
+  },
+  "SV_after": {
+   "peak": 2.3068449263467956,
+   "kd": 5.895924397498398,
+   "fwhm": 1.2003285585078478,
+   "red": 0.27553689101864215
+  }
+ },
+ "lock_rp35_n3": {
+  "n_PS": 3182,
+  "n_partner": 9546,
+  "partner_radius": 35.0,
+  "partner_PS_contacts_hist": {
+   "0": 73,
+   "1": 1007,
+   "2": 3839,
+   "3": 4165,
+   "4": 462
+  },
+  "frac_partners_bridging": 0.8868636077938403,
+  "partners_touching_per_PS": 7.236957888120679,
+  "bridged_neighbours_per_PS": 7.961659333752357,
+  "Zb_sd": 1.5665944719989304,
+  "frac_PS_unbridged": 0.0,
+  "frac_PS_Zb_lt3": 0.0,
+  "frac_PS_Zb_ge6": 0.9399748585795098,
+  "largest_cluster": 1.0,
+  "direct_PS_PS_contacts_per_PS": 0.08233815210559396,
+  "SV_before": {
+   "peak": 3.979143645495801,
+   "kd": 5.793657974252837,
+   "fwhm": 0.69449723580545,
+   "red": 0.10843542938820794
+  },
+  "SV_after": {
+   "peak": 2.521685828025359,
+   "kd": 5.999642839252689,
+   "fwhm": 0.8933691721863468,
+   "red": 0.2716597771427371
+  }
+ },
+ "lock_rp35_n3_q40": {
+  "n_PS": 3182,
+  "n_partner": 9546,
+  "partner_radius": 35.0,
+  "partner_PS_contacts_hist": {
+   "0": 790,
+   "1": 2982,
+   "2": 3950,
+   "3": 1765,
+   "4": 59
+  },
+  "frac_partners_bridging": 0.6048606746281164,
+  "partners_touching_per_PS": 5.158076681332496,
+  "bridged_neighbours_per_PS": 4.933375235700817,
+  "Zb_sd": 1.8451931495811007,
+  "frac_PS_unbridged": 0.005342551854179761,
+  "frac_PS_Zb_lt3": 0.09082338152105594,
+  "frac_PS_Zb_ge6": 0.3752357008170962,
+  "largest_cluster": 0.9946574481458202,
+  "direct_PS_PS_contacts_per_PS": 0.003771213073538655,
+  "SV_before": {
+   "peak": 3.979143645495801,
+   "kd": 5.793657974252837,
+   "fwhm": 0.69449723580545,
+   "red": 0.10843542938820794
+  },
+  "SV_after": {
+   "peak": 2.9264315165138783,
+   "kd": 5.999642839252689,
+   "fwhm": 0.9915703171146886,
+   "red": 0.22310185777890792
+  }
+ },
+ "lock_rp45_n2_q40": {
+  "n_PS": 3182,
+  "n_partner": 6364,
+  "partner_radius": 45.0,
+  "partner_PS_contacts_hist": {
+   "0": 177,
+   "1": 1040,
+   "2": 2274,
+   "3": 2281,
+   "4": 592
+  },
+  "frac_partners_bridging": 0.8087680703959774,
+  "partners_touching_per_PS": 4.650848522941546,
+  "bridged_neighbours_per_PS": 6.4324324324324325,
+  "Zb_sd": 2.1051083429222612,
+  "frac_PS_unbridged": 0.00251414204902577,
+  "frac_PS_Zb_lt3": 0.03299811439346323,
+  "frac_PS_Zb_ge6": 0.6791326209930861,
+  "largest_cluster": 0.9962287869264613,
+  "direct_PS_PS_contacts_per_PS": 0.01697045883092395,
+  "SV_before": {
+   "peak": 3.979143645495801,
+   "kd": 5.793657974252837,
+   "fwhm": 0.69449723580545,
+   "red": 0.10843542938820794
+  },
+  "SV_after": {
+   "peak": 3.402008071993348,
+   "kd": 5.895924397498398,
+   "fwhm": 0.7975055633088486,
+   "red": 0.19428582130079572
+  }
+ },
+ "lock_rp45_n2_q80": {
+  "n_PS": 3182,
+  "n_partner": 6364,
+  "partner_radius": 45.0,
+  "partner_PS_contacts_hist": {
+   "0": 14,
+   "1": 149,
+   "2": 1114,
+   "3": 3121,
+   "4": 1962,
+   "5": 4
+  },
+  "frac_partners_bridging": 0.97438717787555,
+  "partners_touching_per_PS": 6.162162162162162,
+  "bridged_neighbours_per_PS": 9.47517284726587,
+  "Zb_sd": 1.6710590339891294,
+  "frac_PS_unbridged": 0.0,
+  "frac_PS_Zb_lt3": 0.00031426775612822125,
+  "frac_PS_Zb_ge6": 0.9852294154619736,
+  "largest_cluster": 1.0,
+  "direct_PS_PS_contacts_per_PS": 0.12759270898805783,
+  "SV_before": {
+   "peak": 3.979143645495801,
+   "kd": 5.793657974252837,
+   "fwhm": 0.69449723580545,
+   "red": 0.10843542938820794
+  },
+  "SV_after": {
+   "peak": 2.9877455379564473,
+   "kd": 5.895924397498398,
+   "fwhm": 0.7999260623003028,
+   "red": 0.23321243597814165
+  }
+ },
+ "lock_rp45_n3_q40": {
+  "n_PS": 3182,
+  "n_partner": 7804,
+  "partner_radius": 45.0,
+  "partner_PS_contacts_hist": {
+   "0": 251,
+   "1": 1420,
+   "2": 2985,
+   "3": 2590,
+   "4": 558
+  },
+  "frac_partners_bridging": 0.7858790363915941,
+  "partners_touching_per_PS": 5.465744814582024,
+  "bridged_neighbours_per_PS": 6.906976744186046,
+  "Zb_sd": 2.012099253390127,
+  "frac_PS_unbridged": 0.00031426775612822125,
+  "frac_PS_Zb_lt3": 0.014456316781898177,
+  "frac_PS_Zb_ge6": 0.7589566310496543,
+  "largest_cluster": 0.9996857322438718,
+  "direct_PS_PS_contacts_per_PS": 0.009428032683846637,
+  "SV_before": {
+   "peak": 3.979143645495801,
+   "kd": 5.793657974252837,
+   "fwhm": 0.69449723580545,
+   "red": 0.10843542938820794
+  },
+  "SV_after": {
+   "peak": 3.523072380533233,
+   "kd": 5.895924397498398,
+   "fwhm": 0.7975055633088486,
+   "red": 0.1720293534446725
+  }
+ },
+ "lock_rp45_n3_q80": {
+  "n_PS": 3182,
+  "n_partner": 7804,
+  "partner_radius": 45.0,
+  "partner_PS_contacts_hist": {
+   "0": 14,
+   "1": 237,
+   "2": 1708,
+   "3": 4124,
+   "4": 1719,
+   "5": 2
+  },
+  "frac_partners_bridging": 0.9678370066632496,
+  "partners_touching_per_PS": 7.200188560653677,
+  "bridged_neighbours_per_PS": 9.905719673161533,
+  "Zb_sd": 1.5173121954753317,
+  "frac_PS_unbridged": 0.0,
+  "frac_PS_Zb_lt3": 0.00031426775612822125,
+  "frac_PS_Zb_ge6": 0.9959145191703331,
+  "largest_cluster": 1.0,
+  "direct_PS_PS_contacts_per_PS": 0.0798240100565682,
+  "SV_before": {
+   "peak": 3.979143645495801,
+   "kd": 5.793657974252837,
+   "fwhm": 0.69449723580545,
+   "red": 0.10843542938820794
+  },
+  "SV_after": {
+   "peak": 3.071867437954176,
+   "kd": 5.895924397498398,
+   "fwhm": 0.7975055633088486,
+   "red": 0.222226037244837
+  }
+ }
+}

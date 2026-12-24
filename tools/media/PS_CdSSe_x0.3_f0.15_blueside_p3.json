@@ -1,0 +1,44 @@
+{
+    "attrs": {},
+    "name": "PS_CdSSe_x0.3_f0.15_blueside",
+    "frequency_range": null,
+    "allow_gain": false,
+    "nonlinear_spec": null,
+    "modulation_spec": null,
+    "viz_spec": null,
+    "heat_spec": null,
+    "type": "PoleResidue",
+    "eps_inf": 2.639322750822769,
+    "poles": [
+        [
+            {
+                "real": -3037971934387741.0,
+                "imag": 0.0
+            },
+            {
+                "real": -1.0873591110909952e16,
+                "imag": 0.0
+            }
+        ],
+        [
+            {
+                "real": -3648376607145526.5,
+                "imag": 0.0
+            },
+            {
+                "real": 1.186095937888361e16,
+                "imag": 0.0
+            }
+        ],
+        [
+            {
+                "real": -838276219128538.5,
+                "imag": 0.0
+            },
+            {
+                "real": 668830743459053.1,
+                "imag": 0.0
+            }
+        ]
+    ]
+}

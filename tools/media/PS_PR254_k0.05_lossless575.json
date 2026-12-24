@@ -1,0 +1,29 @@
+{
+    "attrs": {},
+    "name": "PS_PR254_k0.05_lossless575",
+    "frequency_range": null,
+    "allow_gain": false,
+    "nonlinear_spec": null,
+    "modulation_spec": null,
+    "viz_spec": null,
+    "heat_spec": null,
+    "type": "Lorentz",
+    "eps_inf": 1.0,
+    "coeffs": [
+        [
+            1.4435,
+            2108497490554166.2,
+            0.0
+        ],
+        [
+            0.022272554503972905,
+            550546520845632.1,
+            55054652084.56322
+        ],
+        [
+            0.018098815351838913,
+            2997924579999999.5,
+            0.0
+        ]
+    ]
+}

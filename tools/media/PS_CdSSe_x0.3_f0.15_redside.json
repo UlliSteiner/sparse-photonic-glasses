@@ -1,0 +1,29 @@
+{
+    "attrs": {},
+    "name": "PS_CdSSe_x0.3_f0.15_redside",
+    "frequency_range": null,
+    "allow_gain": false,
+    "nonlinear_spec": null,
+    "modulation_spec": null,
+    "viz_spec": null,
+    "heat_spec": null,
+    "type": "Lorentz",
+    "eps_inf": 1.0,
+    "coeffs": [
+        [
+            1.4435,
+            2108497490554166.2,
+            0.0
+        ],
+        [
+            0.008809721489258666,
+            547333690858419.56,
+            54733369085.84196
+        ],
+        [
+            0.2837685873826513,
+            1083431768977452.4,
+            0.0
+        ]
+    ]
+}

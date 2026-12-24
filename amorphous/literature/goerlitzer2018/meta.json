@@ -1,0 +1,142 @@
+[
+ {
+  "name": "fig6b_D280_CB0",
+  "figure": "Fig. 6b left",
+  "sample": "disordered (amorphous) thin film/pellet of silica spheres, D_ave=280 nm, carbon black 0 wt%; from Takeoka et al., Angew. Chem. Int. Ed. 2013, 52, 7261 (ref. 113); appears green with CB",
+  "measurement": "not stated in review (original: macroscopic reflection spectra, likely spectrophotometer vs white standard; check original)",
+  "absolute": "unknown (axis R/% up to 94%; plausibly absolute diffuse R)",
+  "peak_nm": 459,
+  "R_peak": 0.8782,
+  "quality": "clean; blue-framed plot calibrated on inner ticks (0-100%, 400-800 nm). Peak for D360 is local max >560 nm (R rises again toward 400 nm: incoherent/higher-order scattering). Range 404-797 nm."
+ },
+ {
+  "name": "fig6b_D280_CB0p2",
+  "figure": "Fig. 6b left",
+  "sample": "disordered (amorphous) thin film/pellet of silica spheres, D_ave=280 nm, carbon black 0.2 wt%; from Takeoka et al., Angew. Chem. Int. Ed. 2013, 52, 7261 (ref. 113); appears green with CB",
+  "measurement": "not stated in review (original: macroscopic reflection spectra, likely spectrophotometer vs white standard; check original)",
+  "absolute": "unknown (axis R/% up to 94%; plausibly absolute diffuse R)",
+  "peak_nm": 470,
+  "R_peak": 0.4242,
+  "quality": "clean; blue-framed plot calibrated on inner ticks (0-100%, 400-800 nm). Peak for D360 is local max >560 nm (R rises again toward 400 nm: incoherent/higher-order scattering). Range 404-797 nm."
+ },
+ {
+  "name": "fig6b_D280_CB0p5",
+  "figure": "Fig. 6b left",
+  "sample": "disordered (amorphous) thin film/pellet of silica spheres, D_ave=280 nm, carbon black 0.5 wt%; from Takeoka et al., Angew. Chem. Int. Ed. 2013, 52, 7261 (ref. 113); appears green with CB",
+  "measurement": "not stated in review (original: macroscopic reflection spectra, likely spectrophotometer vs white standard; check original)",
+  "absolute": "unknown (axis R/% up to 94%; plausibly absolute diffuse R)",
+  "peak_nm": 475,
+  "R_peak": 0.3024,
+  "quality": "clean; blue-framed plot calibrated on inner ticks (0-100%, 400-800 nm). Peak for D360 is local max >560 nm (R rises again toward 400 nm: incoherent/higher-order scattering). Range 404-797 nm."
+ },
+ {
+  "name": "fig6b_D280_CB1p7",
+  "figure": "Fig. 6b left",
+  "sample": "disordered (amorphous) thin film/pellet of silica spheres, D_ave=280 nm, carbon black 1.7 wt%; from Takeoka et al., Angew. Chem. Int. Ed. 2013, 52, 7261 (ref. 113); appears green with CB",
+  "measurement": "not stated in review (original: macroscopic reflection spectra, likely spectrophotometer vs white standard; check original)",
+  "absolute": "unknown (axis R/% up to 94%; plausibly absolute diffuse R)",
+  "peak_nm": 467,
+  "R_peak": 0.1643,
+  "quality": "clean; blue-framed plot calibrated on inner ticks (0-100%, 400-800 nm). Peak for D360 is local max >560 nm (R rises again toward 400 nm: incoherent/higher-order scattering). Range 404-797 nm."
+ },
+ {
+  "name": "fig6b_D360_CB0",
+  "figure": "Fig. 6b right",
+  "sample": "disordered (amorphous) thin film/pellet of silica spheres, D_ave=360 nm, carbon black 0 wt%; from Takeoka et al., Angew. Chem. Int. Ed. 2013, 52, 7261 (ref. 113); appears purple/red with CB",
+  "measurement": "not stated in review (original: macroscopic reflection spectra, likely spectrophotometer vs white standard; check original)",
+  "absolute": "unknown (axis R/% up to 94%; plausibly absolute diffuse R)",
+  "peak_nm": 603,
+  "R_peak": 0.8545,
+  "quality": "clean; blue-framed plot calibrated on inner ticks (0-100%, 400-800 nm). Peak for D360 is local max >560 nm (R rises again toward 400 nm: incoherent/higher-order scattering). Range 404-797 nm."
+ },
+ {
+  "name": "fig6b_D360_CB0p2",
+  "figure": "Fig. 6b right",
+  "sample": "disordered (amorphous) thin film/pellet of silica spheres, D_ave=360 nm, carbon black 0.2 wt%; from Takeoka et al., Angew. Chem. Int. Ed. 2013, 52, 7261 (ref. 113); appears purple/red with CB",
+  "measurement": "not stated in review (original: macroscopic reflection spectra, likely spectrophotometer vs white standard; check original)",
+  "absolute": "unknown (axis R/% up to 94%; plausibly absolute diffuse R)",
+  "peak_nm": 616,
+  "R_peak": 0.4526,
+  "quality": "clean; blue-framed plot calibrated on inner ticks (0-100%, 400-800 nm). Peak for D360 is local max >560 nm (R rises again toward 400 nm: incoherent/higher-order scattering). Range 404-797 nm."
+ },
+ {
+  "name": "fig6b_D360_CB0p5",
+  "figure": "Fig. 6b right",
+  "sample": "disordered (amorphous) thin film/pellet of silica spheres, D_ave=360 nm, carbon black 0.5 wt%; from Takeoka et al., Angew. Chem. Int. Ed. 2013, 52, 7261 (ref. 113); appears purple/red with CB",
+  "measurement": "not stated in review (original: macroscopic reflection spectra, likely spectrophotometer vs white standard; check original)",
+  "absolute": "unknown (axis R/% up to 94%; plausibly absolute diffuse R)",
+  "peak_nm": 620,
+  "R_peak": 0.2789,
+  "quality": "clean; blue-framed plot calibrated on inner ticks (0-100%, 400-800 nm). Peak for D360 is local max >560 nm (R rises again toward 400 nm: incoherent/higher-order scattering). Range 404-797 nm."
+ },
+ {
+  "name": "fig6b_D360_CB1p7",
+  "figure": "Fig. 6b right",
+  "sample": "disordered (amorphous) thin film/pellet of silica spheres, D_ave=360 nm, carbon black 1.7 wt%; from Takeoka et al., Angew. Chem. Int. Ed. 2013, 52, 7261 (ref. 113); appears purple/red with CB",
+  "measurement": "not stated in review (original: macroscopic reflection spectra, likely spectrophotometer vs white standard; check original)",
+  "absolute": "unknown (axis R/% up to 94%; plausibly absolute diffuse R)",
+  "peak_nm": 629,
+  "R_peak": 0.1277,
+  "quality": "clean; blue-framed plot calibrated on inner ticks (0-100%, 400-800 nm). Peak for D360 is local max >560 nm (R rises again toward 400 nm: incoherent/higher-order scattering). Range 404-797 nm."
+ },
+ {
+  "name": "fig5a_blue",
+  "figure": "Fig. 5a (coloured solid lines only; black dashed = simulation, skipped)",
+  "sample": "CRYSTALLINE reference: spherical colloidal crystal \"photonic ball\" from emulsion confinement (Vogel et al., PNAS 2015, 112, 10845; particle sizes 180/225/250 nm for blue/green/red per caption 5a), blue",
+  "measurement": "microspectroscopy of single ball (centre), per original; reference not stated in review",
+  "absolute": "unknown (\"reflected light intensity\" 0-1, likely normalised to a reference mirror)",
+  "peak_nm": 453,
+  "R_peak": 0.5231,
+  "quality": "ORDERED, labelled reference only. Noisy raw data; red/green noisy below ~450 nm. Plot range 400-750 nm."
+ },
+ {
+  "name": "fig5a_green",
+  "figure": "Fig. 5a (coloured solid lines only; black dashed = simulation, skipped)",
+  "sample": "CRYSTALLINE reference: spherical colloidal crystal \"photonic ball\" from emulsion confinement (Vogel et al., PNAS 2015, 112, 10845; particle sizes 180/225/250 nm for blue/green/red per caption 5a), green",
+  "measurement": "microspectroscopy of single ball (centre), per original; reference not stated in review",
+  "absolute": "unknown (\"reflected light intensity\" 0-1, likely normalised to a reference mirror)",
+  "peak_nm": 551,
+  "R_peak": 0.6427,
+  "quality": "ORDERED, labelled reference only. Noisy raw data; red/green noisy below ~450 nm. Plot range 400-750 nm."
+ },
+ {
+  "name": "fig5a_red",
+  "figure": "Fig. 5a (coloured solid lines only; black dashed = simulation, skipped)",
+  "sample": "CRYSTALLINE reference: spherical colloidal crystal \"photonic ball\" from emulsion confinement (Vogel et al., PNAS 2015, 112, 10845; particle sizes 180/225/250 nm for blue/green/red per caption 5a), red",
+  "measurement": "microspectroscopy of single ball (centre), per original; reference not stated in review",
+  "absolute": "unknown (\"reflected light intensity\" 0-1, likely normalised to a reference mirror)",
+  "peak_nm": 623,
+  "R_peak": 0.6399,
+  "quality": "ORDERED, labelled reference only. Noisy raw data; red/green noisy below ~450 nm. Plot range 400-750 nm."
+ },
+ {
+  "name": "fig4b_blue_powder",
+  "figure": "Fig. 4b (dashed lines, \"- 38 um\")",
+  "sample": "ORDERED reference: ground inverse-opal film powder (matrix material not stated in review) sieved to 38 um, template particle 350 nm (Josephson, Miller, Stein, Z. Anorg. Allg. Chem. 2014, 640, 655), blue",
+  "measurement": "not stated in review",
+  "absolute": "likely true (Reflectance %), unverified",
+  "peak_nm": 483,
+  "R_peak": 0.1107,
+  "quality": "ORDERED (inverse opal fragments), reference only. Thin JPEG lines; solid (film) curves not exported (limit 14), red dashed/solid separated by ordering rule at 630-690 nm. Very low absolute R (<15%)."
+ },
+ {
+  "name": "fig4b_green_powder",
+  "figure": "Fig. 4b (dashed lines, \"- 38 um\")",
+  "sample": "ORDERED reference: ground inverse-opal film powder (matrix material not stated in review) sieved to 38 um, template particle 409 nm (Josephson, Miller, Stein, Z. Anorg. Allg. Chem. 2014, 640, 655), green",
+  "measurement": "not stated in review",
+  "absolute": "likely true (Reflectance %), unverified",
+  "peak_nm": 560,
+  "R_peak": 0.1439,
+  "quality": "ORDERED (inverse opal fragments), reference only. Thin JPEG lines; solid (film) curves not exported (limit 14), red dashed/solid separated by ordering rule at 630-690 nm. Very low absolute R (<15%)."
+ },
+ {
+  "name": "fig4b_red_powder",
+  "figure": "Fig. 4b (dashed lines, \"- 38 um\")",
+  "sample": "ORDERED reference: ground inverse-opal film powder (matrix material not stated in review) sieved to 38 um, template particle 475 nm (Josephson, Miller, Stein, Z. Anorg. Allg. Chem. 2014, 640, 655), red",
+  "measurement": "not stated in review",
+  "absolute": "likely true (Reflectance %), unverified",
+  "peak_nm": 633,
+  "R_peak": 0.0918,
+  "quality": "ORDERED (inverse opal fragments), reference only. Thin JPEG lines; solid (film) curves not exported (limit 14), red dashed/solid separated by ordering rule at 630-690 nm. Very low absolute R (<15%)."
+ }
+]

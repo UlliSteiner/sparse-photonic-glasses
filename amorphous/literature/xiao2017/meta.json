@@ -1,0 +1,67 @@
+{
+ "common": {
+  "figure": "Fig. 3B",
+  "source": "Xiao et al., Sci. Adv. 3, e1701151 (2017)",
+  "measurement": "CRAIC AX10 UV-vis-NIR microspectrophotometer, 75 W Xe lamp, single supraball, probe area 4x4 um at centre; mean of 12 supraballs (SD band not digitised). Objective NA and reflectance standard not stated in main text (likely in SI / pavo-normalised; values >100% for silica indicate relative-to-standard, not absolute).",
+  "absolute": "relative to unstated reflectance standard as plotted (%); silica curve exceeds 100%, so NOT absolute hemispherical reflectance",
+  "structure": "supraball (reverse-emulsion, spherical confinement), quasi-amorphous/short-range-ordered packing; supraball diameters order 10s-100s um (scale bars 0.5 mm in Fig. 3A); dry, on substrate",
+  "digitisation": "raster 440x280 JPEG (panel ~170x100 px plot area); axes calibrated from tick marks (residuals <0.4 px); ~2.1 nm and ~1.6 % R per pixel; colour-centroid tracing, crossings interpolated, 5-nm boxcar. Uncertainty ~ +/-2 % R, +/-3 nm."
+ },
+ "wavelength_grid": "400-750 nm, 1 nm",
+ "units": "fraction (plotted % / 100)",
+ "curves": [
+  {
+   "name": "SiO2_224nm",
+   "panel": "Fig. 3B",
+   "sample": {
+    "material": "silica",
+    "diameter_nm": "224 +/- 16",
+    "core_shell": null,
+    "absorber": "none"
+   },
+   "peak_nm": 462.0,
+   "R_peak": 1.556,
+   "quality": "whitish cyan, high broad background (~96 %) under peak; trace start at 400 nm may be ~5 % too high (faint line)"
+  },
+  {
+   "name": "CS_160_0",
+   "panel": "Fig. 3B",
+   "sample": {
+    "material": "synthetic melanin (polydopamine) cores, no shell",
+    "diameter_nm": 160,
+    "core_shell": "160 nm core / 0 nm silica shell",
+    "absorber": "melanin (whole particle)"
+   },
+   "peak_nm": 427.0,
+   "R_peak": 0.405,
+   "quality": "appears almost black/purple; local peak ~430 nm, reflectance rises again to ~0.45 at 750 nm (global max at edge)"
+  },
+  {
+   "name": "CS_160_36",
+   "panel": "Fig. 3B",
+   "sample": {
+    "material": "melanin core / silica shell",
+    "diameter_nm": "~232 total (160 core + 2x36 shell)",
+    "core_shell": "160/36 nm",
+    "absorber": "melanin core"
+   },
+   "peak_nm": 550.0,
+   "R_peak": 0.52,
+   "quality": "olive colour; broad plateau 530-600 nm, high long-wavelength background ~0.45"
+  },
+  {
+   "name": "CS_160_66",
+   "panel": "Fig. 3B",
+   "sample": {
+    "material": "melanin core / silica shell",
+    "diameter_nm": "~292 total (160 core + 2x66 shell)",
+    "core_shell": "160/66 nm",
+    "absorber": "melanin core"
+   },
+   "peak_nm": 665.0,
+   "R_peak": 0.805,
+   "quality": "red, best contrast in this figure (min ~0.09 below 550 nm, peak ~0.80 at ~665 nm)"
+  }
+ ],
+ "skipped": "Fig. 3C (angle-resolved, normalised, film of supraballs), Fig. 3D (FDTD model)"
+}

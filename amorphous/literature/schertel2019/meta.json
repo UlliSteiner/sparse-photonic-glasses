@@ -1,0 +1,472 @@
+{
+ "paper": "Schertel et al., \"The structural colors of photonic glasses\", Adv. Opt. Mater. 2019, 1900442",
+ "notes": "Only PS PGs were measured; TiO2 results (Fig. 3b,d) are model-only. peak_nm/R_peak = global max in 380-780 nm (edge value for curves rising to the blue); local_maxima_nm_R = resonance maxima after 4-nm Gaussian smoothing (more meaningful). Not digitised: r=57 (featureless), 223, 238, 251 (washed out), Fig.1d phi=30, Fig.2b 0.0125 wt% (same sample as SI.3 r=174). peak_nm/R_peak = global max in 380-780 nm (edge value for curves rising to the blue); local_maxima_nm_R = resonance maxima after 4-nm Gaussian smoothing (more meaningful). Not digitised: r=57 (featureless), 223, 238, 251 (washed out), Fig.1d phi=30, Fig.2b 0.0125 wt% (same sample as SI.3 r=174).",
+ "paper_colour_numbers": {
+  "gamut_area_fraction_of_visible": "0.68% (PS PG model gamut), 4.28% (TiO2 PG model gamut)",
+  "exp_xy_by_sample": "in paper_xy_exp per curve (CIE xy from measured spectrum via colorpy, 360-830 nm)"
+ },
+ "curves": [
+  {
+   "name": "PS_r93_CB0p0125",
+   "figure": "SI Fig. SI.3 (exp, solid line); same samples as main Fig. 2a for r=147,154,174,212",
+   "sample": {
+    "material": "polystyrene (n~1.6) spheres in air",
+    "radius_nm": 93,
+    "diameter_nm": 186,
+    "polydispersity": "~5% (model value; TEM e.g. r=174+-3 nm)",
+    "volume_fraction": "~0.3 (model assumption, ref. value for dried PGs; not measured per sample)",
+    "absorber": "carbon black, nominal 0.0125 wt% (standard recipe; not stated per SI sample)",
+    "thickness": "several hundred um (slip-cast, dried); model L_eff fitted",
+    "substrate": "microscope slide",
+    "structure": "direct photonic glass"
+   },
+   "measurement": "Agilent Cary 5000 UV-Vis with integrating sphere, normal incidence (phi=0), 360-830 nm, 2 nm FWHM; reference beam + background subtracted; diffuse+specular (sample at sphere centre, total hemispherical R presumed)",
+   "absolute": true,
+   "normalised": false,
+   "paper_xy_exp": [
+    0.262,
+    0.282
+   ],
+   "quality": "vector path from PDF (exact to plotting precision; matplotlib path simplification, linear interp to 1 nm)",
+   "peak_nm": 440.0,
+   "R_peak": 0.3465,
+   "local_maxima_nm_R": [
+    [
+     438,
+     0.346
+    ]
+   ],
+   "units": "reflectance fraction 0-1 as plotted",
+   "wavelength_range_nm": [
+    360,
+    830
+   ]
+  },
+  {
+   "name": "PS_r103_CB0p0125",
+   "figure": "SI Fig. SI.3 (exp, solid line); same samples as main Fig. 2a for r=147,154,174,212",
+   "sample": {
+    "material": "polystyrene (n~1.6) spheres in air",
+    "radius_nm": 103,
+    "diameter_nm": 206,
+    "polydispersity": "~5% (model value; TEM e.g. r=174+-3 nm)",
+    "volume_fraction": "~0.3 (model assumption, ref. value for dried PGs; not measured per sample)",
+    "absorber": "carbon black, nominal 0.0125 wt% (standard recipe; not stated per SI sample)",
+    "thickness": "several hundred um (slip-cast, dried); model L_eff fitted",
+    "substrate": "microscope slide",
+    "structure": "direct photonic glass"
+   },
+   "measurement": "Agilent Cary 5000 UV-Vis with integrating sphere, normal incidence (phi=0), 360-830 nm, 2 nm FWHM; reference beam + background subtracted; diffuse+specular (sample at sphere centre, total hemispherical R presumed)",
+   "absolute": true,
+   "normalised": false,
+   "paper_xy_exp": [
+    0.281,
+    0.317
+   ],
+   "quality": "vector path from PDF (exact to plotting precision; matplotlib path simplification, linear interp to 1 nm)",
+   "peak_nm": 478.0,
+   "R_peak": 0.2738,
+   "local_maxima_nm_R": [
+    [
+     476,
+     0.273
+    ]
+   ],
+   "units": "reflectance fraction 0-1 as plotted",
+   "wavelength_range_nm": [
+    360,
+    830
+   ]
+  },
+  {
+   "name": "PS_r114_CB0p0125",
+   "figure": "SI Fig. SI.3 (exp, solid line); same samples as main Fig. 2a for r=147,154,174,212",
+   "sample": {
+    "material": "polystyrene (n~1.6) spheres in air",
+    "radius_nm": 114,
+    "diameter_nm": 228,
+    "polydispersity": "~5% (model value; TEM e.g. r=174+-3 nm)",
+    "volume_fraction": "~0.3 (model assumption, ref. value for dried PGs; not measured per sample)",
+    "absorber": "carbon black, nominal 0.0125 wt% (standard recipe; not stated per SI sample)",
+    "thickness": "several hundred um (slip-cast, dried); model L_eff fitted",
+    "substrate": "microscope slide",
+    "structure": "direct photonic glass"
+   },
+   "measurement": "Agilent Cary 5000 UV-Vis with integrating sphere, normal incidence (phi=0), 360-830 nm, 2 nm FWHM; reference beam + background subtracted; diffuse+specular (sample at sphere centre, total hemispherical R presumed)",
+   "absolute": true,
+   "normalised": false,
+   "paper_xy_exp": [
+    0.311,
+    0.358
+   ],
+   "quality": "vector path from PDF (exact to plotting precision; matplotlib path simplification, linear interp to 1 nm)",
+   "peak_nm": 380.0,
+   "R_peak": 0.3003,
+   "local_maxima_nm_R": [
+    [
+     541,
+     0.274
+    ]
+   ],
+   "units": "reflectance fraction 0-1 as plotted",
+   "wavelength_range_nm": [
+    360,
+    830
+   ]
+  },
+  {
+   "name": "PS_r128_CB0p0125",
+   "figure": "SI Fig. SI.3 (exp, solid line); same samples as main Fig. 2a for r=147,154,174,212",
+   "sample": {
+    "material": "polystyrene (n~1.6) spheres in air",
+    "radius_nm": 128,
+    "diameter_nm": 256,
+    "polydispersity": "~5% (model value; TEM e.g. r=174+-3 nm)",
+    "volume_fraction": "~0.3 (model assumption, ref. value for dried PGs; not measured per sample)",
+    "absorber": "carbon black, nominal 0.0125 wt% (standard recipe; not stated per SI sample)",
+    "thickness": "several hundred um (slip-cast, dried); model L_eff fitted",
+    "substrate": "microscope slide",
+    "structure": "direct photonic glass"
+   },
+   "measurement": "Agilent Cary 5000 UV-Vis with integrating sphere, normal incidence (phi=0), 360-830 nm, 2 nm FWHM; reference beam + background subtracted; diffuse+specular (sample at sphere centre, total hemispherical R presumed)",
+   "absolute": true,
+   "normalised": false,
+   "paper_xy_exp": [
+    0.321,
+    0.308
+   ],
+   "quality": "vector path from PDF (exact to plotting precision; matplotlib path simplification, linear interp to 1 nm)",
+   "peak_nm": 380.0,
+   "R_peak": 0.3363,
+   "local_maxima_nm_R": [
+    [
+     377,
+     0.335
+    ],
+    [
+     605,
+     0.253
+    ]
+   ],
+   "units": "reflectance fraction 0-1 as plotted",
+   "wavelength_range_nm": [
+    360,
+    830
+   ]
+  },
+  {
+   "name": "PS_r147_CB0p0125",
+   "figure": "SI Fig. SI.3 (exp, solid line); same samples as main Fig. 2a for r=147,154,174,212",
+   "sample": {
+    "material": "polystyrene (n~1.6) spheres in air",
+    "radius_nm": 147,
+    "diameter_nm": 294,
+    "polydispersity": "~5% (model value; TEM e.g. r=174+-3 nm)",
+    "volume_fraction": "~0.3 (model assumption, ref. value for dried PGs; not measured per sample)",
+    "absorber": "carbon black, nominal 0.0125 wt% (standard recipe; not stated per SI sample)",
+    "thickness": "several hundred um (slip-cast, dried); model L_eff fitted",
+    "substrate": "microscope slide",
+    "structure": "direct photonic glass"
+   },
+   "measurement": "Agilent Cary 5000 UV-Vis with integrating sphere, normal incidence (phi=0), 360-830 nm, 2 nm FWHM; reference beam + background subtracted; diffuse+specular (sample at sphere centre, total hemispherical R presumed)",
+   "absolute": true,
+   "normalised": false,
+   "paper_xy_exp": [
+    0.283,
+    0.289
+   ],
+   "quality": "vector path from PDF (exact to plotting precision; matplotlib path simplification, linear interp to 1 nm)",
+   "peak_nm": 424.0,
+   "R_peak": 0.4621,
+   "local_maxima_nm_R": [
+    [
+     427,
+     0.461
+    ],
+    [
+     682,
+     0.369
+    ]
+   ],
+   "units": "reflectance fraction 0-1 as plotted",
+   "wavelength_range_nm": [
+    360,
+    830
+   ]
+  },
+  {
+   "name": "PS_r154_CB0p0125",
+   "figure": "SI Fig. SI.3 (exp, solid line); same samples as main Fig. 2a for r=147,154,174,212",
+   "sample": {
+    "material": "polystyrene (n~1.6) spheres in air",
+    "radius_nm": 154,
+    "diameter_nm": 308,
+    "polydispersity": "~5% (model value; TEM e.g. r=174+-3 nm)",
+    "volume_fraction": "~0.3 (model assumption, ref. value for dried PGs; not measured per sample)",
+    "absorber": "carbon black, nominal 0.0125 wt% (standard recipe; not stated per SI sample)",
+    "thickness": "several hundred um (slip-cast, dried); model L_eff fitted",
+    "substrate": "microscope slide",
+    "structure": "direct photonic glass"
+   },
+   "measurement": "Agilent Cary 5000 UV-Vis with integrating sphere, normal incidence (phi=0), 360-830 nm, 2 nm FWHM; reference beam + background subtracted; diffuse+specular (sample at sphere centre, total hemispherical R presumed)",
+   "absolute": true,
+   "normalised": false,
+   "paper_xy_exp": [
+    0.278,
+    0.297
+   ],
+   "quality": "vector path from PDF (exact to plotting precision; matplotlib path simplification, linear interp to 1 nm)",
+   "peak_nm": 442.0,
+   "R_peak": 0.4551,
+   "local_maxima_nm_R": [
+    [
+     442,
+     0.454
+    ],
+    [
+     712,
+     0.365
+    ]
+   ],
+   "units": "reflectance fraction 0-1 as plotted",
+   "wavelength_range_nm": [
+    360,
+    830
+   ]
+  },
+  {
+   "name": "PS_r174_CB0p0125",
+   "figure": "SI Fig. SI.3 (exp, solid line); same samples as main Fig. 2a for r=147,154,174,212",
+   "sample": {
+    "material": "polystyrene (n~1.6) spheres in air",
+    "radius_nm": 174,
+    "diameter_nm": 348,
+    "polydispersity": "~5% (model value; TEM e.g. r=174+-3 nm)",
+    "volume_fraction": "~0.3 (model assumption, ref. value for dried PGs; not measured per sample)",
+    "absorber": "carbon black, nominal 0.0125 wt% (standard recipe; not stated per SI sample)",
+    "thickness": "several hundred um (slip-cast, dried); model L_eff fitted",
+    "substrate": "microscope slide",
+    "structure": "direct photonic glass"
+   },
+   "measurement": "Agilent Cary 5000 UV-Vis with integrating sphere, normal incidence (phi=0), 360-830 nm, 2 nm FWHM; reference beam + background subtracted; diffuse+specular (sample at sphere centre, total hemispherical R presumed)",
+   "absolute": true,
+   "normalised": false,
+   "paper_xy_exp": [
+    0.291,
+    0.33
+   ],
+   "quality": "vector path from PDF (exact to plotting precision; matplotlib path simplification, linear interp to 1 nm)",
+   "peak_nm": 380.0,
+   "R_peak": 0.4118,
+   "local_maxima_nm_R": [
+    [
+     494,
+     0.388
+    ],
+    [
+     795,
+     0.313
+    ]
+   ],
+   "units": "reflectance fraction 0-1 as plotted",
+   "wavelength_range_nm": [
+    360,
+    830
+   ]
+  },
+  {
+   "name": "PS_r212_CB0p0125",
+   "figure": "SI Fig. SI.3 (exp, solid line); same samples as main Fig. 2a for r=147,154,174,212",
+   "sample": {
+    "material": "polystyrene (n~1.6) spheres in air",
+    "radius_nm": 212,
+    "diameter_nm": 424,
+    "polydispersity": "~5% (model value; TEM e.g. r=174+-3 nm)",
+    "volume_fraction": "~0.3 (model assumption, ref. value for dried PGs; not measured per sample)",
+    "absorber": "carbon black, nominal 0.0125 wt% (standard recipe; not stated per SI sample)",
+    "thickness": "several hundred um (slip-cast, dried); model L_eff fitted",
+    "substrate": "microscope slide",
+    "structure": "direct photonic glass"
+   },
+   "measurement": "Agilent Cary 5000 UV-Vis with integrating sphere, normal incidence (phi=0), 360-830 nm, 2 nm FWHM; reference beam + background subtracted; diffuse+specular (sample at sphere centre, total hemispherical R presumed)",
+   "absolute": true,
+   "normalised": false,
+   "paper_xy_exp": [
+    0.31,
+    0.31
+   ],
+   "quality": "vector path from PDF (exact to plotting precision; matplotlib path simplification, linear interp to 1 nm)",
+   "peak_nm": 384.0,
+   "R_peak": 0.433,
+   "local_maxima_nm_R": [
+    [
+     381,
+     0.431
+    ],
+    [
+     606,
+     0.393
+    ]
+   ],
+   "units": "reflectance fraction 0-1 as plotted",
+   "wavelength_range_nm": [
+    360,
+    830
+   ]
+  },
+  {
+   "name": "PS_r221_CB0p0125",
+   "figure": "SI Fig. SI.3 (exp, solid line); same samples as main Fig. 2a for r=147,154,174,212",
+   "sample": {
+    "material": "polystyrene (n~1.6) spheres in air",
+    "radius_nm": 221,
+    "diameter_nm": 442,
+    "polydispersity": "~5% (model value; TEM e.g. r=174+-3 nm)",
+    "volume_fraction": "~0.3 (model assumption, ref. value for dried PGs; not measured per sample)",
+    "absorber": "carbon black, nominal 0.0125 wt% (standard recipe; not stated per SI sample)",
+    "thickness": "several hundred um (slip-cast, dried); model L_eff fitted",
+    "substrate": "microscope slide",
+    "structure": "direct photonic glass"
+   },
+   "measurement": "Agilent Cary 5000 UV-Vis with integrating sphere, normal incidence (phi=0), 360-830 nm, 2 nm FWHM; reference beam + background subtracted; diffuse+specular (sample at sphere centre, total hemispherical R presumed)",
+   "absolute": true,
+   "normalised": false,
+   "paper_xy_exp": [
+    0.304,
+    0.309
+   ],
+   "quality": "vector path from PDF (exact to plotting precision; matplotlib path simplification, linear interp to 1 nm)",
+   "peak_nm": 400.0,
+   "R_peak": 0.3407,
+   "local_maxima_nm_R": [
+    [
+     395,
+     0.34
+    ],
+    [
+     482,
+     0.323
+    ],
+    [
+     630,
+     0.31
+    ]
+   ],
+   "units": "reflectance fraction 0-1 as plotted",
+   "wavelength_range_nm": [
+    360,
+    830
+   ]
+  },
+  {
+   "name": "PS_r102_CB0p0125_fig1d_phi0",
+   "figure": "Main Fig. 1d, solid line (exp, phi=0 deg)",
+   "sample": {
+    "material": "polystyrene spheres in air",
+    "radius_nm": 102,
+    "diameter_nm": 204,
+    "polydispersity": "r=102+-3 nm",
+    "volume_fraction": "~0.3 (assumed)",
+    "absorber": "carbon black 0.0125 wt%",
+    "thickness": "several hundred um",
+    "substrate": "microscope slide",
+    "structure": "direct photonic glass"
+   },
+   "measurement": "Cary 5000 integrating sphere, normal incidence (phi=0); a phi=30 deg curve (dashed) also plotted, not digitised",
+   "absolute": true,
+   "normalised": false,
+   "quality": "raster (2048 px image), traced by colour+continuity; ~0.002 R uncertainty; caveat: text calls these \"normalized spectra\" although the axis is labelled reflectance R 0-0.5. DUPLICATE: identical (mean |dR|=0.0006, max 0.0035) to SI.3 r=103 nm curve -> same sample/measurement; kept only as raster-vs-vector accuracy check, do not count twice.",
+   "peak_nm": 472.0,
+   "R_peak": 0.2738,
+   "local_maxima_nm_R": [
+    [
+     477,
+     0.274
+    ]
+   ],
+   "units": "reflectance fraction 0-1 as plotted",
+   "wavelength_range_nm": [
+    360,
+    830
+   ]
+  },
+  {
+   "name": "PS_r174_CB0p00625_fig2b",
+   "figure": "Main Fig. 2b, solid line exp 0.00625 wt% CB",
+   "sample": {
+    "material": "polystyrene spheres in air",
+    "radius_nm": 174,
+    "diameter_nm": 348,
+    "volume_fraction": "~0.3 (assumed)",
+    "absorber": "carbon black 0.00625 wt%",
+    "thickness": "several hundred um physical; model L_eff=6 um fitted",
+    "substrate": "microscope slide",
+    "structure": "direct photonic glass"
+   },
+   "measurement": "Cary 5000 integrating sphere, normal incidence",
+   "absolute": true,
+   "normalised": false,
+   "paper_xy_exp": [
+    0.296,
+    0.329
+   ],
+   "quality": "raster JPEG, solid/dashed separated by gap-aware continuity tracking; ~0.005 R uncertainty. 0.0125 wt% curve omitted (same sample as r=174 SI.3, identical xy)",
+   "peak_nm": 380.0,
+   "R_peak": 0.5568,
+   "local_maxima_nm_R": [
+    [
+     383,
+     0.557
+    ],
+    [
+     495,
+     0.535
+    ],
+    [
+     777,
+     0.448
+    ]
+   ],
+   "units": "reflectance fraction 0-1 as plotted",
+   "wavelength_range_nm": [
+    360,
+    830
+   ]
+  },
+  {
+   "name": "PS_r174_CB0p025_fig2b",
+   "figure": "Main Fig. 2b, solid line exp 0.025 wt% CB",
+   "sample": {
+    "material": "polystyrene spheres in air",
+    "radius_nm": 174,
+    "diameter_nm": 348,
+    "volume_fraction": "~0.3 (assumed)",
+    "absorber": "carbon black 0.025 wt%",
+    "thickness": "several hundred um physical; model L_eff=1 um fitted",
+    "substrate": "microscope slide",
+    "structure": "direct photonic glass"
+   },
+   "measurement": "Cary 5000 integrating sphere, normal incidence",
+   "absolute": true,
+   "normalised": false,
+   "paper_xy_exp": [
+    0.288,
+    0.334
+   ],
+   "quality": "raster JPEG, solid/dashed separated by gap-aware continuity tracking; ~0.005 R uncertainty. 0.0125 wt% curve omitted (same sample as r=174 SI.3, identical xy)",
+   "peak_nm": 380.0,
+   "R_peak": 0.2607,
+   "local_maxima_nm_R": [
+    [
+     505,
+     0.242
+    ]
+   ],
+   "units": "reflectance fraction 0-1 as plotted",
+   "wavelength_range_nm": [
+    360,
+    830
+   ]
+  }
+ ]
+}

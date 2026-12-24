@@ -1,0 +1,29 @@
+{
+    "attrs": {},
+    "name": "PS_lutein2_lossless500",
+    "frequency_range": null,
+    "allow_gain": false,
+    "nonlinear_spec": null,
+    "modulation_spec": null,
+    "viz_spec": null,
+    "heat_spec": null,
+    "type": "Lorentz",
+    "eps_inf": 1.0,
+    "coeffs": [
+        [
+            1.4435,
+            2108497490554166.2,
+            0.0
+        ],
+        [
+            0.014055588994576507,
+            629328563732278.6,
+            62932856373.22787
+        ],
+        [
+            0.005196699542250714,
+            2498270483333333.0,
+            0.0
+        ]
+    ]
+}

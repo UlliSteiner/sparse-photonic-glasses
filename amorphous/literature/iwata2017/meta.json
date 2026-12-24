@@ -1,0 +1,300 @@
+[
+ {
+  "name": "fig2b_15cyc_BQ",
+  "figure": "Fig. 2b",
+  "sample": {
+   "material": "silica spheres + PDDA (LbL), in air",
+   "diameter_nm": 190,
+   "volume_fraction": "not stated",
+   "absorber": "none in film",
+   "thickness": "~2.10 um (0.14 um per LbL cycle, linear fit Fig.1d; approx.)",
+   "lbl_cycles": 15,
+   "substrate_background": "black quartz plate (carbon-black impregnated, T<1% at 500 nm)",
+   "direct_inverse": "direct",
+   "structure": "amorphous (SEM FT ring, Fig.1b/S3)"
+  },
+  "measurement": "'Scattering spectra' (Fig. caption wording; axis 'Reflectance/a.u.'). Geometry per text/Fig.2e,g: incidence 0 deg (normal), detector at fixed 10 deg from normal (Fig. 2g varies detection 10-60 deg); setup in SI Fig. S5 (not available). Not integrating sphere; specular essentially excluded (10 deg off-normal). Reference standard not stated in main text.",
+  "absolute": false,
+  "y_units": "y = fraction of the plotted axis height (0 = bottom frame, 1 = top frame); axis is 'a.u.' with unlabeled ticks; bottom frame assumed but NOT confirmed to be zero; panels scaled independently (Fig.2b 15cyc-BQ peaks 0.55, Fig.2d 15cyc peaks 0.36)",
+  "peak_nm": 370.0,
+  "peak_R": 0.5469,
+  "quality": "clean; matches overlay"
+ },
+ {
+  "name": "fig2b_15cyc_glass",
+  "figure": "Fig. 2b",
+  "sample": {
+   "material": "silica spheres + PDDA (LbL), in air",
+   "diameter_nm": 190,
+   "volume_fraction": "not stated",
+   "absorber": "none in film",
+   "thickness": "~2.10 um (0.14 um per LbL cycle, linear fit Fig.1d; approx.)",
+   "lbl_cycles": 15,
+   "substrate_background": "clear glass plate (background beneath not stated)",
+   "direct_inverse": "direct",
+   "structure": "amorphous (SEM FT ring, Fig.1b/S3)"
+  },
+  "measurement": "'Scattering spectra' (Fig. caption wording; axis 'Reflectance/a.u.'). Geometry per text/Fig.2e,g: incidence 0 deg (normal), detector at fixed 10 deg from normal (Fig. 2g varies detection 10-60 deg); setup in SI Fig. S5 (not available). Not integrating sphere; specular essentially excluded (10 deg off-normal). Reference standard not stated in main text.",
+  "absolute": false,
+  "y_units": "y = fraction of the plotted axis height (0 = bottom frame, 1 = top frame); axis is 'a.u.' with unlabeled ticks; bottom frame assumed but NOT confirmed to be zero; panels scaled independently (Fig.2b 15cyc-BQ peaks 0.55, Fig.2d 15cyc peaks 0.36)",
+  "peak_nm": 378.0,
+  "peak_R": 0.9208,
+  "quality": "clean; same a.u. scale as BQ curve in 2b"
+ },
+ {
+  "name": "fig2d_1cyc_BQ",
+  "figure": "Fig. 2d",
+  "sample": {
+   "material": "silica spheres + PDDA (LbL), in air",
+   "diameter_nm": 190,
+   "volume_fraction": "not stated",
+   "absorber": "none in film",
+   "thickness": "~0.14 um (0.14 um per LbL cycle, linear fit Fig.1d; approx.)",
+   "lbl_cycles": 1,
+   "substrate_background": "black quartz plate",
+   "direct_inverse": "direct",
+   "structure": "amorphous (SEM FT ring, Fig.1b/S3)"
+  },
+  "measurement": "'Scattering spectra' (Fig. caption wording; axis 'Reflectance/a.u.'). Geometry per text/Fig.2e,g: incidence 0 deg (normal), detector at fixed 10 deg from normal (Fig. 2g varies detection 10-60 deg); setup in SI Fig. S5 (not available). Not integrating sphere; specular essentially excluded (10 deg off-normal). Reference standard not stated in main text.",
+  "absolute": false,
+  "y_units": "y = fraction of the plotted axis height (0 = bottom frame, 1 = top frame); axis is 'a.u.' with unlabeled ticks; bottom frame assumed but NOT confirmed to be zero; panels scaled independently (Fig.2b 15cyc-BQ peaks 0.55, Fig.2d 15cyc peaks 0.36)",
+  "peak_nm": 374.0,
+  "peak_R": 0.0305,
+  "quality": "low signal; <=0.03 axis fraction everywhere; long-wavelength part unreliable"
+ },
+ {
+  "name": "fig2d_3cyc_BQ",
+  "figure": "Fig. 2d",
+  "sample": {
+   "material": "silica spheres + PDDA (LbL), in air",
+   "diameter_nm": 190,
+   "volume_fraction": "not stated",
+   "absorber": "none in film",
+   "thickness": "~0.42 um (0.14 um per LbL cycle, linear fit Fig.1d; approx.)",
+   "lbl_cycles": 3,
+   "substrate_background": "black quartz plate",
+   "direct_inverse": "direct",
+   "structure": "amorphous (SEM FT ring, Fig.1b/S3)"
+  },
+  "measurement": "'Scattering spectra' (Fig. caption wording; axis 'Reflectance/a.u.'). Geometry per text/Fig.2e,g: incidence 0 deg (normal), detector at fixed 10 deg from normal (Fig. 2g varies detection 10-60 deg); setup in SI Fig. S5 (not available). Not integrating sphere; specular essentially excluded (10 deg off-normal). Reference standard not stated in main text.",
+  "absolute": false,
+  "y_units": "y = fraction of the plotted axis height (0 = bottom frame, 1 = top frame); axis is 'a.u.' with unlabeled ticks; bottom frame assumed but NOT confirmed to be zero; panels scaled independently (Fig.2b 15cyc-BQ peaks 0.55, Fig.2d 15cyc peaks 0.36)",
+  "peak_nm": 355.0,
+  "peak_R": 0.0576,
+  "quality": "good <~550 nm; beyond ~580 nm curves 1-8 overlap near the axis (+-0.01 axis fraction); ordering constraint applied"
+ },
+ {
+  "name": "fig2d_5cyc_BQ",
+  "figure": "Fig. 2d",
+  "sample": {
+   "material": "silica spheres + PDDA (LbL), in air",
+   "diameter_nm": 190,
+   "volume_fraction": "not stated",
+   "absorber": "none in film",
+   "thickness": "~0.70 um (0.14 um per LbL cycle, linear fit Fig.1d; approx.)",
+   "lbl_cycles": 5,
+   "substrate_background": "black quartz plate",
+   "direct_inverse": "direct",
+   "structure": "amorphous (SEM FT ring, Fig.1b/S3)"
+  },
+  "measurement": "'Scattering spectra' (Fig. caption wording; axis 'Reflectance/a.u.'). Geometry per text/Fig.2e,g: incidence 0 deg (normal), detector at fixed 10 deg from normal (Fig. 2g varies detection 10-60 deg); setup in SI Fig. S5 (not available). Not integrating sphere; specular essentially excluded (10 deg off-normal). Reference standard not stated in main text.",
+  "absolute": false,
+  "y_units": "y = fraction of the plotted axis height (0 = bottom frame, 1 = top frame); axis is 'a.u.' with unlabeled ticks; bottom frame assumed but NOT confirmed to be zero; panels scaled independently (Fig.2b 15cyc-BQ peaks 0.55, Fig.2d 15cyc peaks 0.36)",
+  "peak_nm": 377.0,
+  "peak_R": 0.1022,
+  "quality": "good <~550 nm; beyond ~580 nm curves 1-8 overlap near the axis (+-0.01 axis fraction); ordering constraint applied"
+ },
+ {
+  "name": "fig2d_8cyc_BQ",
+  "figure": "Fig. 2d",
+  "sample": {
+   "material": "silica spheres + PDDA (LbL), in air",
+   "diameter_nm": 190,
+   "volume_fraction": "not stated",
+   "absorber": "none in film",
+   "thickness": "~1.12 um (0.14 um per LbL cycle, linear fit Fig.1d; approx.)",
+   "lbl_cycles": 8,
+   "substrate_background": "black quartz plate",
+   "direct_inverse": "direct",
+   "structure": "amorphous (SEM FT ring, Fig.1b/S3)"
+  },
+  "measurement": "'Scattering spectra' (Fig. caption wording; axis 'Reflectance/a.u.'). Geometry per text/Fig.2e,g: incidence 0 deg (normal), detector at fixed 10 deg from normal (Fig. 2g varies detection 10-60 deg); setup in SI Fig. S5 (not available). Not integrating sphere; specular essentially excluded (10 deg off-normal). Reference standard not stated in main text.",
+  "absolute": false,
+  "y_units": "y = fraction of the plotted axis height (0 = bottom frame, 1 = top frame); axis is 'a.u.' with unlabeled ticks; bottom frame assumed but NOT confirmed to be zero; panels scaled independently (Fig.2b 15cyc-BQ peaks 0.55, Fig.2d 15cyc peaks 0.36)",
+  "peak_nm": 379.0,
+  "peak_R": 0.1827,
+  "quality": "good <~550 nm; beyond ~580 nm curves 1-8 overlap near the axis (+-0.01 axis fraction); ordering constraint applied"
+ },
+ {
+  "name": "fig2d_10cyc_BQ",
+  "figure": "Fig. 2d",
+  "sample": {
+   "material": "silica spheres + PDDA (LbL), in air",
+   "diameter_nm": 190,
+   "volume_fraction": "not stated",
+   "absorber": "none in film",
+   "thickness": "~1.40 um (0.14 um per LbL cycle, linear fit Fig.1d; approx.)",
+   "lbl_cycles": 10,
+   "substrate_background": "black quartz plate",
+   "direct_inverse": "direct",
+   "structure": "amorphous (SEM FT ring, Fig.1b/S3)"
+  },
+  "measurement": "'Scattering spectra' (Fig. caption wording; axis 'Reflectance/a.u.'). Geometry per text/Fig.2e,g: incidence 0 deg (normal), detector at fixed 10 deg from normal (Fig. 2g varies detection 10-60 deg); setup in SI Fig. S5 (not available). Not integrating sphere; specular essentially excluded (10 deg off-normal). Reference standard not stated in main text.",
+  "absolute": false,
+  "y_units": "y = fraction of the plotted axis height (0 = bottom frame, 1 = top frame); axis is 'a.u.' with unlabeled ticks; bottom frame assumed but NOT confirmed to be zero; panels scaled independently (Fig.2b 15cyc-BQ peaks 0.55, Fig.2d 15cyc peaks 0.36)",
+  "peak_nm": 365.0,
+  "peak_R": 0.2403,
+  "quality": "good"
+ },
+ {
+  "name": "fig2d_15cyc_BQ",
+  "figure": "Fig. 2d",
+  "sample": {
+   "material": "silica spheres + PDDA (LbL), in air",
+   "diameter_nm": 190,
+   "volume_fraction": "not stated",
+   "absorber": "none in film",
+   "thickness": "~2.10 um (0.14 um per LbL cycle, linear fit Fig.1d; approx.)",
+   "lbl_cycles": 15,
+   "substrate_background": "black quartz plate",
+   "direct_inverse": "direct",
+   "structure": "amorphous (SEM FT ring, Fig.1b/S3)"
+  },
+  "measurement": "'Scattering spectra' (Fig. caption wording; axis 'Reflectance/a.u.'). Geometry per text/Fig.2e,g: incidence 0 deg (normal), detector at fixed 10 deg from normal (Fig. 2g varies detection 10-60 deg); setup in SI Fig. S5 (not available). Not integrating sphere; specular essentially excluded (10 deg off-normal). Reference standard not stated in main text.",
+  "absolute": false,
+  "y_units": "y = fraction of the plotted axis height (0 = bottom frame, 1 = top frame); axis is 'a.u.' with unlabeled ticks; bottom frame assumed but NOT confirmed to be zero; panels scaled independently (Fig.2b 15cyc-BQ peaks 0.55, Fig.2d 15cyc peaks 0.36)",
+  "peak_nm": 364.0,
+  "peak_R": 0.3587,
+  "quality": "good"
+ },
+ {
+  "name": "fig2d_20cyc_BQ",
+  "figure": "Fig. 2d",
+  "sample": {
+   "material": "silica spheres + PDDA (LbL), in air",
+   "diameter_nm": 190,
+   "volume_fraction": "not stated",
+   "absorber": "none in film",
+   "thickness": "~2.80 um (0.14 um per LbL cycle, linear fit Fig.1d; approx.)",
+   "lbl_cycles": 20,
+   "substrate_background": "black quartz plate",
+   "direct_inverse": "direct",
+   "structure": "amorphous (SEM FT ring, Fig.1b/S3)"
+  },
+  "measurement": "'Scattering spectra' (Fig. caption wording; axis 'Reflectance/a.u.'). Geometry per text/Fig.2e,g: incidence 0 deg (normal), detector at fixed 10 deg from normal (Fig. 2g varies detection 10-60 deg); setup in SI Fig. S5 (not available). Not integrating sphere; specular essentially excluded (10 deg off-normal). Reference standard not stated in main text.",
+  "absolute": false,
+  "y_units": "y = fraction of the plotted axis height (0 = bottom frame, 1 = top frame); axis is 'a.u.' with unlabeled ticks; bottom frame assumed but NOT confirmed to be zero; panels scaled independently (Fig.2b 15cyc-BQ peaks 0.55, Fig.2d 15cyc peaks 0.36)",
+  "peak_nm": 373.0,
+  "peak_R": 0.4719,
+  "quality": "good"
+ },
+ {
+  "name": "fig2d_25cyc_BQ",
+  "figure": "Fig. 2d",
+  "sample": {
+   "material": "silica spheres + PDDA (LbL), in air",
+   "diameter_nm": 190,
+   "volume_fraction": "not stated",
+   "absorber": "none in film",
+   "thickness": "~3.50 um (0.14 um per LbL cycle, linear fit Fig.1d; approx.)",
+   "lbl_cycles": 25,
+   "substrate_background": "black quartz plate",
+   "direct_inverse": "direct",
+   "structure": "amorphous (SEM FT ring, Fig.1b/S3)"
+  },
+  "measurement": "'Scattering spectra' (Fig. caption wording; axis 'Reflectance/a.u.'). Geometry per text/Fig.2e,g: incidence 0 deg (normal), detector at fixed 10 deg from normal (Fig. 2g varies detection 10-60 deg); setup in SI Fig. S5 (not available). Not integrating sphere; specular essentially excluded (10 deg off-normal). Reference standard not stated in main text.",
+  "absolute": false,
+  "y_units": "y = fraction of the plotted axis height (0 = bottom frame, 1 = top frame); axis is 'a.u.' with unlabeled ticks; bottom frame assumed but NOT confirmed to be zero; panels scaled independently (Fig.2b 15cyc-BQ peaks 0.55, Fig.2d 15cyc peaks 0.36)",
+  "peak_nm": 365.0,
+  "peak_R": 0.5554,
+  "quality": "good"
+ },
+ {
+  "name": "fig2d_50cyc_BQ",
+  "figure": "Fig. 2d",
+  "sample": {
+   "material": "silica spheres + PDDA (LbL), in air",
+   "diameter_nm": 190,
+   "volume_fraction": "not stated",
+   "absorber": "none in film",
+   "thickness": "~7.00 um (0.14 um per LbL cycle, linear fit Fig.1d; approx.)",
+   "lbl_cycles": 50,
+   "substrate_background": "black quartz plate",
+   "direct_inverse": "direct",
+   "structure": "amorphous (SEM FT ring, Fig.1b/S3)"
+  },
+  "measurement": "'Scattering spectra' (Fig. caption wording; axis 'Reflectance/a.u.'). Geometry per text/Fig.2e,g: incidence 0 deg (normal), detector at fixed 10 deg from normal (Fig. 2g varies detection 10-60 deg); setup in SI Fig. S5 (not available). Not integrating sphere; specular essentially excluded (10 deg off-normal). Reference standard not stated in main text.",
+  "absolute": false,
+  "y_units": "y = fraction of the plotted axis height (0 = bottom frame, 1 = top frame); axis is 'a.u.' with unlabeled ticks; bottom frame assumed but NOT confirmed to be zero; panels scaled independently (Fig.2b 15cyc-BQ peaks 0.55, Fig.2d 15cyc peaks 0.36)",
+  "peak_nm": 370.0,
+  "peak_R": 0.895,
+  "quality": "good"
+ },
+ {
+  "name": "fig3d_rasp_300nm",
+  "figure": "Fig. 3d",
+  "sample": {
+   "material": "raspberry particles: silica shell (CAA) + PDDA on 5 um black PS core; measured as powder",
+   "diameter_nm": 300,
+   "volume_fraction": "not stated",
+   "absorber": "none in film",
+   "thickness": "~0.56 um (0.14 um per LbL cycle, linear fit Fig.1d; approx.)",
+   "lbl_cycles": 4,
+   "substrate_background": "core: 5 um carbon-black-loaded PS particle (black core); powder of raspberry particles",
+   "direct_inverse": "direct",
+   "structure": "amorphous (SEM FT ring, Fig.1b/S3)"
+  },
+  "measurement": "'Scattering spectra' (Fig. caption wording; axis 'Reflectance/a.u.'). Geometry per text/Fig.2e,g: incidence 0 deg (normal), detector at fixed 10 deg from normal (Fig. 2g varies detection 10-60 deg); setup in SI Fig. S5 (not available). Not integrating sphere; specular essentially excluded (10 deg off-normal). Reference standard not stated in main text.",
+  "absolute": false,
+  "y_units": "y = fraction of the plotted axis height (0 = bottom frame, 1 = top frame); axis is 'a.u.' with unlabeled ticks; bottom frame assumed but NOT confirmed to be zero; panels scaled independently (Fig.2b 15cyc-BQ peaks 0.55, Fig.2d 15cyc peaks 0.36)",
+  "peak_nm": 383.0,
+  "peak_R": 0.9683,
+  "quality": "clean; noisy as plotted; 300 nm curve has both a UV peak (~380 nm, 2nd order) and a 640 nm peak",
+  "visible_peak_nm": 639.0,
+  "visible_peak_R": 0.6393
+ },
+ {
+  "name": "fig3d_rasp_260nm",
+  "figure": "Fig. 3d",
+  "sample": {
+   "material": "raspberry particles: silica shell (CAA) + PDDA on 5 um black PS core; measured as powder",
+   "diameter_nm": 260,
+   "volume_fraction": "not stated",
+   "absorber": "none in film",
+   "thickness": "~0.56 um (0.14 um per LbL cycle, linear fit Fig.1d; approx.)",
+   "lbl_cycles": 4,
+   "substrate_background": "core: 5 um carbon-black-loaded PS particle (black core); powder of raspberry particles",
+   "direct_inverse": "direct",
+   "structure": "amorphous (SEM FT ring, Fig.1b/S3)"
+  },
+  "measurement": "'Scattering spectra' (Fig. caption wording; axis 'Reflectance/a.u.'). Geometry per text/Fig.2e,g: incidence 0 deg (normal), detector at fixed 10 deg from normal (Fig. 2g varies detection 10-60 deg); setup in SI Fig. S5 (not available). Not integrating sphere; specular essentially excluded (10 deg off-normal). Reference standard not stated in main text.",
+  "absolute": false,
+  "y_units": "y = fraction of the plotted axis height (0 = bottom frame, 1 = top frame); axis is 'a.u.' with unlabeled ticks; bottom frame assumed but NOT confirmed to be zero; panels scaled independently (Fig.2b 15cyc-BQ peaks 0.55, Fig.2d 15cyc peaks 0.36)",
+  "peak_nm": 353.0,
+  "peak_R": 0.8868,
+  "quality": "clean; noisy as plotted; 300 nm curve has both a UV peak (~380 nm, 2nd order) and a 640 nm peak",
+  "visible_peak_nm": 544.0,
+  "visible_peak_R": 0.6112
+ },
+ {
+  "name": "fig3d_rasp_190nm",
+  "figure": "Fig. 3d",
+  "sample": {
+   "material": "raspberry particles: silica shell (CAA) + PDDA on 5 um black PS core; measured as powder",
+   "diameter_nm": 190,
+   "volume_fraction": "not stated",
+   "absorber": "none in film",
+   "thickness": "~0.56 um (0.14 um per LbL cycle, linear fit Fig.1d; approx.)",
+   "lbl_cycles": 4,
+   "substrate_background": "core: 5 um carbon-black-loaded PS particle (black core); powder of raspberry particles",
+   "direct_inverse": "direct",
+   "structure": "amorphous (SEM FT ring, Fig.1b/S3)"
+  },
+  "measurement": "'Scattering spectra' (Fig. caption wording; axis 'Reflectance/a.u.'). Geometry per text/Fig.2e,g: incidence 0 deg (normal), detector at fixed 10 deg from normal (Fig. 2g varies detection 10-60 deg); setup in SI Fig. S5 (not available). Not integrating sphere; specular essentially excluded (10 deg off-normal). Reference standard not stated in main text.",
+  "absolute": false,
+  "y_units": "y = fraction of the plotted axis height (0 = bottom frame, 1 = top frame); axis is 'a.u.' with unlabeled ticks; bottom frame assumed but NOT confirmed to be zero; panels scaled independently (Fig.2b 15cyc-BQ peaks 0.55, Fig.2d 15cyc peaks 0.36)",
+  "peak_nm": 396.0,
+  "peak_R": 0.5217,
+  "quality": "clean; noisy as plotted; 300 nm curve has both a UV peak (~380 nm, 2nd order) and a 640 nm peak"
+ }
+]

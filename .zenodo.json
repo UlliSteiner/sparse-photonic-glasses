@@ -1,0 +1,9 @@
+{
+  "title": "Sparse photonic glasses: code and data",
+  "upload_type": "software",
+  "description": "Code for the paper 'Sparse photonic glasses rival the colour saturation of opals without iridescence' (U. Steiner, 2026): generators of sphere packings, arrest of charged colloidal liquids by oppositely charged partner particles (PACSim), UV-crosslinking and drying models (OpenMM), FDTD drivers (Tidy3D, Meep), absorber models, colour calculation, and one script per figure with the data the figures need. The structures, full FDTD run definitions and near-field monitors are in the companion dataset.",
+  "creators": [{"name": "Steiner, Ullrich", "affiliation": "Adolphe Merkle Institute, University of Fribourg"}],
+  "license": "MIT",
+  "keywords": ["photonic glass", "structural colour", "colloids", "FDTD", "hyperuniformity", "Coulombic arrest"],
+  "related_identifiers": [{"relation": "isSupplementTo", "identifier": "TODO-article-DOI", "resource_type": "publication-article"}]
+}
