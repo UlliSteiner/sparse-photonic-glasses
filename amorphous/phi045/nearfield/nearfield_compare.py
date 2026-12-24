@@ -2,14 +2,15 @@
 """Near-field comparison: frozen liquid (phi 0.30), partner lock (phi 0.45) and MRJ (phi 0.63), hue-matched films,
 Tidy3D field monitor E3d, x polarisation, light from air at the top (-z), air backing. Run in the tidy3d env.
 |E|^2 is normalised to the incident |E0|^2 from the specular (zero-order) transmitted field below the film.
-Outputs: nearfield_compare.json, FigS_nearfield.png/pdf.   Usage: python nearfield_compare.py [case ...]"""
+Outputs: nearfield_compare.json, nearfield_slices.npz (the two field sections per structure shown in the figure),
+FigS_nearfield.png/pdf.   Usage: python nearfield_compare.py [case ...]
+Without the monitor files (Zenodo, nearfield_monitors.zip) the figure is redrawn from nearfield_compare.json and
+nearfield_slices.npz; this needs neither tidy3d nor the monitors."""
 import json, sys
 from pathlib import Path
 import numpy as np
 from scipy.spatial import cKDTree
 H = Path(__file__).parent; W = H.parents[2]
-sys.path.insert(0, str(W / 'tools')); import tidy3d_film_RT as TF
-import tidy3d as td
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 plt.rcParams.update({'font.family': 'Arial', 'font.size': 7, 'pdf.fonttype': 42, 'mathtext.fontset': 'custom', 'mathtext.rm': 'Arial',
                      'mathtext.it': 'Arial:italic', 'mathtext.bf': 'Arial:bold', 'mathtext.default': 'it'})
@@ -22,6 +23,7 @@ CASES = {
 }
 nPS = lambda lam: np.sqrt(1 + 1.4435 * lam ** 2 / (lam ** 2 - 0.020216))
 def analyse(key):
+    sys.path.insert(0, str(W / 'tools')); import tidy3d_film_RT as TF; import tidy3d as td
     C = CASES[key]
     a = TF.parse_args([str(C['slab']), '--unit', '0.0009246', '--flip-z', '--n-sub', '1.0', *IDX, *C['extra'], '--out', 'x'])
     xyz, r, n, (Lx, Ly), _ = TF.read_film(a); xyz, r, n = TF.periodic_images(xyz, r, n, Lx, Ly)
@@ -60,24 +62,35 @@ def analyse(key):
             I_vs_dist=dict(d_nm=(cb * 1000).tolist(), I=prof), depth=dict(depth_um=(ztop - zb).tolist(), I=Iz.tolist()))
         maps[lam] = I.reshape(len(X), len(Y), len(Z))
     return out, dict(X=X, Y=Y, Z=Z, xyz=xyz, r=r, ztop=ztop, maps=maps, lam_pk=lam_pk)
+def sections(g):
+    # x-z section through y = 0 and x-y section 0.6 um below the top, at the reflectance peak
+    X, Y, Z = g['X'], g['Y'], g['Z']; lam = min(g['maps'], key=lambda l: abs(l - g['lam_pk'])); I3 = g['maps'][lam]
+    iy = int(np.argmin(abs(Y))); iz = int(np.argmin(abs(Z - (g['ztop'] - 0.6))))
+    return dict(X=X, Y=Y, Z=Z, xyz=g['xyz'], r=g['r'], ztop=g['ztop'], lam=lam, iy=iy, iz=iz, xz=I3[:, iy, :], xy=I3[:, :, iz])
 keys = sys.argv[1:] or list(CASES)
-keys = [k for k in keys if (O / (CASES[k]['run'] + '.hdf5')).exists()]
-res, geo = {}, {}
-for k in keys:
-    res[k], geo[k] = analyse(k)
-    print(k, {w: {q: round(v, 3) for q, v in o.items() if isinstance(v, float)} for w, o in res[k]['wl'].items()}, flush=True)
-json.dump(res, open(H / 'nearfield_compare.json', 'w'), indent=1)
+if all((O / (CASES[k]['run'] + '.hdf5')).exists() for k in keys):
+    res, geo = {}, {}
+    for k in keys:
+        res[k], g = analyse(k); geo[k] = sections(g)
+        print(k, {w: {q: round(v, 3) for q, v in o.items() if isinstance(v, float)} for w, o in res[k]['wl'].items()}, flush=True)
+    json.dump(res, open(H / 'nearfield_compare.json', 'w'), indent=1)
+    np.savez_compressed(H / 'nearfield_slices.npz', **{f'{k}__{q}': np.asarray(v, dtype=np.float32 if q in ('xz', 'xy') else None)
+                                                       for k, g in geo.items() for q, v in g.items()})
+else:   # no monitors: redraw from the stored analysis and sections
+    print('monitor files not found: redrawing from nearfield_compare.json and nearfield_slices.npz')
+    res = json.load(open(H / 'nearfield_compare.json')); z = np.load(H / 'nearfield_slices.npz'); keys = [k for k in keys if k in res]
+    geo = {k: {q: (z[f'{k}__{q}'] if z[f'{k}__{q}'].ndim else z[f'{k}__{q}'].item()) for q in
+               ('X', 'Y', 'Z', 'xyz', 'r', 'ztop', 'lam', 'iy', 'iz', 'xz', 'xy')} for k in keys}
 # figure: per structure an x-z section and an x-y section (0.6 um below the top) at its reflectance peak; bottom row: profiles
 nc = len(keys); vmax = 8.0
 fig = plt.figure(figsize=(17.8 / 2.54, 17 / 2.54))
 gs = fig.add_gridspec(3, nc, height_ratios=[1, 1.1, 0.9], hspace=0.42, wspace=0.28)
 for j, k in enumerate(keys):
     g = geo[k]; X, Y, Z, xyz, r, ztop = g['X'], g['Y'], g['Z'], g['xyz'], g['r'], g['ztop']
-    lam = min(g['maps'], key=lambda l: abs(l - g['lam_pk'])); I3 = g['maps'][lam]
+    lam, iy, iz = g['lam'], int(g['iy']), int(g['iz'])
     w = 1.5; sx = (X > -w) & (X < w); sy = (Y > -w) & (Y < w)          # common 3 x 3 um window
-    iy = np.argmin(abs(Y)); iz = np.argmin(abs(Z - (ztop - 0.6)))
     ax = fig.add_subplot(gs[0, j])
-    im = ax.imshow(I3[np.ix_(sx, [iy], np.ones(len(Z), bool))][:, 0, :].T, origin='lower', extent=(X[sx][0], X[sx][-1], Z[0], Z[-1]), cmap='magma', vmin=0, vmax=vmax)
+    im = ax.imshow(g['xz'][sx, :].T, origin='lower', extent=(X[sx][0], X[sx][-1], Z[0], Z[-1]), cmap='magma', vmin=0, vmax=vmax)
     for c, rr in zip(xyz, r):
         if abs(c[1] - Y[iy]) < rr and abs(c[0]) < w + rr:
             ax.add_patch(plt.Circle((c[0], c[2]), np.sqrt(rr ** 2 - (c[1] - Y[iy]) ** 2), fill=False, ec='c', lw=0.25))
@@ -85,7 +98,7 @@ for j, k in enumerate(keys):
     ax.set_title(f"{res[k]['label']}\n{lam * 1000:.0f} nm (peak), $x$–$z$", fontsize=7); ax.set_xlabel('$x$ (µm)'); ax.set_ylabel('$z$ (µm)' if j == 0 else None)
     ax.text(0.02, 1.02, 'ABC'[j], transform=ax.transAxes, fontweight='bold', fontsize=9, va='bottom')
     ax = fig.add_subplot(gs[1, j])
-    im = ax.imshow(I3[np.ix_(sx, sy, [iz])][:, :, 0].T, origin='lower', extent=(X[sx][0], X[sx][-1], Y[sy][0], Y[sy][-1]), cmap='magma', vmin=0, vmax=vmax)
+    im = ax.imshow(g['xy'][np.ix_(sx, sy)].T, origin='lower', extent=(X[sx][0], X[sx][-1], Y[sy][0], Y[sy][-1]), cmap='magma', vmin=0, vmax=vmax)
     for c, rr in zip(xyz, r):
         if abs(c[2] - Z[iz]) < rr and abs(c[0]) < w + rr and abs(c[1]) < w + rr:
             ax.add_patch(plt.Circle((c[0], c[1]), np.sqrt(rr ** 2 - (c[2] - Z[iz]) ** 2), fill=False, ec='c', lw=0.25))

@@ -31,7 +31,7 @@ Redraw all figures with `sh make_figures.sh` (a few minutes; outputs in `amorpho
 | Fig. 5 | `fig6_colours.py` |
 | Fig. S1 | `figS2.py` |
 | Fig. S2 | `figS3.py` |
-| Fig. S3 | `amorphous/phi045/nearfield/nearfield_compare.py` (needs `nearfield_monitors.zip` from Zenodo) |
+| Fig. S3 | `amorphous/phi045/nearfield/nearfield_compare.py` (redrawn from the stored field sections `nearfield_slices.npz`; the full analysis needs `nearfield_monitors.zip` from Zenodo and the optics environment) |
 | Fig. S4 | `figS4.py` |
 | Fig. S5 | `fig_phi_opt.py` |
 | Fig. S6 | `green_check.py` |
