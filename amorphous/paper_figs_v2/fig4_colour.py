@@ -44,7 +44,8 @@ for L_, xi, xl in (('B', 4, '$S_V$ peak height'), ('C', 5, '$S_V$ at red backsca
     ax = fig.add_subplot(g1[1 if L_ == 'B' else 2]); AX[L_] = ax
     for k, sh, mC, sC, pk, sr in res:
         x = pk if L_ == 'B' else sr; ax.errorbar(x, mC, yerr=sC or None, fmt='o', ms=4, color=C[k], mec='w', mew=0.5, capsize=1.5, zorder=3)
-        ax.annotate(sh, (x, mC), xytext=(4, 0), textcoords='offset points', fontsize=5.3, va='center')
+        ax.annotate(sh, (x, mC), xytext=(-4, 0) if k == 'mrj' else (4, 0), ha='right' if k == 'mrj' else 'left',
+                    textcoords='offset points', fontsize=5.3, va='center')
     for k, name, col, mC, pk, sr in extra:
         x = pk if L_ == 'B' else sr; ax.plot(x, mC, 'v', ms=4, color=col, mec='w', mew=0.5, zorder=3)
         ax.annotate('dried' + (' (sc)' if k == 'cap0' else ' (cap)'), (x, mC), xytext=(4, 0) if k == 'cap0' else (0, 7), ha='left' if k == 'cap0' else 'center',

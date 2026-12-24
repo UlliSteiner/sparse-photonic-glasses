@@ -71,6 +71,12 @@ pts = [(cp, 'D', C['pacs']), (cw, 'd', C['pacs']), (jn('p45green_CdS_joined_pola
        (jn('p45red_CdSSe_joined_polavg.csv', 'R_polavg'), 'D', C['cdsse']), (jn('p45red_PR254_joined_polavg.csv', 'R_tail_scat'), 'D', C['pr254'])]
 for c_, m_, col in pts:
     ax.scatter([c_['h']], [c_['C']], marker=m_, s=22, c=col, edgecolors='w', lw=0.6, zorder=4)
+# ideal case: frozen liquid at phi 0.30 (not arrestable), mean of four realisations
+ci = [colour(*t3d(k)) for k in ['phiscan0.30_194air_s20'] + [f'phiscan0.30s{s}_194air_s20' for s in (2, 3, 4)]]
+ci = dict(h=np.mean([c_['h'] for c_ in ci]), C=np.mean([c_['C'] for c_ in ci]))
+ax.scatter([ci['h']], [ci['C']], marker='D', s=22, facecolors='none', edgecolors=C['pacs'], lw=0.8, zorder=4)
+ax.annotate('ideal', (ci['h'], ci['C']), xytext=(-6, 0), textcoords='offset points', ha='right', va='center', fontsize=6, color=C['pacs'])
+print('ideal', round(ci['h']), round(ci['C'], 1))
 ax.annotate('this work\n(dried)', (cp['h'], cp['C']), xytext=(-6, 2), textcoords='offset points', ha='right', va='center', fontsize=6, color=C['pacs'])
 ax.annotate('green', (pts[2][0]['h'], pts[2][0]['C']), xytext=(0, -8), textcoords='offset points', ha='center', va='center', fontsize=6, color='#2e9b3e')
 ax.annotate('lutein', (pts[3][0]['h'], pts[3][0]['C']), xytext=(6, 0), textcoords='offset points', ha='left', va='center', fontsize=5.5, color='#7a9417')

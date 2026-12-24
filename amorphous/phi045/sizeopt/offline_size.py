@@ -6,7 +6,7 @@ Below the measured y range R0 is held at its edge value (the absorber dominates 
 _ROOT = str(__import__('pathlib').Path(__file__).resolve().parents[3])  # repository root
 import sys, json, numpy as np
 sys.path.insert(0, _ROOT + '/tools'); sys.path.insert(0, _ROOT + '/amorphous/paper_figs_v2')
-import cdsse, pr254
+import cdsse, pr254, lutein
 from style import colour
 T = _ROOT + '/amorphous/optics/tidy3d/'; PHI = 0.4157
 def mg(n):  e = n ** 2; return np.sqrt((e + 2 + 2 * PHI * (e - 1)) / (e + 2 - PHI * (e - 1)))
@@ -26,7 +26,8 @@ R0y = np.convolve(R0y, np.ones(9) / 9, 'same'); R0y[:5] = R0y[5]; R0y[-5:] = R0y
 CASES = dict(
     green_CdS=dict(nk=lambda L: cdsse.nk(L, 0.0, 0.15), Lp=5.15, dfit=232.6),
     red_CdSSe=dict(nk=lambda L: cdsse.nk(L, 0.3, 0.15), Lp=7.1, dfit=265.2),
-    red_PR254=dict(nk=lambda L: pr254.nk_sphere(L, 0.05, tail='scat'), Lp=5.7, dfit=270.2))  # headline: non-absorbing red tail
+    red_PR254=dict(nk=lambda L: pr254.nk_sphere(L, 0.05, tail='scat'), Lp=5.7, dfit=270.2),  # headline: non-absorbing red tail
+    green_lutein=dict(nk=lambda L, _c={}: _c.setdefault('nk', lutein.nk_sphere(L, 2.0)), Lp=5.45, dfit=240 / 0.9783505738683649))  # film d 240 nm
 L = np.linspace(0.38, 0.82, 441)
 def predict(case, d):
     c = CASES[case]; n, k = c['nk'](L); y = L * 1000 / (mg(n) * d)

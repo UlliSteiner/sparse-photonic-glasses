@@ -34,7 +34,7 @@ mb, mr = wb < 610, wr >= 610; we = np.r_[wb[mb], wr[mr]]; Re = np.r_[rb[mb], rr[
 ce = colour(we, Re)
 ax.plot(we, Re, color='0.35', ls='-.', lw=0.8, label=f'red, ideal edge, d 275 nm: C* {ce["C"]:.1f}, h {ce["h"]:.0f}°')
 ax.set_xlim(400, 800); ax.set_ylim(0, 0.75); ax.set_xlabel('Wavelength (nm)'); ax.set_ylabel('Reflectance')
-ax.legend(loc='upper right', fontsize=4.8, borderaxespad=0.1, handlelength=1.3, labelspacing=0.25)
+ax.legend(loc='upper right', bbox_to_anchor=(1.0, 1.03), fontsize=4.8, borderaxespad=0.1, handlelength=1.3, labelspacing=0.25)
 
 # B (formerly D): CIE red corner vs literature
 ax = fig.add_subplot(gs[1])
@@ -63,7 +63,15 @@ for (lab, w, R, col, ls), short in zip(spec, ['this work, blue', 'this work, no 
     ax.scatter(*xy, marker='D', s=70, c='w', edgecolors='k', lw=0.4, zorder=4)          # white ring: contrast on any background
     ax.scatter(*xy, marker='D', s=26, c=[np.clip(res[lab]['rgb'], 0, 1)], edgecolors=col, lw=1.1, zorder=5, label=short)
     print(lab, 'purity %.2f' % pur(*xy))
-ax.scatter(*ce['xy'], marker='D', s=26, facecolors='none', edgecolors='0.15', lw=0.9, zorder=6, label='ideal edge absorber (red)')
+# ideal edge: drawn beneath the white rings, and again (clipped) inside the coloured centre of the PR 254 marker
+ax.scatter(*ce['xy'], marker='D', s=26, facecolors='none', edgecolors='0.15', lw=0.9, zorder=3.5, label='ideal edge absorber (red)')
+from matplotlib import transforms as mtr
+from matplotlib.markers import MarkerStyle
+_xy = res['red, PR 254, d 264 nm']['xy']; _ms = MarkerStyle('D')
+_r = np.sqrt(26) / 2                              # scatter size s = (marker extent in points)^2; unit 'D' path spans +-0.5
+_clip = (_ms.get_path(), _ms.get_transform() + mtr.Affine2D().scale(_r * 2 / 72 * 0.80) + fig.dpi_scale_trans + mtr.ScaledTranslation(*_xy, ax.transData))
+_top = ax.scatter(*ce['xy'], marker='D', s=26, facecolors='none', edgecolors='0.15', lw=0.9, zorder=6)
+_top.set_clip_path(*_clip)
 print('ideal edge purity %.2f' % pur(*ce['xy']), ce['xy'], res['red, PR 254, d 264 nm']['xy'])
 ax.set_xlim(0.1, 0.72); ax.set_ylim(0.03, 0.72); ax.set_xlabel('CIE $x$'); ax.set_ylabel('CIE $y$')
 # legend flush with the right edge of the figure; the diagram stretches to fill the rest of the column
