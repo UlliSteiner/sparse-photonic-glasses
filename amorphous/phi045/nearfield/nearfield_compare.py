@@ -98,7 +98,7 @@ for k in keys:
     o = min(res[k]['wl'].values(), key=lambda o: abs(o['lam_nm'] - 1000 * res[k]['lam_peak_um']))
     ax1.plot(o['I_vs_dist']['d_nm'], o['I_vs_dist']['I'], color=cols[k], label=f"{LAB[k]} ({o['lam_nm']:.0f} nm)")
     ax2.plot(o['depth']['depth_um'], o['depth']['I'], color=cols[k], label=f"{LAB[k]} ({o['lam_nm']:.0f} nm)")
-ax1.axvline(0, color='0.5', lw=0.5, ls=':'); ax1.set_xlabel('distance to nearest sphere surface (nm; < 0 inside PS)'); ax1.set_ylabel('mean $|E|^2/|E_0|^2$'); ax1.legend(fontsize=5.5, frameon=False)
+ax1.axvline(0, ymax=0.68, color='0.5', lw=0.5, ls=':'); ax1.set_xlabel('distance to nearest sphere surface (nm; < 0 inside PS)'); ax1.set_ylabel('mean $|E|^2/|E_0|^2$'); ax1.set_ylim(1.0, 4.6); ax1.set_yticks([1.5, 2.0, 2.5, 3.0, 3.5]); ax1.legend(fontsize=5.5, frameon=False, loc='upper left')
 ax2.axvline(0, color='0.5', lw=0.5, ls=':'); ax2.set_xlabel('depth below film top (µm)'); ax2.set_ylabel('laterally averaged $|E|^2/|E_0|^2$'); ax2.legend(fontsize=5.5, frameon=False)
 ax1.text(-0.17, 1.02, 'D', transform=ax1.transAxes, fontweight='bold', fontsize=9); ax2.text(-0.17, 1.02, 'E', transform=ax2.transAxes, fontweight='bold', fontsize=9)
 fig.savefig(H / 'FigS_nearfield.png', dpi=300, bbox_inches='tight'); fig.savefig(H / 'FigS_nearfield.pdf', bbox_inches='tight')
