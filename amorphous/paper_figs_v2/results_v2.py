@@ -19,7 +19,8 @@ def c(w, R):
 res = {}
 lock = ['feas_lock045_rp30_n3_q40_194air_s20'] + [f'p45_lock_s{s}' for s in (2, 3, 4)]
 for s in lock: res[s] = c(*pol(s))
-v = [res[s]['C'] for s in lock]; res['lock45_mean'] = dict(C=round(np.mean(v), 1), sd=round(np.std(v, ddof=1), 1), n=4)
+# mean and s.d. from the unrounded C* of each realisation
+v = [float(colour(*pol(s))['C']) for s in lock]; res['lock45_mean'] = dict(C=round(np.mean(v), 1), sd=round(np.std(v, ddof=1), 1), n=4)
 ideal = ['glass_phi0.30_194air_s20'] + [f'phi030_s{s}_194air_s20' for s in (2, 3, 4)]
 for k, s in dict(mrj='p45_mrj', stealthy30='feas_stealthy_from_s4_chi0.40_194air_s20', dry_cap0='p45_dry_cap0', dry_cap20='p45_dry_cap20',
                  black_glass='p45_lock_s1_sub1.5', a45='p45_lock_s1_a45', g08='p45_lock_g08', g12='p45_lock_g12', uv_dry='p45_uvdry',

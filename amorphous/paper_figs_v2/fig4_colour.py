@@ -26,8 +26,8 @@ dry = [('liq', ['phiscan0.45_194air_s20'], 'liquid45', 'liquid (frozen)', '#b9b0
        ('wet', cast[1][1], 'lock45', 'arrested, wet', C['lock45'], '-'),
        ('cap0', ['p45_dry_cap0'], 'dry45_cap0', 'dried, supercritical', '#0f4a96', '--'),
        ('cap20', ['p45_dry_cap20'], 'dry45_cap20', 'dried, capillary', '#9a9a9a', '-')]
-fig = plt.figure(figsize=(W2, 10.2 * CM)); AX = {}
-g = fig.add_gridspec(2, 1, hspace=0.62, left=0.065, right=0.985, bottom=0.09, top=0.9)
+fig = plt.figure(figsize=(W2, 9.4 * CM)); AX = {}
+g = fig.add_gridspec(2, 1, hspace=0.36, left=0.065, right=0.985, bottom=0.098, top=0.891)
 g1 = g[0].subgridspec(1, 3, width_ratios=[1.6, 1, 1], wspace=0.42); g2 = g[1].subgridspec(1, 2, width_ratios=[1, 1.6], wspace=0.3)
 ax = fig.add_subplot(g1[0]); AX['A'] = ax; res = []
 for i, (k, st, sk, p, name, sh) in enumerate(cast):
