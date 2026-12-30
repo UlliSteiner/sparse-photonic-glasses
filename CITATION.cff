@@ -5,8 +5,8 @@ authors:
   - family-names: Steiner
     given-names: Ullrich
     affiliation: "Adolphe Merkle Institute, University of Fribourg"
-version: "1.0.0"
-date-released: "2026-12-24"
+version: "1.0.1"
+date-released: "2026-12-30"
 license: MIT
 doi: "10.5281/zenodo.25585127"
 repository-code: "https://github.com/UlliSteiner/sparse-photonic-glasses"
