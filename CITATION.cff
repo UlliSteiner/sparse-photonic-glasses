@@ -8,7 +8,7 @@ authors:
 version: "1.0.1"
 date-released: "2026-12-30"
 license: MIT
-doi: "10.5281/zenodo.25585127"
+doi: "10.5281/zenodo.25585126"
 repository-code: "https://github.com/UlliSteiner/sparse-photonic-glasses"
 preferred-citation:
   type: article
