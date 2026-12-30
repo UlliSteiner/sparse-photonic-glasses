@@ -96,7 +96,7 @@ Random seeds are fixed and recorded in the run files. Internal units of PACSim: 
 - **Optical constants:** CdS from Treharne *et al.* (via refractiveindex.info, CC0); PR 254, lutein: digitised from the
   sources cited in the paper (see `tools/media/nk/`).
 - ***A. graafi* data** (tomogram, raw spectra): from Djeghdi *et al.*, Soft Matter 20, 2509 (2024), doi:10.1039/d4sm00068d.
-  TODO: confirm the agreement of the original authors before release.
+  Published with the permission of the original authors.
 - **PACSim:** Höllmer *et al.*, arXiv:2605.12870, MIT licence. Not included; install it from its repository.
 
 ## Citation
